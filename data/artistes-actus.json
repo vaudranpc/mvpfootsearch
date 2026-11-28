@@ -1,31 +1,37 @@
 {
- "genere": "2026-11-27T12:39+00:00",
+ "genere": "2026-11-28T17:37+00:00",
  "fenetre_heures": 72,
  "erreurs": [],
  "artistes": {
+  "Didi B": [
+   {
+    "titre": "Didi B, Shogun in Lagos : l'album avec Davido, Tayc et Phyno",
+    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1V3TTF4ZGFTOEprQzZNdUVHZ0thRnI1MTJJRENWZjVDSEhRdU1FY1E0Uk53MGo1MlNIdmI3WWdtMGR3RTdiM1VzeHRicE5OUGhyajU4UFU0bHJVcTUxZ3NnaEVzeUdZMDY5RFpCSjVjLXdURHI1WW13TW5wX25kVVpDSWJBTzB4?oc=5",
+    "source": "Nil Mirum _ Buzz - Actualité - People",
+    "date": "2026-11-27T23:19+00:00"
+   },
+   {
+    "titre": "Didi B sort « Shogun in Lagos », avec Davido et Tayc",
+    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZTy14QzR3X2JoM1htRzJRb25URi12a2lmbmtxeThpTTE5YWZ0SDdIWnNKWXdwUUZObVUtZE5pUkNkeVR2NUhMSXFxSVpTMncwemNkRkh1V0I1dDYyb3h6djZjMU5XSVNkXzVUUzZpSQ?oc=5",
+    "source": "AfrikMag",
+    "date": "2026-11-27T14:05+00:00"
+   }
+  ],
   "Himra": [
+   {
+    "titre": "La guerre est déclarée entre Himra et Booba : les faits",
+    "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPXzBma1NoSmEyd1JhSG5yTF9zNngwVW1XaXo1eFpVR2MzU0d6YndxbndKbXhwSHZya2s1X2FERFMxeG9jZ0c5VHJKajJQTWl1V1FMckQtMkRITTJ1bGs2dWRHeTZhMG0xMHd1YnZiWmIzQWdWSEVjV3JEUWtpNVF3SjhfRQ?oc=5",
+    "source": "YOP L-FRII",
+    "date": "2026-11-27T16:10+00:00"
+   },
    {
     "titre": "Himra refuse un featuring avec Booba malgré la proposition du rappeur français",
     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNamFXS01DOFpRdVpkQjNVa2pDWFRyRkx6NWYzalFYTnlJYVFkbkwtNlN5dXNkV0lzZDQzaFFPeG5NM0ZtbmFNWDhWZ2hJZndsdUp4bl9aSFhGTFZMakpNSmpYUkluM2MtMk1qb2RDZ3lPQXE4ampUWjZlUkhJc3YxcU5SS2Q4MkhibWlVT2FTOEhFODQtYXJiYnBSQ0xYSkZxVk9ycHdmN0dWSzlVUndYbW93?oc=5",
     "source": "Mbote - Buzz",
     "date": "2026-11-27T08:45+00:00"
-   },
-   {
-    "titre": "« C’est pas moi » : Himra dément les rumeurs sur un tatouage de sa tête",
-    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSFYtYUd2NVdkTkdCbk82c1JBWGdvN3hSbl9wZDQ1dGxKV2tmd2JSYXEydVk5Q1FabUZyLU9fV0VLQ1RYcV83VkZhSVE0NVdLYlFiOXJXWDRpcFZNZzhWRjFiQlBBcUlyczVnTGtSX0hTaGFCbmFiYlFfa0VaYk5uaTZpT0Q4Tzk1d3pmQ3hHdlh2YUpoUHNfQjB3bVUtalhMOG9WLVBoWTRldVE?oc=5",
-    "source": "Linfodrome",
-    "date": "2026-11-25T00:17+00:00"
-   },
-   {
-    "titre": "Afro-Club et Afro-Club Deluxe - Le phénomène rap ivoirien Himra électrise Abidjan avec son titre «Djorobité»",
-    "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQmw4WVF2ZGZ0d0ZLUzlVOXJSbmsxdFhiZ3U5ck5iSWtReHFQS1ItWWE1OFhaclVVaC1NOTFoZ2lBeWV5OUV5LVRtN1VzWHdna09HcUphV1JSRFFRNlozWGwtSDdkT192aTU5c3pDbzJqb1l0Nk1ldnRhVHpBYVFNMF9Jc1V5RzhGemRVMEJiQVdIVU1rZ0FsQkJqTnJVWUJCYnM4Q0FPYU1pNUQyWDZfU2JzTm9idXNmcXQzZFVvNEhzcVMzZ05QWWh3cWVUdXFRZHNWVTRfNzVjUVd1U2hLSU5PNWVVUFJZMi1adW9rTk1QRXpsSzBN?oc=5",
-    "source": "RFI",
-    "date": "2026-11-24T19:28+00:00"
    }
   ],
-  "Didi B": [],
   "døpelym": [],
-  "Philipayne": [],
   "Suspect 95": [
    {
     "titre": "Suspect 95 : « Parfois, c’est ma femme qui paye tout »",
@@ -35,29 +41,44 @@
    }
   ],
   "Jeune Morty": [],
+  "Philipayne": [],
   "Jeune Lion": [],
   "KS Bloom": [],
+  "Kiff No Beat": [],
   "Sindika": [],
   "Tiken Jah Fakoly": [
    {
     "titre": "Un nouveau festival de reggae arrive en 2027 à Firminy avec Alpha Blondy et Tiken Jah Fakoly en têtes d'affiche",
-    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQlhrWHR4X3BZeUkzbWRJZ2R5eTBaUGJYcXcydmdYWW5rZlVXcG5ZcGcxdllWVVlBbXFwU1B1SWhfTkVjUC1IMXU0MTRxcGxfWmpxaW9BeUFWUW1RNHVuSUlUYVg4UnFtT0l5UmlOc2pFaHlMRDBfaUl5RTEweUcya2FoYzhYckdXbFRYQUdPWDFpUWtweXEtX3RHeEJ6dC11OVIxbzN0NHI4c1hONGZ4cmRBTmw3TFJiODZVSVVUdHRsc0xoWF9QRUdMYXpFZGMySEttb3U1dWdXU0NJX2FWWFVkUmhxdFpTYmNF?oc=5",
+    "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNUtyR2RKUVhlMGJudGtOLWRiT3VmSHZvdUphc1l5YUthN19kSllLSk54bUI3eVFBbE1KSkl4a2Iyb1Jobldjcnk2Q3FBdEZZcjhjQmpCcE9fLVVnQjdHT1prRGIxRGIwWlN0OWpYdTNXVTlDdmJZVUZid0NPc3ZZb0dhLTNxZnlrZHhhd2dMS1BVWVp3NWJCTDVzUVJLQWk4VzZMemZBZFhpUHJhNTJBNTFfRExxZ1pTZWpxZVFLMlQzYTd0RF9LdDMyYktwTUNmenRnUGdib2tLZGE1QUwzWmhmeVhyM1kyV2hNeXRB?oc=5",
     "source": "La Commère 43",
     "date": "2026-11-26T21:37+00:00"
-   },
-   {
-    "titre": "Tiken Jah Fakoly + guests au Théâtre Antique 2027 | billetterie",
-    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObnhrWVAyeHdQQkxZTVh5cC1zMEJFRnR3eHZVNnpYVHFadldMbGtHSHB1ejhtczNaNzFYSVMyd2hjS2FnSE81d3o3S1A0VDV2bEk0dUhLV0lHQkhWbUU0eXNWNS1OMG5SVXctWG0tM04zY2xnLWRCSmxpVTczTld0SUNnU2lLM0pNRGp5NlJya2tIVFU0cnJIdFdJdFJETG12ZDl6TmZyejlaUVlMSDVQUFRENGlsTUE?oc=5",
-    "source": "jds.fr",
-    "date": "2026-11-25T02:26+00:00"
    }
   ],
-  "Kiff No Beat": [],
+  "Roseline Layo": [
+   {
+    "titre": "Roseline Layo réunit huit chanteuses, dont Angélique Kidjo, sur « Divas »",
+    "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CazA4VTJHSEJ3amVvXzdwaGVEeHBIY2lCYVBBR1FZaUJ2WHpkanYyaDVzdU5nakh1dXBJNjBsUjc3dlU3RFFaTlJSWTcyMVZQZ0ljQUJrcF9YYkYxczg3NkNJRHhSNG5qMTRxYnNUNVhnT1FhakZZTEROYVRjeDQ?oc=5",
+    "source": "Bénin Web TV",
+    "date": "2026-11-27T22:19+00:00"
+   },
+   {
+    "titre": "Roseline Layo - MOUSSO (Clip officiel) ft. Oumou Sangaré",
+    "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wdmV2YUZ2X0xKSWZiZjBmVHZhMkJVN2YybW9pUkFIX0dzOTU0cVd5TzYwQ1JTSUIxZ1VkODgycTB5dw?oc=5",
+    "source": "YouTube",
+    "date": "2026-11-27T17:00+00:00"
+   },
+   {
+    "titre": "Musique : Roseline Layo dévoile « Divas » un album aux collaborations féminines panafricaines",
+    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaGZ1U0U2NHFwYUZRdEQ1WkRUUWl5cDYxR1pxQkNFdF9mZEc3V0JWV1RJSzdYdFY3Mnk2UEk1S1Z4V3I3U0RLUE1XN1owOElaenlBTWR6Y29oZUFHeWt2TEM4QVM1OWdkWWF3NWxnQ2l0RVlGN0RHaDJtdUpsR3RRWlpiYWZzazBsWXJZYTBSZFdfMGZQMUJqVzVycGN1Tm5NUTBRX2s1SzZzcXJUUmNz?oc=5",
+    "source": "afrik soir",
+    "date": "2026-11-27T11:00+00:00"
+   }
+  ],
   "Magic System": [],
   "Alpha Blondy": [
    {
     "titre": "Un nouveau festival de reggae arrive en 2027 à Firminy avec Alpha Blondy et Tiken Jah Fakoly en têtes d'affiche",
-    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQlhrWHR4X3BZeUkzbWRJZ2R5eTBaUGJYcXcydmdYWW5rZlVXcG5ZcGcxdllWVVlBbXFwU1B1SWhfTkVjUC1IMXU0MTRxcGxfWmpxaW9BeUFWUW1RNHVuSUlUYVg4UnFtT0l5UmlOc2pFaHlMRDBfaUl5RTEweUcya2FoYzhYckdXbFRYQUdPWDFpUWtweXEtX3RHeEJ6dC11OVIxbzN0NHI4c1hONGZ4cmRBTmw3TFJiODZVSVVUdHRsc0xoWF9QRUdMYXpFZGMySEttb3U1dWdXU0NJX2FWWFVkUmhxdFpTYmNF?oc=5",
+    "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNUtyR2RKUVhlMGJudGtOLWRiT3VmSHZvdUphc1l5YUthN19kSllLSk54bUI3eVFBbE1KSkl4a2Iyb1Jobldjcnk2Q3FBdEZZcjhjQmpCcE9fLVVnQjdHT1prRGIxRGIwWlN0OWpYdTNXVTlDdmJZVUZid0NPc3ZZb0dhLTNxZnlrZHhhd2dMS1BVWVp3NWJCTDVzUVJLQWk4VzZMemZBZFhpUHJhNTJBNTFfRExxZ1pTZWpxZVFLMlQzYTd0RF9LdDMyYktwTUNmenRnUGdib2tLZGE1QUwzWmhmeVhyM1kyV2hNeXRB?oc=5",
     "source": "La Commère 43",
     "date": "2026-11-26T21:37+00:00"
    }
@@ -65,14 +86,7 @@
   "DJ Arafat": [],
   "Serge Beynaud": [],
   "Bebi Philip": [],
-  "Josey": [
-   {
-    "titre": "Trailer du film Josey Wales : hors-la-loi, Josey Wales : hors-la-loi Bande-annonce VO",
-    "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtYkxpQjM1bUNnWkNGNkhDdzFsaDVZc2Y5SFZHTlhqQ3RqT3lxZzViNmd5ZVNKS0xUc2hEdF96aWlYRGZJNXFsc1UtSGFadkpPNmktRTNBdU5BLVdZdTVrRHAwbi1Bdw?oc=5",
-    "source": "CinéSérie",
-    "date": "2026-11-25T13:08+00:00"
-   }
-  ],
+  "Josey": [],
   "Mix Premier": [],
   "Meiway": [
    {
@@ -94,23 +108,21 @@
   "Espoir 2000": [],
   "Dobet Gnahoré": [],
   "Safarel Obiang": [],
-  "Roseline Layo": [
-   {
-    "titre": "Musique : Roseline Layo dévoile « Divas » un album aux collaborations féminines panafricaines",
-    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaGZ1U0U2NHFwYUZRdEQ1WkRUUWl5cDYxR1pxQkNFdF9mZEc3V0JWV1RJSzdYdFY3Mnk2UEk1S1Z4V3I3U0RLUE1XN1owOElaenlBTWR6Y29oZUFHeWt2TEM4QVM1OWdkWWF3NWxnQ2l0RVlGN0RHaDJtdUpsR3RRWlpiYWZzazBsWXJZYTBSZFdfMGZQMUJqVzVycGN1Tm5NUTBRX2s1SzZzcXJUUmNz?oc=5",
-    "source": "afrik soir",
-    "date": "2026-11-27T11:00+00:00"
-   },
-   {
-    "titre": "Roseline Layo, une diva au charme magnétique",
-    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGcxeEprenZob0tmMm03M1pvS0dlUDl1UnBXYUM1cmlPblpBS1ZrZVlwek1xV1hpWWxacVZmdDRYdjlYMEk3aHBXWUtYSjRwSkJXaTZmZVIzRGR4OEFoTGpnYUR3TkJpM1BJaEhXN200YjJrNzYtbWc3RWNPSHZSZUhRSEdlRDVtdXgwUzU3ZV93Y1Jr?oc=5",
-    "source": "RFI",
-    "date": "2026-11-25T13:28+00:00"
-   }
-  ],
   "Team Paiya": [],
   "DJ Kedjevara": [],
   "Nash": [
+   {
+    "titre": "Nash ft. KOMMANDER SAMO - MA GBO KA (clip officiel, #cotedivoire )",
+    "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBIQmVOeDZ1bVV1VlZZQmxxdUtUWE1uME5ZLUJicThEQVlHQzU0TnF2Z3pOcVl6X080ZU1vcUIzeTZEdw?oc=5",
+    "source": "YouTube",
+    "date": "2026-11-27T17:45+00:00"
+   },
+   {
+    "titre": "Mazur confirme que le théâtre Nash Mir de Seversk maintient son activité et ses douze emplois",
+    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOREpfdS1ONE5XaVZsSFQ1dUtSY1p3cy1Uc2pQWWxkVnFtbkZpOU90Z2h1Q2lMQWRQbWdqNTdJdUJfUmZUYTl1RTBCSGJMY1l1UnlHUzVyVDUxU255d1lxR0hlRXREU1I0bmZ1UWI3eWtaRUxBMGFXd2cyUzZtR3htSktTTE8wOHFieGpMTHJQbG1ORUkyekZLVGpjMnlyRGNJMW1UTzVpUGFSMjBRWFJuSlFn?oc=5",
+    "source": "Foro3D",
+    "date": "2026-11-27T15:39+00:00"
+   },
    {
     "titre": "Nino Arial, Nash… Cinq humoristes débarquent au cinéma CGR de Bourges pour une soirée stand-up inédite",
     "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQzZ0c3l2RHlHS2ZiQmVHR0pDaXlibmszZGNaOXA1TUhiNkttS190eGhXYjJqVXZhOUNyN3lSd285ZC0xS1lTeXl1MWdQa1lHZWt2TGt2Znd5UnBYSko1VExBYUlUVFFCV000SnN2ZXpQTlBJVTRZUmNkcXpUOXJVVy1CUFJ5akhxT2Y5Mk9CWTZ6TEhha29pUHlZUmdFaklTeXdTaVIyOVpJQm1haTJ1UkhmeDQyZUNZclNZMzhkTEh2dlZweHZWV2JqNmlnNEdEUExkY3pyQ3BQaERLNW5HYmk5YU5STkprMExrLVdxcw?oc=5",
@@ -122,12 +134,6 @@
     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVzVaclJETzFWZWtjamRzOU91T2tyMV9fbE9OTXJzenc5bU5KSHA4UkI1LTBpcnUycUllQi1HZ3NoR0VXeEJaVU9HQktKYzdjdFdLMUVJQl9tNXFJOW1oU2Z4STh0ckpheS10UGJHdFQ3Zl82LVhVM0xfLUVjcGVfOGlqUXRlOG9DV2VjMTJ3Si10LXdMWnVvTC1iOUdFTTFYNHNkaW5JdVhxQWFH?oc=5",
     "source": "Foro3D",
     "date": "2026-11-25T18:04+00:00"
-   },
-   {
-    "titre": "Yard Act, Kate Nash et Peaches à FOCUS Wales 2027 à Wrexham",
-    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1ZLaDUzQjhOeThRZ1JIbUVyLTdYQVBOT1NJaENKU0tVNDFnX2dTUFRfa0tYWnRVeFdNM1pTXzNVYl9TWWdqUFJGZUpJMG91bXBMNGw1d1ZEWllHaU56S3BuTVpBUm1aYlBvRk1SZElwWTAzNmRVTVhUdWdVVjRVbUk2MG95QTRuRmJHV0pIQ25USjB0VGt4bUdnQTlnLW5EemZvTnktSFFDZVJYZVFTb3dlWDFJY1VFMHc?oc=5",
-    "source": "KarloBag.eu",
-    "date": "2026-11-24T22:45+00:00"
    }
   ],
   "Monique Séka": [],
@@ -142,14 +148,7 @@
     "date": "2026-11-25T19:14+00:00"
    }
   ],
-  "Ariel Sheney": [
-   {
-    "titre": "Ariel Sheney annonce « RECONNAISSANCE DAY », un concert autour de son histoire personnelle",
-    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzRjLVg5TXJxQkN6cGlfTDdWZEM5LW4zWURXN2dQS2RHd1d1c0I5UGhIWEhEcjFibnFVTk9NeXNBN0JsazdQZVBXWlRXbTJiN1Zobzhac0NQeThoZURLS3cwVkIxNU5UcmZ2c0owdUhKYUxHclZLY3VxcVk3VHY2d3hNVGRsamM4TXNubHZVWFI3aEJpZlNsZ3pTZjNOYTlMVXFGUHFXa255ZUJCNTZEQ0NjUWh4SzNtQWFQMG1EbkdjSHYxVHc?oc=5",
-    "source": "Linfodrome",
-    "date": "2026-11-25T11:17+00:00"
-   }
-  ],
+  "Ariel Sheney": [],
   "Fadal Dey": [],
   "Kajeem": [],
   "Nayanka Bell": [],
