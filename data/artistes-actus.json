@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-28T17:37+00:00",
+ "genere": "2026-11-28T23:43+00:00",
  "fenetre_heures": 72,
  "erreurs": [],
  "artistes": {
@@ -43,8 +43,8 @@
   "Jeune Morty": [],
   "Philipayne": [],
   "Jeune Lion": [],
-  "KS Bloom": [],
   "Kiff No Beat": [],
+  "KS Bloom": [],
   "Sindika": [],
   "Tiken Jah Fakoly": [
    {
@@ -72,6 +72,12 @@
     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaGZ1U0U2NHFwYUZRdEQ1WkRUUWl5cDYxR1pxQkNFdF9mZEc3V0JWV1RJSzdYdFY3Mnk2UEk1S1Z4V3I3U0RLUE1XN1owOElaenlBTWR6Y29oZUFHeWt2TEM4QVM1OWdkWWF3NWxnQ2l0RVlGN0RHaDJtdUpsR3RRWlpiYWZzazBsWXJZYTBSZFdfMGZQMUJqVzVycGN1Tm5NUTBRX2s1SzZzcXJUUmNz?oc=5",
     "source": "afrik soir",
     "date": "2026-11-27T11:00+00:00"
+   },
+   {
+    "titre": "Côte d’Ivoire-AIP/ Roseline Layo réunit huit chanteuses de six pays dans son nouvel album « Divas »",
+    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLUQ1Y0cwS21BeG15bWdOWjNMRlpFaTBSWU9QWmI2NkdOcEUyVHZVRVdNdUJOcjNLWUtPX2sxb0w3VTNSMDBKdzVaMmZTYlpoaGNtQW1xaHY1bXRnNHkyczg0cWdmNFEtdlpWaElIQWl0OVl2dUhxY0htZW96ZzBYNGRmSjJxd21FanExTU0teWJ6eF82M2tIRFFkLWRFRnBiYWVqc0RQZU81UmZGX25CUWxRWQ?oc=5",
+    "source": "AIP - Agence Ivoirienne de Presse",
+    "date": "2026-11-27T09:21+00:00"
    }
   ],
   "Magic System": [],
@@ -88,14 +94,7 @@
   "Bebi Philip": [],
   "Josey": [],
   "Mix Premier": [],
-  "Meiway": [
-   {
-    "titre": "Abissa 2026 : la 1ere sortie du roi des N’Zima Kotoko, Meiway qui a provoqué une émeute populaire",
-    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTDhtbFFZTVpvQ2lRT1lsa1F2NUVNd1Q4SWY3UEFlV0w1czNZZjBBQzZiQmx1cll4VDR2cThNV2w2RVR5UndaYzFhYkUzZG9OYUV3UVc0VFhrMC1yNnRCalVaOEhVdVdaRHpIUUp0MEo1MnRXaTJjTGVlRGVwdGZOTHRUcnNhWWZUalRHRXMxTHZsZ3Q3TFJDWEtyVHN0MkZJNVd5dlBVazlFQnVkX1RnU0gwUTJKUW9KdFAtaVczSENKSzBHUDVVUV9Ucw?oc=5",
-    "source": "AbidjanTV.net",
-    "date": "2026-11-25T22:21+00:00"
-   }
-  ],
+  "Meiway": [],
   "Soum Bill": [],
   "Shado Chris": [],
   "Fior 2 Bior": [],
@@ -111,6 +110,18 @@
   "Team Paiya": [],
   "DJ Kedjevara": [],
   "Nash": [
+   {
+    "titre": "Kevin Nash, légende de la WWE, répond à ceux qui l’ont traité de paresseux",
+    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQektsR3otQVVXeE1PcXA3b3dLQUZKeGhUdzV1SkdBTGFaTk95UUQyVFpBdkwwenJPZ3NnbUw2SlJKREEwbWVqcjhVSFhaUmYxekFpQVhvTE9fR0p3T2xlQjhOMjNReGtUOE81d3FzRzJVT09ueDBWSi1MWjZUMC1EZm5IUUMxY2pxcGpGUjNXU3k1X2FGcW1DeVNqSEIxMkpXZ2xZQ21WXzBtb3BDRmxlWklhVFZqTVN6eFE4ZUdUVFdOeWZwb0E?oc=5",
+    "source": "www.wrestling-world.com",
+    "date": "2026-11-28T19:00+00:00"
+   },
+   {
+    "titre": "Hans Kraay compare Pharell Nash à Ruben van Bommel après le 4-4 de Jong Ajax",
+    "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xMWtFWTgxTU03MU93ZW5WWWdsRDFUMm1zZk1ZNVNwT3N2MlBpT2RLZXlDM05XUGJEb3JiWEhOSV9zaEYzY1VWYXNVWHFqVnM?oc=5",
+    "source": "懂球帝",
+    "date": "2026-11-27T21:47+00:00"
+   },
    {
     "titre": "Nash ft. KOMMANDER SAMO - MA GBO KA (clip officiel, #cotedivoire )",
     "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBIQmVOeDZ1bVV1VlZZQmxxdUtUWE1uME5ZLUJicThEQVlHQzU0TnF2Z3pOcVl6X080ZU1vcUIzeTZEdw?oc=5",
@@ -128,12 +139,6 @@
     "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQzZ0c3l2RHlHS2ZiQmVHR0pDaXlibmszZGNaOXA1TUhiNkttS190eGhXYjJqVXZhOUNyN3lSd285ZC0xS1lTeXl1MWdQa1lHZWt2TGt2Znd5UnBYSko1VExBYUlUVFFCV000SnN2ZXpQTlBJVTRZUmNkcXpUOXJVVy1CUFJ5akhxT2Y5Mk9CWTZ6TEhha29pUHlZUmdFaklTeXdTaVIyOVpJQm1haTJ1UkhmeDQyZUNZclNZMzhkTEh2dlZweHZWV2JqNmlnNEdEUExkY3pyQ3BQaERLNW5HYmk5YU5STkprMExrLVdxcw?oc=5",
     "source": "Le Berry Républicain",
     "date": "2026-11-26T12:47+00:00"
-   },
-   {
-    "titre": "Graham Nash se souvient de Deja Vu comme d'un disque enregistré dans les tensions",
-    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVzVaclJETzFWZWtjamRzOU91T2tyMV9fbE9OTXJzenc5bU5KSHA4UkI1LTBpcnUycUllQi1HZ3NoR0VXeEJaVU9HQktKYzdjdFdLMUVJQl9tNXFJOW1oU2Z4STh0ckpheS10UGJHdFQ3Zl82LVhVM0xfLUVjcGVfOGlqUXRlOG9DV2VjMTJ3Si10LXdMWnVvTC1iOUdFTTFYNHNkaW5JdVhxQWFH?oc=5",
-    "source": "Foro3D",
-    "date": "2026-11-25T18:04+00:00"
    }
   ],
   "Monique Séka": [],
@@ -143,9 +148,9 @@
   "Aïcha Koné": [
    {
     "titre": "Côte d’Ivoire : Après un an de fuite, le meurtrier présumé d'Aïcha Koné piégé dans un vol en réunion à Odienné",
-    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSGdlOHRienRRMGV1VUJWS2kxWXdlV0hxdWFTWGZTRTdwdzhQUmVmZnpLQldvQjF3Ny1Tbm9XaS1KWTlFcUJRd2xhTXNXTlVUcHUwOVUtdERmV1VRTzVHYkNEQ09kYVRUcE9aMVkyMzlsSG1wM1lwOEVYSFp3S2xRQ0JLVDlqSFoyS0c0a25TRy16VFVMMW0xbW9Ma1ZHU3VKYzVfSW9kOVRYR2RQUV9sUV8xS0VhTHVlaEhhMWNGV2F0RHhOdEdabkxnNU1GVDBBbkg4M3lUYlRwT3dIT1JSR3pjQ2hVRl9TU3c?oc=5",
+    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkhXT2w1Z0Y0Rm56aVVhTk5Gc0dWeXdnZkpHQ01yVVdqNV81eXhGMVJzdmlyNXQtTHVZdDZQMUVabjh3OWhHZ0ZTcF80Vm1PZ1ZyT2lqb0VkWG5SejRXWUFRZ3pfMjA3N1RvcXhiRTdwUUtJN1g0elptU2Zua2ZjV3g2aV9LYUxhUW9wcmZwd1ZzeXpuQ2ZBSmFMVFV5M3JlYjdTaUNVUkdzRzF3cVc3N2hZZkdXMkVpUzhXYThrVktwa2g0djhGbEJPMkN6eGxZV25QS0FxcHd2QUt6QXd5VURuT0pOTGJrcWc?oc=5",
     "source": "Linfodrome",
-    "date": "2026-11-25T19:14+00:00"
+    "date": "2026-11-26T00:04+00:00"
    }
   ],
   "Ariel Sheney": [],
