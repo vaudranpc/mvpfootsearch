@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collage photos — MVP info</title>
+    <script src="header.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #07120c;
+        --panel: #0e1d15;
+        --panel2: #13271c;
+        --line: #1f3a2a;
+        --text: #e8f5ec;
+        --muted: #8fb09b;
+        --accent: #2ee07a;
+        --gold: #ffc53d;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: Montserrat, system-ui, sans-serif;
+      }
+      header.top {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 14px 20px;
+        border-bottom: 1px solid var(--line);
+        background: linear-gradient(90deg, #0b2416, #07120c);
+        flex-wrap: wrap;
+      }
+      header.top h1 {
+        font-family: Anton, Impact, sans-serif;
+        letter-spacing: 1px;
+        font-size: 26px;
+        margin: 0;
+        font-weight: 400;
+      }
+      header.top h1 span {
+        color: var(--accent);
+      }
+      header.top .tag {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .wrap {
+        display: grid;
+        grid-template-columns: minmax(320px, 420px) 1fr;
+        gap: 18px;
+        padding: 18px;
+        max-width: 1500px;
+        margin: 0 auto;
+      }
+      @media (max-width: 960px) {
+        .wrap {
+          grid-template-columns: 1fr;
+          padding: 12px;
+        }
+        .stage {
+          order: -1;
+          position: static !important;
+        }
+      }
+      .panel {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 14px;
+        margin-bottom: 14px;
+      }
+      .panel h2 {
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        color: var(--accent);
+        margin: 0 0 12px;
+      }
+      label {
+        display: block;
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--muted);
+        margin: 10px 0 4px;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+      }
+      input[type="text"],
+      select {
+        width: 100%;
+        background: #081109;
+        color: var(--text);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 8px 10px;
+        font: inherit;
+        font-size: 14px;
+      }
+      input[type="range"] {
+        width: 100%;
+        accent-color: var(--accent);
+      }
+      input[type="color"] {
+        width: 44px;
+        height: 34px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #081109;
+        padding: 2px;
+      }
+      input:focus,
+      select:focus {
+        outline: 2px solid var(--accent);
+        outline-offset: -1px;
+      }
+      .row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+      .inline {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .check {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        color: var(--text);
+        text-transform: none;
+        letter-spacing: 0;
+        font-weight: 600;
+        margin-top: 12px;
+      }
+      button {
+        font: inherit;
+        cursor: pointer;
+        border-radius: 10px;
+        border: 1px solid var(--line);
+        background: var(--panel2);
+        color: var(--text);
+        padding: 9px 14px;
+        font-weight: 700;
+      }
+      button:hover {
+        border-color: var(--accent);
+      }
+      button.primary {
+        background: var(--accent);
+        color: #04140a;
+        border-color: var(--accent);
+        font-weight: 800;
+      }
+      button.primary:hover {
+        filter: brightness(1.08);
+      }
+      .drop {
+        border: 2px dashed var(--line);
+        border-radius: 12px;
+        padding: 18px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 13px;
+        cursor: pointer;
+      }
+      .drop.over,
+      .drop:hover {
+        border-color: var(--accent);
+        color: var(--text);
+      }
+      .drop b {
+        color: var(--accent);
+      }
+      .thumbs {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+        margin-top: 12px;
+      }
+      .thumb {
+        position: relative;
+        border-radius: 8px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        aspect-ratio: 1;
+        background: #081109;
+      }
+      .thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .thumb .n {
+        position: absolute;
+        top: 4px;
+        left: 4px;
+        background: rgba(0, 0, 0, 0.7);
+        font-size: 11px;
+        padding: 1px 6px;
+        border-radius: 6px;
+      }
+      .thumb .acts {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        display: flex;
+        justify-content: space-between;
+        background: rgba(0, 0, 0, 0.65);
+      }
+      .thumb .acts button {
+        padding: 2px 6px;
+        border: 0;
+        background: transparent;
+        border-radius: 0;
+        font-size: 12px;
+      }
+      .thumb .acts button:hover {
+        color: var(--accent);
+      }
+      .hint {
+        font-size: 12px;
+        color: var(--muted);
+        line-height: 1.5;
+        margin: 8px 0 0;
+      }
+      .stage {
+        position: sticky;
+        top: 12px;
+        align-self: start;
+        text-align: center;
+      }
+      .stage .canvasBox {
+        background: repeating-conic-gradient(#0d1a12 0 25%, #0a150e 0 50%) 0 0 /
+          24px 24px;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 14px;
+        display: inline-block;
+        max-width: 100%;
+      }
+      canvas#cv {
+        display: block;
+        max-width: 100%;
+        max-height: 78vh;
+        height: auto;
+        width: auto;
+        border-radius: 4px;
+        cursor: grab;
+        touch-action: none;
+      }
+      canvas#cv.dragging {
+        cursor: grabbing;
+      }
+      .actions {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        margin-top: 14px;
+        flex-wrap: wrap;
+      }
+      .sel {
+        font-size: 12px;
+        color: var(--muted);
+        margin-top: 8px;
+        min-height: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <h1>COLLAGE <span>MVP INFO</span></h1>
+      <div class="tag">
+        1 à 4 photos → montage + logo MVP INFO → téléchargement
+      </div>
+    </header>
+
+    <div class="wrap">
+      <div class="controls">
+        <div class="panel">
+          <h2>1. Photos (max 4)</h2>
+          <div class="drop" id="drop">
+            Glisse tes photos ici, <b>clique pour choisir</b><br />ou colle-les
+            (Ctrl/Cmd + V)
+          </div>
+          <input type="file" id="file" accept="image/*" multiple hidden />
+          <div class="thumbs" id="thumbs"></div>
+          <p class="hint">
+            Sur l'aperçu : <b>glisse</b> une photo pour la recadrer,
+            <b>molette</b> (ou les curseurs ci‑dessous) pour zoomer. Clique une
+            case vide pour ajouter une photo.
+          </p>
+          <div id="cellCtl" style="display: none">
+            <label>Zoom de la photo sélectionnée <span id="zv"></span></label>
+            <input
+              type="range"
+              id="cellZoom"
+              min="1"
+              max="4"
+              step="0.01"
+              value="1"
+            />
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>2. Format & disposition</h2>
+          <div class="row">
+            <div>
+              <label>Format</label>
+              <select id="format">
+                <option value="1080x1350" selected>
+                  Portrait 4:5 (1080×1350)
+                </option>
+                <option value="1080x1080">Carré (1080×1080)</option>
+                <option value="1080x1920">Story (1080×1920)</option>
+                <option value="1920x1080">Paysage (1920×1080)</option>
+              </select>
+            </div>
+            <div>
+              <label>Disposition</label>
+              <select id="layout"></select>
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label>Espacement <span id="gv"></span></label>
+              <input type="range" id="gap" min="0" max="60" value="14" />
+            </div>
+            <div>
+              <label>Arrondi <span id="rv"></span></label>
+              <input type="range" id="radius" min="0" max="60" value="0" />
+            </div>
+          </div>
+          <label>Couleur de fond / bordure</label>
+          <div class="inline">
+            <input type="color" id="bg" value="#ffffff" /><span
+              class="hint"
+              style="margin: 0"
+              >blanc comme l'exemple</span
+            >
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>3. Texte / logo</h2>
+          <label>Texte</label>
+          <input type="text" id="txt" value="MVP INFO" />
+          <div class="row">
+            <div>
+              <label>Style</label>
+              <select id="style">
+                <option value="stack" selected>Empilé (MVP / INFO)</option>
+                <option value="line">Une ligne</option>
+              </select>
+            </div>
+            <div>
+              <label>Position</label>
+              <select id="pos">
+                <option value="tr" selected>Haut droite</option>
+                <option value="tl">Haut gauche</option>
+                <option value="br">Bas droite</option>
+                <option value="bl">Bas gauche</option>
+                <option value="c">Centre</option>
+              </select>
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label>Taille <span id="sv"></span></label>
+              <input type="range" id="size" min="30" max="260" value="90" />
+            </div>
+            <div>
+              <label>Marge <span id="mv"></span></label>
+              <input type="range" id="margin" min="0" max="200" value="50" />
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label>Couleur 1er mot</label>
+              <input type="color" id="c1" value="#2ee07a" />
+            </div>
+            <div>
+              <label>Couleur suite</label>
+              <input type="color" id="c2" value="#ffffff" />
+            </div>
+          </div>
+          <label class="check"
+            ><input type="checkbox" id="shadow" checked /> Ombre
+            (lisibilité)</label
+          >
+          <label class="check"
+            ><input type="checkbox" id="pill" /> Fond sombre derrière le
+            texte</label
+          >
+        </div>
+      </div>
+
+      <div class="stage">
+        <div class="canvasBox">
+          <canvas id="cv" width="1080" height="1350"></canvas>
+        </div>
+        <div class="sel" id="selInfo"></div>
+        <div class="actions">
+          <select id="ext" style="width: auto">
+            <option value="png">PNG</option>
+            <option value="jpg" selected>JPG (plus léger)</option>
+          </select>
+          <button class="primary" id="dl">⬇ Télécharger l'image</button>
+          <button id="reset">Tout effacer</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (() => {
+        const $ = (id) => document.getElementById(id);
+        const cv = $("cv"),
+          ctx = cv.getContext("2d");
+        const MAX = 4;
+        /** photos: {img, url, zoom, ox, oy} — ox/oy in [-1,1] = cadrage horizontal/vertical */
+        let photos = [];
+        let selected = -1;
+        let rects = [];
+
+        const LAYOUTS = {
+          1: [["full", "Plein cadre"]],
+          2: [
+            ["cols", "Côte à côte"],
+            ["rows", "L'une sur l'autre"],
+          ],
+          3: [
+            ["bigLeft", "1 grande à gauche + 2"],
+            ["bigTop", "1 grande en haut + 2"],
+            ["cols3", "3 colonnes"],
+            ["rows3", "3 lignes"],
+          ],
+          4: [
+            ["grid", "Grille 2×2"],
+            ["bigTop3", "1 grande en haut + 3"],
+            ["bigLeft3", "1 grande à gauche + 3"],
+          ],
+        };
+
+        function computeRects(W, H, g, n, layout) {
+          const x = g,
+            y = g,
+            w = W - 2 * g,
+            h = H - 2 * g;
+          const half = (len) => (len - g) / 2;
+          const third = (len) => (len - 2 * g) / 3;
+          const R = (x, y, w, h) => ({ x, y, w, h });
+          switch (n <= 0 ? 1 : n) {
+            case 1:
+              return [R(x, y, w, h)];
+            case 2:
+              if (layout === "rows")
+                return [R(x, y, w, half(h)), R(x, y + half(h) + g, w, half(h))];
+              return [R(x, y, half(w), h), R(x + half(w) + g, y, half(w), h)];
+            case 3: {
+              if (layout === "bigTop")
+                return [
+                  R(x, y, w, half(h)),
+                  R(x, y + half(h) + g, half(w), half(h)),
+                  R(x + half(w) + g, y + half(h) + g, half(w), half(h)),
+                ];
+              if (layout === "cols3")
+                return [0, 1, 2].map((i) =>
+                  R(x + i * (third(w) + g), y, third(w), h),
+                );
+              if (layout === "rows3")
+                return [0, 1, 2].map((i) =>
+                  R(x, y + i * (third(h) + g), w, third(h)),
+                );
+              return [
+                R(x, y, half(w), h),
+                R(x + half(w) + g, y, half(w), half(h)),
+                R(x + half(w) + g, y + half(h) + g, half(w), half(h)),
+              ];
+            }
+            default: {
+              if (layout === "bigTop3") {
+                const th = (h - g) * 0.6,
+                  bh = h - g - th;
+                return [
+                  R(x, y, w, th),
+                  ...[0, 1, 2].map((i) =>
+                    R(x + i * (third(w) + g), y + th + g, third(w), bh),
+                  ),
+                ];
+              }
+              if (layout === "bigLeft3") {
+                const lw = (w - g) * 0.6,
+                  rw = w - g - lw;
+                return [
+                  R(x, y, lw, h),
+                  ...[0, 1, 2].map((i) =>
+                    R(x + lw + g, y + i * (third(h) + g), rw, third(h)),
+                  ),
+                ];
+              }
+              return [
+                R(x, y, half(w), half(h)),
+                R(x + half(w) + g, y, half(w), half(h)),
+                R(x, y + half(h) + g, half(w), half(h)),
+                R(x + half(w) + g, y + half(h) + g, half(w), half(h)),
+              ];
+            }
+          }
+        }
+
+        function roundPath(r, rad) {
+          rad = Math.min(rad, r.w / 2, r.h / 2);
+          ctx.beginPath();
+          ctx.moveTo(r.x + rad, r.y);
+          ctx.arcTo(r.x + r.w, r.y, r.x + r.w, r.y + r.h, rad);
+          ctx.arcTo(r.x + r.w, r.y + r.h, r.x, r.y + r.h, rad);
+          ctx.arcTo(r.x, r.y + r.h, r.x, r.y, rad);
+          ctx.arcTo(r.x, r.y, r.x + r.w, r.y, rad);
+          ctx.closePath();
+        }
+
+        function geom(p, r) {
+          const iw = p.img.naturalWidth,
+            ih = p.img.naturalHeight;
+          const s = Math.max(r.w / iw, r.h / ih) * p.zoom;
+          const dw = iw * s,
+            dh = ih * s;
+          return {
+            dw,
+            dh,
+            dx: r.x - ((dw - r.w) * (p.ox + 1)) / 2,
+            dy: r.y - ((dh - r.h) * (p.oy + 1)) / 2,
+          };
+        }
+
+        function populateLayouts() {
+          const n = Math.max(1, photos.length);
+          const sel = $("layout"),
+            prev = sel.value;
+          sel.innerHTML = LAYOUTS[n]
+            .map(([v, t]) => `<option value="${v}">${t}</option>`)
+            .join("");
+          if (LAYOUTS[n].some(([v]) => v === prev)) sel.value = prev;
+          sel.disabled = n === 1;
+        }
+
+        function drawLogo(W, H) {
+          const raw = $("txt").value.trim();
+          if (!raw) return;
+          const size = +$("size").value,
+            margin = +$("margin").value,
+            pos = $("pos").value;
+          const parts = raw.split(/\s+/);
+          const first = parts[0],
+            rest = parts.slice(1).join(" ");
+          const c1 = $("c1").value,
+            c2 = $("c2").value;
+          // lines: [{text, size, color}]
+          let lines;
+          if ($("style").value === "stack" && rest) {
+            lines = [
+              { t: first, s: size * 0.62, c: c1 },
+              { t: rest, s: size, c: c2 },
+            ];
+          } else {
+            lines = [
+              {
+                segs: [
+                  { t: first, c: c1 },
+                  ...(rest ? [{ t: " " + rest, c: c2 }] : []),
+                ],
+                s: size,
+              },
+            ];
+          }
+          const font = (s) => `400 ${s}px Anton, Impact, sans-serif`;
+          const gapL = size * 0.06;
+          let blockW = 0,
+            blockH = 0;
+          for (const L of lines) {
+            ctx.font = font(L.s);
+            const txt = L.t ?? L.segs.map((s) => s.t).join("");
+            const m = ctx.measureText(txt);
+            L.w = m.width;
+            L.asc = m.actualBoundingBoxAscent || L.s * 0.8;
+            L.desc = m.actualBoundingBoxDescent || L.s * 0.05;
+            blockW = Math.max(blockW, L.w);
+            blockH += L.asc + L.desc;
+          }
+          blockH += gapL * (lines.length - 1);
+
+          const align =
+            pos === "c" ? "center" : pos.endsWith("r") ? "right" : "left";
+          let bx =
+            align === "left"
+              ? margin
+              : align === "right"
+                ? W - margin - blockW
+                : (W - blockW) / 2;
+          let by =
+            pos === "c"
+              ? (H - blockH) / 2
+              : pos.startsWith("t")
+                ? margin
+                : H - margin - blockH;
+
+          if ($("pill").checked) {
+            const pad = size * 0.22;
+            ctx.save();
+            ctx.fillStyle = "rgba(0,0,0,0.55)";
+            roundPath(
+              {
+                x: bx - pad,
+                y: by - pad,
+                w: blockW + 2 * pad,
+                h: blockH + 2 * pad,
+              },
+              pad,
+            );
+            ctx.fill();
+            ctx.restore();
+          }
+
+          ctx.save();
+          if ($("shadow").checked) {
+            ctx.shadowColor = "rgba(0,0,0,0.65)";
+            ctx.shadowBlur = size * 0.18;
+            ctx.shadowOffsetY = size * 0.03;
+          }
+          ctx.textBaseline = "alphabetic";
+          let cy = by;
+          for (const L of lines) {
+            ctx.font = font(L.s);
+            const lx =
+              align === "left"
+                ? bx
+                : align === "right"
+                  ? bx + blockW - L.w
+                  : bx + (blockW - L.w) / 2;
+            const baseY = cy + L.asc;
+            if (L.t != null) {
+              ctx.fillStyle = L.c;
+              ctx.fillText(L.t, lx, baseY);
+            } else {
+              let sx = lx;
+              for (const s of L.segs) {
+                ctx.fillStyle = s.c;
+                ctx.fillText(s.t, sx, baseY);
+                sx += ctx.measureText(s.t).width;
+              }
+            }
+            cy += L.asc + L.desc + gapL;
+          }
+          ctx.restore();
+        }
+
+        function render(forExport = false) {
+          const [W, H] = $("format").value.split("x").map(Number);
+          if (cv.width !== W || cv.height !== H) {
+            cv.width = W;
+            cv.height = H;
+          }
+          const g = +$("gap").value,
+            rad = +$("radius").value;
+          ctx.fillStyle = $("bg").value;
+          ctx.fillRect(0, 0, W, H);
+          const n = Math.max(1, photos.length);
+          rects = computeRects(W, H, g, n, $("layout").value);
+
+          rects.forEach((r, i) => {
+            const p = photos[i];
+            ctx.save();
+            roundPath(r, rad);
+            ctx.clip();
+            if (p) {
+              const { dw, dh, dx, dy } = geom(p, r);
+              ctx.drawImage(p.img, dx, dy, dw, dh);
+            } else {
+              ctx.fillStyle = "#1a2b20";
+              ctx.fillRect(r.x, r.y, r.w, r.h);
+              ctx.fillStyle = "#8fb09b";
+              ctx.textAlign = "center";
+              ctx.textBaseline = "middle";
+              ctx.font = "700 40px Montserrat, sans-serif";
+              ctx.fillText("+ Ajouter une photo", r.x + r.w / 2, r.y + r.h / 2);
+              ctx.textAlign = "left";
+            }
+            ctx.restore();
+            if (!forExport && i === selected && p) {
+              ctx.save();
+              ctx.strokeStyle = "#2ee07a";
+              ctx.lineWidth = 6;
+              ctx.setLineDash([18, 12]);
+              roundPath(
+                { x: r.x + 3, y: r.y + 3, w: r.w - 6, h: r.h - 6 },
+                rad,
+              );
+              ctx.stroke();
+              ctx.restore();
+            }
+          });
+          drawLogo(W, H);
+        }
+
+        function updateLabels() {
+          $("gv").textContent = $("gap").value + "px";
+          $("rv").textContent = $("radius").value + "px";
+          $("sv").textContent = $("size").value + "px";
+          $("mv").textContent = $("margin").value + "px";
+          const p = photos[selected];
+          $("cellCtl").style.display = p ? "" : "none";
+          if (p) {
+            $("cellZoom").value = p.zoom;
+            $("zv").textContent = "×" + p.zoom.toFixed(2);
+          }
+          $("selInfo").textContent = p
+            ? `Photo ${selected + 1} sélectionnée — glisse pour recadrer`
+            : "";
+        }
+
+        function refreshThumbs() {
+          $("thumbs").innerHTML = photos
+            .map(
+              (p, i) => `
+      <div class="thumb"><img src="${p.url}" alt="" /><span class="n">${i + 1}</span>
+        <div class="acts">
+          <button data-a="left" data-i="${i}" title="Déplacer avant">◀</button>
+          <button data-a="del" data-i="${i}" title="Supprimer">✕</button>
+          <button data-a="right" data-i="${i}" title="Déplacer après">▶</button>
+        </div></div>`,
+            )
+            .join("");
+        }
+
+        function all() {
+          populateLayouts();
+          refreshThumbs();
+          updateLabels();
+          render();
+        }
+
+        let replaceIndex = -1;
+        function addFiles(files) {
+          const imgs = [...files].filter((f) => f.type.startsWith("image/"));
+          imgs.forEach((f) => {
+            const url = URL.createObjectURL(f);
+            const img = new Image();
+            img.onload = () => {
+              const entry = { img, url, zoom: 1, ox: 0, oy: -0.4 }; // léger cadrage vers le haut (visages)
+              if (replaceIndex >= 0 && replaceIndex < photos.length) {
+                URL.revokeObjectURL(photos[replaceIndex].url);
+                photos[replaceIndex] = entry;
+                replaceIndex = -1;
+              } else if (photos.length < MAX) photos.push(entry);
+              else {
+                URL.revokeObjectURL(url);
+                return;
+              }
+              all();
+            };
+            img.src = url;
+          });
+          if (photos.length + imgs.length > MAX && replaceIndex < 0)
+            alert("Maximum 4 photos : les photos en trop sont ignorées.");
+        }
+
+        // Inputs
+        $("file").addEventListener("change", (e) => {
+          addFiles(e.target.files);
+          e.target.value = "";
+        });
+        const drop = $("drop");
+        drop.addEventListener("click", () => {
+          replaceIndex = -1;
+          $("file").click();
+        });
+        ["dragover", "dragenter"].forEach((ev) =>
+          document.addEventListener(ev, (e) => {
+            e.preventDefault();
+            drop.classList.add("over");
+          }),
+        );
+        ["dragleave", "drop"].forEach((ev) =>
+          document.addEventListener(ev, (e) => {
+            e.preventDefault();
+            drop.classList.remove("over");
+          }),
+        );
+        document.addEventListener("drop", (e) => {
+          if (e.dataTransfer?.files?.length) addFiles(e.dataTransfer.files);
+        });
+        document.addEventListener("paste", (e) => {
+          const files = [...(e.clipboardData?.items || [])]
+            .filter((it) => it.type.startsWith("image/"))
+            .map((it) => it.getAsFile());
+          if (files.length) addFiles(files);
+        });
+
+        $("thumbs").addEventListener("click", (e) => {
+          const b = e.target.closest("button");
+          if (!b) return;
+          const i = +b.dataset.i,
+            a = b.dataset.a;
+          if (a === "del") {
+            URL.revokeObjectURL(photos[i].url);
+            photos.splice(i, 1);
+            selected = -1;
+          }
+          if (a === "left" && i > 0)
+            [photos[i - 1], photos[i]] = [photos[i], photos[i - 1]];
+          if (a === "right" && i < photos.length - 1)
+            [photos[i + 1], photos[i]] = [photos[i], photos[i + 1]];
+          all();
+        });
+
+        [
+          "format",
+          "layout",
+          "gap",
+          "radius",
+          "bg",
+          "txt",
+          "style",
+          "pos",
+          "size",
+          "margin",
+          "c1",
+          "c2",
+          "shadow",
+          "pill",
+        ].forEach((id) =>
+          $(id).addEventListener("input", () => {
+            updateLabels();
+            render();
+          }),
+        );
+        $("cellZoom").addEventListener("input", (e) => {
+          const p = photos[selected];
+          if (p) {
+            p.zoom = +e.target.value;
+            updateLabels();
+            render();
+          }
+        });
+
+        // Canvas interaction: select / pan / zoom
+        const toCanvas = (e) => {
+          const b = cv.getBoundingClientRect();
+          return {
+            x: ((e.clientX - b.left) * cv.width) / b.width,
+            y: ((e.clientY - b.top) * cv.height) / b.height,
+          };
+        };
+        const hit = (pt) =>
+          rects.findIndex(
+            (r) =>
+              pt.x >= r.x &&
+              pt.x <= r.x + r.w &&
+              pt.y >= r.y &&
+              pt.y <= r.y + r.h,
+          );
+        let drag = null;
+        cv.addEventListener("pointerdown", (e) => {
+          const pt = toCanvas(e),
+            i = hit(pt);
+          if (i < 0) return;
+          if (!photos[i]) {
+            replaceIndex = -1;
+            $("file").click();
+            return;
+          }
+          selected = i;
+          drag = { i, last: pt };
+          cv.setPointerCapture(e.pointerId);
+          cv.classList.add("dragging");
+          updateLabels();
+          render();
+        });
+        cv.addEventListener("pointermove", (e) => {
+          if (!drag) return;
+          const pt = toCanvas(e),
+            p = photos[drag.i],
+            r = rects[drag.i];
+          const { dw, dh } = geom(p, r);
+          const mx = pt.x - drag.last.x,
+            my = pt.y - drag.last.y;
+          if (dw - r.w > 0.5)
+            p.ox = Math.max(-1, Math.min(1, p.ox - (2 * mx) / (dw - r.w)));
+          if (dh - r.h > 0.5)
+            p.oy = Math.max(-1, Math.min(1, p.oy - (2 * my) / (dh - r.h)));
+          drag.last = pt;
+          render();
+        });
+        const endDrag = () => {
+          drag = null;
+          cv.classList.remove("dragging");
+        };
+        cv.addEventListener("pointerup", endDrag);
+        cv.addEventListener("pointercancel", endDrag);
+        cv.addEventListener("dblclick", (e) => {
+          const i = hit(toCanvas(e));
+          if (i >= 0 && photos[i]) {
+            replaceIndex = i;
+            $("file").click();
+          }
+        });
+        cv.addEventListener(
+          "wheel",
+          (e) => {
+            const i = hit(toCanvas(e));
+            const p = photos[i];
+            if (!p) return;
+            e.preventDefault();
+            p.zoom = Math.max(
+              1,
+              Math.min(4, p.zoom * (e.deltaY < 0 ? 1.06 : 1 / 1.06)),
+            );
+            selected = i;
+            updateLabels();
+            render();
+          },
+          { passive: false },
+        );
+
+        // Download
+        $("dl").addEventListener("click", () => {
+          if (!photos.length) {
+            alert("Ajoute au moins une photo.");
+            return;
+          }
+          render(true);
+          const jpg = $("ext").value === "jpg";
+          cv.toBlob(
+            (blob) => {
+              const a = document.createElement("a");
+              const d = new Date(),
+                pad = (v) => String(v).padStart(2, "0");
+              a.download = `mvp-info-${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}-${pad(d.getHours())}${pad(d.getMinutes())}${pad(d.getSeconds())}.${jpg ? "jpg" : "png"}`;
+              a.href = URL.createObjectURL(blob);
+              a.click();
+              setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+              render();
+            },
+            jpg ? "image/jpeg" : "image/png",
+            0.93,
+          );
+        });
+
+        $("reset").addEventListener("click", () => {
+          photos.forEach((p) => URL.revokeObjectURL(p.url));
+          photos = [];
+          selected = -1;
+          all();
+        });
+
+        all();
+        (document.fonts
+          ? Promise.all([
+              document.fonts.load("90px Anton"),
+              document.fonts.load("700 40px Montserrat"),
+            ])
+          : Promise.resolve()
+        )
+          .then(() => render())
+          .catch(() => render());
+      })();
+    </script>
+  </body>
+</html>
