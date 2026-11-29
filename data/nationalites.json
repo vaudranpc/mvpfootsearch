@@ -327,7 +327,7 @@
  "bnxn": {
   "nom": "BNXN",
   "statut": null,
-  "verifie": "2026-10-19T09:02+00:00"
+  "verifie": "2026-11-29T07:38+00:00"
  },
  "booba": {
   "nom": "Booba",
@@ -429,6 +429,16 @@
   "statut": "autre",
   "verifie": "2026-11-13T19:49+00:00"
  },
+ "ckay": {
+  "nom": "CKay",
+  "statut": "autre",
+  "verifie": "2026-11-29T07:38+00:00"
+ },
+ "coldplay": {
+  "nom": "Coldplay",
+  "statut": "autre",
+  "verifie": "2026-11-29T07:38+00:00"
+ },
  "consoul trainin": {
   "nom": "Consoul Trainin",
   "statut": null,
@@ -452,7 +462,7 @@
  "crayon": {
   "nom": "Crayon",
   "statut": null,
-  "verifie": "2026-11-15T16:25+00:00"
+  "verifie": "2026-11-29T07:38+00:00"
  },
  "da uzi": {
   "nom": "DA Uzi",
@@ -547,7 +557,7 @@
  "dj kerozen": {
   "nom": "DJ KEROZEN",
   "statut": null,
-  "verifie": "2026-11-10T07:26+00:00"
+  "verifie": "2026-11-29T07:38+00:00"
  },
  "dj ram s": {
   "nom": "Dj Ram's",
@@ -589,6 +599,11 @@
   "statut": null,
   "verifie": "2026-10-27T15:25+00:00"
  },
+ "dopenation": {
+  "nom": "DopeNation",
+  "statut": "autre",
+  "verifie": "2026-11-29T07:38+00:00"
+ },
  "dosseh": {
   "nom": "Dosseh",
   "statut": "autre",
@@ -598,6 +613,11 @@
   "nom": "døpelym",
   "statut": "ivoirien",
   "verifie": "2026-10-19T02:50+00:00"
+ },
+ "dr yaro": {
+  "nom": "Dr. Yaro",
+  "statut": "autre",
+  "verifie": "2026-11-29T07:38+00:00"
  },
  "drake": {
   "nom": "Drake",
@@ -653,6 +673,11 @@
   "nom": "elyslime!",
   "statut": null,
   "verifie": "2026-11-19T11:50+00:00"
+ },
+ "emma a": {
+  "nom": "Emma'a",
+  "statut": "autre",
+  "verifie": "2026-11-29T07:38+00:00"
  },
  "enfant noir": {
   "nom": "Enfant Noir",
@@ -868,6 +893,11 @@
   "nom": "Haut Niveau 225",
   "statut": null,
   "verifie": "2026-10-30T18:04+00:00"
+ },
+ "henri pfr": {
+  "nom": "Henri PFR",
+  "statut": "autre",
+  "verifie": "2026-11-29T07:38+00:00"
  },
  "heroe": {
   "nom": "Heroe",
@@ -1099,6 +1129,11 @@
   "statut": "autre",
   "verifie": "2026-11-26T17:02+00:00"
  },
+ "kapa boy": {
+  "nom": "Kapa Boy",
+  "statut": null,
+  "verifie": "2026-11-29T07:38+00:00"
+ },
  "karol g": {
   "nom": "KAROL G",
   "statut": "autre",
@@ -1207,7 +1242,7 @@
  "kulturr": {
   "nom": "kulturr",
   "statut": null,
-  "verifie": "2026-10-19T09:02+00:00"
+  "verifie": "2026-11-29T07:38+00:00"
  },
  "kuluna": {
   "nom": "Kuluna",
@@ -1402,7 +1437,7 @@
  "livingston": {
   "nom": "Livingston",
   "statut": null,
-  "verifie": "2026-11-15T16:25+00:00"
+  "verifie": "2026-11-29T07:38+00:00"
  },
  "loe shimmy": {
   "nom": "Loe Shimmy",
@@ -2267,7 +2302,7 @@
  "tems": {
   "nom": "Tems",
   "statut": null,
-  "verifie": "2026-11-19T11:50+00:00"
+  "verifie": "2026-11-29T07:38+00:00"
  },
  "thahomey": {
   "nom": "ThaHomey",
@@ -2363,6 +2398,11 @@
   "nom": "TWRP",
   "statut": null,
   "verifie": "2026-10-19T02:50+00:00"
+ },
+ "txc": {
+  "nom": "TXC",
+  "statut": null,
+  "verifie": "2026-11-29T07:38+00:00"
  },
  "udeyfa": {
   "nom": "Udeyfa",

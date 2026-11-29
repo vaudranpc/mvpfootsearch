@@ -1,22 +1,8 @@
 {
- "genere": "2026-11-28T23:43+00:00",
+ "genere": "2026-11-29T07:38+00:00",
  "fenetre_heures": 72,
  "erreurs": [],
  "artistes": {
-  "Didi B": [
-   {
-    "titre": "Didi B, Shogun in Lagos : l'album avec Davido, Tayc et Phyno",
-    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1V3TTF4ZGFTOEprQzZNdUVHZ0thRnI1MTJJRENWZjVDSEhRdU1FY1E0Uk53MGo1MlNIdmI3WWdtMGR3RTdiM1VzeHRicE5OUGhyajU4UFU0bHJVcTUxZ3NnaEVzeUdZMDY5RFpCSjVjLXdURHI1WW13TW5wX25kVVpDSWJBTzB4?oc=5",
-    "source": "Nil Mirum _ Buzz - Actualité - People",
-    "date": "2026-11-27T23:19+00:00"
-   },
-   {
-    "titre": "Didi B sort « Shogun in Lagos », avec Davido et Tayc",
-    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZTy14QzR3X2JoM1htRzJRb25URi12a2lmbmtxeThpTTE5YWZ0SDdIWnNKWXdwUUZObVUtZE5pUkNkeVR2NUhMSXFxSVpTMncwemNkRkh1V0I1dDYyb3h6djZjMU5XSVNkXzVUUzZpSQ?oc=5",
-    "source": "AfrikMag",
-    "date": "2026-11-27T14:05+00:00"
-   }
-  ],
   "Himra": [
    {
     "titre": "La guerre est déclarée entre Himra et Booba : les faits",
@@ -31,20 +17,34 @@
     "date": "2026-11-27T08:45+00:00"
    }
   ],
-  "døpelym": [],
-  "Suspect 95": [
+  "Didi B": [
    {
-    "titre": "Suspect 95 : « Parfois, c’est ma femme qui paye tout »",
-    "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55OU1jcU1TS0MtRDZ4VnpseXlaa3RYMk9pY19iRTd6ajMyNjZYbjNadDg3Z2d2cWRWTFhONVkyWUNZV1JaaFNJOTN5N3hKN0tjSTNjdmp5bkZoczFuNzhkUE96NWJiNm9UNi1EUXBqcVRXZV9p?oc=5",
-    "source": "L-FRII",
-    "date": "2026-11-26T00:20+00:00"
+    "titre": "Didi B, Shogun in Lagos : l'album avec Davido, Tayc et Phyno",
+    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1V3TTF4ZGFTOEprQzZNdUVHZ0thRnI1MTJJRENWZjVDSEhRdU1FY1E0Uk53MGo1MlNIdmI3WWdtMGR3RTdiM1VzeHRicE5OUGhyajU4UFU0bHJVcTUxZ3NnaEVzeUdZMDY5RFpCSjVjLXdURHI1WW13TW5wX25kVVpDSWJBTzB4?oc=5",
+    "source": "Nil Mirum _ Buzz - Actualité - People",
+    "date": "2026-11-27T23:19+00:00"
+   },
+   {
+    "titre": "Didi B sort « Shogun in Lagos », avec Davido et Tayc",
+    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZTy14QzR3X2JoM1htRzJRb25URi12a2lmbmtxeThpTTE5YWZ0SDdIWnNKWXdwUUZObVUtZE5pUkNkeVR2NUhMSXFxSVpTMncwemNkRkh1V0I1dDYyb3h6djZjMU5XSVNkXzVUUzZpSQ?oc=5",
+    "source": "AfrikMag",
+    "date": "2026-11-27T14:05+00:00"
    }
   ],
+  "døpelym": [],
+  "Suspect 95": [],
   "Jeune Morty": [],
   "Philipayne": [],
-  "Jeune Lion": [],
   "Kiff No Beat": [],
-  "KS Bloom": [],
+  "Jeune Lion": [],
+  "KS Bloom": [
+   {
+    "titre": "KS Bloom, les mots de la rue pour parler de Dieu",
+    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU1d4QnhBY2d6NmlsVGZ2OTBaMTVlLXZfVzhWYmhlR0QwcTlSdy1fbDJraXNQNlJVOFBEUm55ajhUdWQzYTVaMFNDemlqUXFnRmJwbzR1U1Q4YmlPQ1E1UXR1a3p3RW4wNlJQdkFLb0hTdW5JcW5za1BPUzctSDBQQWRQN2c0SFlqaWRUQmZTTGgyMmVoRVp0VmRPUzcwTjZlQUtldzhB?oc=5",
+    "source": "Europe 1",
+    "date": "2026-11-29T05:50+00:00"
+   }
+  ],
   "Sindika": [],
   "Tiken Jah Fakoly": [
    {
@@ -72,12 +72,6 @@
     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaGZ1U0U2NHFwYUZRdEQ1WkRUUWl5cDYxR1pxQkNFdF9mZEc3V0JWV1RJSzdYdFY3Mnk2UEk1S1Z4V3I3U0RLUE1XN1owOElaenlBTWR6Y29oZUFHeWt2TEM4QVM1OWdkWWF3NWxnQ2l0RVlGN0RHaDJtdUpsR3RRWlpiYWZzazBsWXJZYTBSZFdfMGZQMUJqVzVycGN1Tm5NUTBRX2s1SzZzcXJUUmNz?oc=5",
     "source": "afrik soir",
     "date": "2026-11-27T11:00+00:00"
-   },
-   {
-    "titre": "Côte d’Ivoire-AIP/ Roseline Layo réunit huit chanteuses de six pays dans son nouvel album « Divas »",
-    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLUQ1Y0cwS21BeG15bWdOWjNMRlpFaTBSWU9QWmI2NkdOcEUyVHZVRVdNdUJOcjNLWUtPX2sxb0w3VTNSMDBKdzVaMmZTYlpoaGNtQW1xaHY1bXRnNHkyczg0cWdmNFEtdlpWaElIQWl0OVl2dUhxY0htZW96ZzBYNGRmSjJxd21FanExTU0teWJ6eF82M2tIRFFkLWRFRnBiYWVqc0RQZU81UmZGX25CUWxRWQ?oc=5",
-    "source": "AIP - Agence Ivoirienne de Presse",
-    "date": "2026-11-27T09:21+00:00"
    }
   ],
   "Magic System": [],
@@ -111,12 +105,6 @@
   "DJ Kedjevara": [],
   "Nash": [
    {
-    "titre": "Kevin Nash, légende de la WWE, répond à ceux qui l’ont traité de paresseux",
-    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQektsR3otQVVXeE1PcXA3b3dLQUZKeGhUdzV1SkdBTGFaTk95UUQyVFpBdkwwenJPZ3NnbUw2SlJKREEwbWVqcjhVSFhaUmYxekFpQVhvTE9fR0p3T2xlQjhOMjNReGtUOE81d3FzRzJVT09ueDBWSi1MWjZUMC1EZm5IUUMxY2pxcGpGUjNXU3k1X2FGcW1DeVNqSEIxMkpXZ2xZQ21WXzBtb3BDRmxlWklhVFZqTVN6eFE4ZUdUVFdOeWZwb0E?oc=5",
-    "source": "www.wrestling-world.com",
-    "date": "2026-11-28T19:00+00:00"
-   },
-   {
     "titre": "Hans Kraay compare Pharell Nash à Ruben van Bommel après le 4-4 de Jong Ajax",
     "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xMWtFWTgxTU03MU93ZW5WWWdsRDFUMm1zZk1ZNVNwT3N2MlBpT2RLZXlDM05XUGJEb3JiWEhOSV9zaEYzY1VWYXNVWHFqVnM?oc=5",
     "source": "懂球帝",
@@ -145,14 +133,7 @@
   "Gadji Céli": [],
   "Lil Jay Bingerack": [],
   "Yabongo Lova": [],
-  "Aïcha Koné": [
-   {
-    "titre": "Côte d’Ivoire : Après un an de fuite, le meurtrier présumé d'Aïcha Koné piégé dans un vol en réunion à Odienné",
-    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkhXT2w1Z0Y0Rm56aVVhTk5Gc0dWeXdnZkpHQ01yVVdqNV81eXhGMVJzdmlyNXQtTHVZdDZQMUVabjh3OWhHZ0ZTcF80Vm1PZ1ZyT2lqb0VkWG5SejRXWUFRZ3pfMjA3N1RvcXhiRTdwUUtJN1g0elptU2Zua2ZjV3g2aV9LYUxhUW9wcmZwd1ZzeXpuQ2ZBSmFMVFV5M3JlYjdTaUNVUkdzRzF3cVc3N2hZZkdXMkVpUzhXYThrVktwa2g0djhGbEJPMkN6eGxZV25QS0FxcHd2QUt6QXd5VURuT0pOTGJrcWc?oc=5",
-    "source": "Linfodrome",
-    "date": "2026-11-26T00:04+00:00"
-   }
-  ],
+  "Aïcha Koné": [],
   "Ariel Sheney": [],
   "Fadal Dey": [],
   "Kajeem": [],
