@@ -1,14 +1,20 @@
 {
- "genere": "2026-12-01T05:51+00:00",
+ "genere": "2026-12-02T02:54+00:00",
  "fenetre_heures": 72,
  "erreurs": [],
  "artistes": {
   "Himra": [
    {
+    "titre": "Booba relance le clash avec Himra autour de « Ça mousse », le rappeur ivoirien réplique",
+    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjRMazlrQVZrMlVPTll6bjdPWG5Xby1Za2tieXkyaGtHVXpQZDR1YjFjY3ZQLUlpMllPSmIxY0p4cUJkYXd0VUhpRGZTR2ppcTl3S21YNmV1NzVmOFhoSWhQa1l5Y1h2aHg0VjRZbWlDWE4xNFFPWVdvX1p6TVl4OFU5M2oyY0Q1OHpUVkxuQ0tIdm9KUkhoMVM1S3cwbm9yaXV1NEVId1BXeVROQ0dyRVRJM0I?oc=5",
+    "source": "Rap2France",
+    "date": "2026-12-01T12:32+00:00"
+   },
+   {
     "titre": "Primud 2026: Après Didi B et Himra, c’est au tour de TRK d’occuper le trône du rap ivoire",
     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUVFalQ4NUpBVGttVW5WZVk0TFFlOUEtNWc5cXozMVVoUU91cW4wcjVDT0tyQ1FnNWhuYTk0TTdkcnNDMWR3Sk4yQTRyclVYTnIxQmpkZTBjRFZzWVd4TDR3eVF1NTUtRmpWVkQ3c2hsZmtOVmNOZ0xON29ZR0JZWElUOHBJcFJmUEh5aUw1WFJfaEtiY3JUNXlSZmUxSUZtYWpNZjdwOU01UFVNNG1KWUxSRlF2eHozVjl0VXlmX3dZSW1tWWgweA?oc=5",
     "source": "Linfodrome",
-    "date": "2026-11-30T22:13+00:00"
+    "date": "2026-11-30T22:30+00:00"
    },
    {
     "titre": "PRIMUD 2026 : Himra conserve l’Or et signe un doublé à Abidjan",
@@ -87,12 +93,6 @@
     "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54QURsVC1SZmptRXBsMjA4bnAzZFBjbEZ0eEp1cFZiMkhKV0kzLWdiRWkxVGFJOGtvYmhkby14a0NIeEtHcHVuOFRWMjZsdFBMLWRZNA?oc=5",
     "source": "Gnatepe",
     "date": "2026-11-30T00:37+00:00"
-   },
-   {
-    "titre": "Himra : les nu*des de la copine du rappeur publiées ? (Vidéo)",
-    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdTVZRjRPNHpORS04SGNaRXk4OGI1N1NDWWFPRXZRMzhKNTlrd0xwOEt1WVhOVG1SNl9BNTBveHVTVGg0dF9scVlXaHNZWWV5eElZU3dxLXpsaUZSYzNIMmxZLVh5TVpoZ3VGR0VydVY0eWlaTEZpaUN1LVRUdmJGejV2STl1Ulo0U1U1MnhhMlQ?oc=5",
-    "source": "YOP L-FRII",
-    "date": "2026-11-29T15:30+00:00"
    }
   ],
   "Didi B": [
@@ -100,10 +100,12 @@
     "titre": "Primud 2026: Après Didi B et Himra, c’est au tour de TRK d’occuper le trône du rap ivoire",
     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUVFalQ4NUpBVGttVW5WZVk0TFFlOUEtNWc5cXozMVVoUU91cW4wcjVDT0tyQ1FnNWhuYTk0TTdkcnNDMWR3Sk4yQTRyclVYTnIxQmpkZTBjRFZzWVd4TDR3eVF1NTUtRmpWVkQ3c2hsZmtOVmNOZ0xON29ZR0JZWElUOHBJcFJmUEh5aUw1WFJfaEtiY3JUNXlSZmUxSUZtYWpNZjdwOU01UFVNNG1KWUxSRlF2eHozVjl0VXlmX3dZSW1tWWgweA?oc=5",
     "source": "Linfodrome",
-    "date": "2026-11-30T22:13+00:00"
+    "date": "2026-11-30T22:30+00:00"
    }
   ],
   "døpelym": [],
+  "Philipayne": [],
+  "Suspect 95": [],
   "KS Bloom": [
    {
     "titre": "Primud d’or en 2022, Ks Bloom réclame sa maison de 200 millions quatre ans après son sacre",
@@ -116,28 +118,48 @@
     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdVRSbUZBZTlnMDU4RTNyV1hYcFJRR1g5ekdmeUlWUXd3TmlrN29Rd2V4U3M4OWhCZE9hX3UxcmhzUHdIRzBEcU5hd2lxX1R3dEhFQWVWUXY5YmpaRnFiSHo4VGIzOGlQdHgyVF9MTXlLZHFZWVlWeXZYLU5lMmY5cG0zTzJXVVBwOWw0X2RNZElxNVRBWjJzdUo1dE1xTHNiazlEZVJOVjRCdTFT?oc=5",
     "source": "YOP L-FRII",
     "date": "2026-11-30T22:30+00:00"
-   },
-   {
-    "titre": "KS Bloom réclame sa maison de 200 millions FCFA à Molare, qui lui répond : « Tu sais où elle est",
-    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYWY5c0JEblR4cWtYdGRLQ0dqWmNHWjV6YWZZcVUwdTZ4ODFMX0FpS2lTRV81NWNMYTA0aFZqaFFLZGpPcENZNlg4TnRfejB5cHhBMklCbDZBZ2tEekpmLUtzSm5qc1NZQ0tSLVJ3dUhCa0IwVFNMTmdRaDB5amIxa3Nfdk44TjZsdHJSa0hfT2tBVTgtM0NqbkkyOE9GY3RqUzRxdEsyQVMzN0N6MDk0SmFiakw?oc=5",
-    "source": "afrik soir",
-    "date": "2026-11-30T20:23+00:00"
-   },
-   {
-    "titre": "KS Bloom, les mots de la rue pour parler de Dieu",
-    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU1d4QnhBY2d6NmlsVGZ2OTBaMTVlLXZfVzhWYmhlR0QwcTlSdy1fbDJraXNQNlJVOFBEUm55ajhUdWQzYTVaMFNDemlqUXFnRmJwbzR1U1Q4YmlPQ1E1UXR1a3p3RW4wNlJQdkFLb0hTdW5JcW5za1BPUzctSDBQQWRQN2c0SFlqaWRUQmZTTGgyMmVoRVp0VmRPUzcwTjZlQUtldzhB?oc=5",
-    "source": "Europe 1",
-    "date": "2026-11-28T14:14+00:00"
    }
   ],
-  "Suspect 95": [],
-  "Philipayne": [],
   "Jeune Lion": [],
   "Kiff No Beat": [],
   "Jeune Morty": [],
-  "Tiken Jah Fakoly": [],
-  "Magic System": [],
-  "Alpha Blondy": [],
+  "Sindika": [],
+  "Magic System": [
+   {
+    "titre": "Mc Solaar, Jain, Magic System… les premiers noms du festival des Escales de Saint-Nazaire dévoilés",
+    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWRrYW1rX19wWkx3eVlCMkpzb1FEQUlfTkk0WmdKN2psdkJ5dEdsbGJzdXlyc0VHN1RhQS1zTGgydU5pWTB3cGU4QkhqcXpsdXA0T3EyY1FNRVRQY2hCTExOUDNuUkFXWnpHS1hmT0FtTEZsUHFLTnRjeTU0YTNaRm8wUnZmZFdRdGR2OFl1MEQ?oc=5",
+    "source": "Alouette",
+    "date": "2026-12-01T11:27+00:00"
+   },
+   {
+    "titre": "Saint-Nazaire : Magic System, Jain, MC Solaar et Youssoupha au festival les Escales 2027, nouvelle formule",
+    "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZEQ4M0JQWXF1aDVkTlhTbnVXYUQzWUNabG55djRXZUliRVhnU0RaUmdoOFN4Ym9EczdBZWNjZTB3dV9VN3otSlpJRWZlLW9fQ01QQ2V2Z1ZHSzR5UXotYmt4Y0ltdmRaWUJPUWRyVVllcEllNlhpUWJPdzVPcnpTTVNOZk94bUUzUWpzX1RKck95VTBnOFlEZEROY1lqUWxJYU9xS0ZxTDBGdkVON3BWVXJMZWRzYTZTNUc2QV9ZTTFFWm9iblVQU1lRMDE1QmM2d3lKbTRJSGZUYnkyVFN4THNpM0hFZW1ENkdxeXF5N19fV2JsVGVBYzJmU1RpNXBlWUV1RWlySQ?oc=5",
+    "source": "ici.fr",
+    "date": "2026-12-01T10:51+00:00"
+   },
+   {
+    "titre": "Magic System Football Club",
+    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUlBUkhhd3RCQkRRUS1tUU83aUFrNW1hT3F5YWZGZklYbEFNYkpycUtfNGp5ZUxHcl9hS2tGMEk3allTVnJvalEzNWtwWjdWUm9CTDFvTGFEeGtLNUt3NnpDbHZGSDFrdHRfQjdCZUpqX2ZzNnFjWFpIVUp6eU9rdnpMTjBxV2JkazBfeXpR?oc=5",
+    "source": "Sofascore",
+    "date": "2026-12-01T09:00+00:00"
+   }
+  ],
+  "Alpha Blondy": [
+   {
+    "titre": "Alpha Blondy et Capleton annoncés à Rotterdam en 2027",
+    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd05vbTRGRkIyMko1TXN2Wm1YUTQ1dmV5YVBvNWtUY09BcGQ0SnR4eEVRQ3RCZENJS2J5STljbDVoM29OX3RLdS1YM0dJR1hjbUNlai11V3VDZU1tT2lwLVMycnFxem9BRzVwX1BVLXotcHl0M285ZjlfTVlPMEpZT2FKYzBxX0ZGMHVwRU1tUlI1TDNvbEUtRVMzdTU3YW5UV3FCbkFRR0dZNjgxUm95STluSW1uZFlL?oc=5",
+    "source": "KarloBag.eu",
+    "date": "2026-12-01T13:59+00:00"
+   }
+  ],
+  "Tiken Jah Fakoly": [
+   {
+    "titre": "Tiken Jah Fakoly + guests au Théâtre Antique 2027 | billetterie",
+    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObnhrWVAyeHdQQkxZTVh5cC1zMEJFRnR3eHZVNnpYVHFadldMbGtHSHB1ejhtczNaNzFYSVMyd2hjS2FnSE81d3o3S1A0VDV2bEk0dUhLV0lHQkhWbUU0eXNWNS1OMG5SVXctWG0tM04zY2xnLWRCSmxpVTczTld0SUNnU2lLM0pNRGp5NlJya2tIVFU0cnJIdFdJdFJETG12ZDl6TmZyejlaUVlMSDVQUFRENGlsTUE?oc=5",
+    "source": "jds.fr",
+    "date": "2026-12-01T13:59+00:00"
+   }
+  ],
   "DJ Arafat": [
    {
     "titre": "PRIMUD 2026 : Himra entre dans l’histoire en égalant un record de DJ Arafat",
@@ -172,10 +194,24 @@
     "date": "2026-11-29T17:14+00:00"
    }
   ],
-  "Bebi Philip": [],
+  "Bebi Philip": [
+   {
+    "titre": "Musique/Showcase : Bébi Philip veut réinventer la proximité avec \"Signature Live\"",
+    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLUlVY3BwSGhRX3RkLURZTWdZeWl4dkJVWlR2cmc2V2FXbUJtRDZpZE9NWmU2QUdhd184bENlei1vYTBZUUpDUFpmRmdIeHJmLUNIMzN1M2VGeDM0czJxT2JDWVNyUE83U2RfbDBXYjFIWDdtNlRHazNSOHIwc055cTgyZ2FHckJCcXhaek4yOW0wLXg2eksxbndVWmRuRzBWVkNPcTJ5WjI1c21jbXIxV2Q2YktlUngxZUExY2dKLW1zUGM?oc=5",
+    "source": "FratMat",
+    "date": "2026-12-01T22:56+00:00"
+   }
+  ],
   "Josey": [],
   "Mix Premier": [],
-  "Meiway": [],
+  "Meiway": [
+   {
+    "titre": "Culture: Jean-Marc Yacé, a fait citoyen d’honneur l’artiste international Ehui Frédéric Meiway.",
+    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTlB4M2J2dUc2YUplRHFVaXNOVDRfUzhsTEVuOXdIYTRkV0xxYTQ3QVBQMFlELUQ3MF9nM2lkdDJIZUxwU21CSnFveExkSWoxS3plMUluZm5YMTZINmxvZDczMjJSMVpTcG5MUVg5ZVJvU1J5aTJpOGRZbDlYVEpUdFZZaS1VcndiZHVFVDF2Qmk0Q1FHWmprQjhXZlE4Um5idUhuQjIwYnBTUWJ0cmtGcHBsc2hrdE9TQ2ZiWE5R0gHDAUFVX3lxTE9vWnNhLTN1XzhYMGs3RlZzbU5FMUh3Vm1Qc21jTElNZEVVNHhxY3pKMFExNC11RnNqNnhtazJDa19IX0ZrZmxYQ1JXejNtT3Fuc3VNalQ1eE5UTTl2S3I4OVV3MFlZdHQ3N0ExaXRhVk8yWndHTDVXT0w2U3UyMExKYTZDa1pCa2VNQ3dfWnNuUmoxTDVESUFfN3NuQktaY1RSNC1tQlRvVW44LWhOVC1lMXdDMHM4UUhHeVV6eUFHcThUcw?oc=5",
+    "source": "Business Actuality",
+    "date": "2026-12-01T15:52+00:00"
+   }
+  ],
   "Soum Bill": [],
   "Shado Chris": [],
   "Fior 2 Bior": [],
@@ -189,10 +225,10 @@
     "date": "2026-11-30T22:30+00:00"
    },
    {
-    "titre": "KS Bloom réclame sa maison de 200 millions FCFA à Molare, qui lui répond : « Tu sais où elle est",
-    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYWY5c0JEblR4cWtYdGRLQ0dqWmNHWjV6YWZZcVUwdTZ4ODFMX0FpS2lTRV81NWNMYTA0aFZqaFFLZGpPcENZNlg4TnRfejB5cHhBMklCbDZBZ2tEekpmLUtzSm5qc1NZQ0tSLVJ3dUhCa0IwVFNMTmdRaDB5amIxa3Nfdk44TjZsdHJSa0hfT2tBVTgtM0NqbkkyOE9GY3RqUzRxdEsyQVMzN0N6MDk0SmFiakw?oc=5",
+    "titre": "PRIMUD 2026 : « Nul, ennuyeux et désorganisé », un internaute détruit la cérémonie de Molare",
+    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWFhsZktfTV9MT3VRLWZPeEdlZ1BSU2Nod29SbTNNdF8tN1Y1b3RJOUZsLXBVUk9LcTRxWlZWbDhNYzgxOGVidEl4cHlDU2w0OGtQMFFUUHhaTFU0UWx6dVF2VDlWVE5XOVNhdGw5Q1ByZ3R0MU82bTFXUmE0QW4tSWxRUTZxM2QzOXNaMWpCbDYxcnZyMjVBY3BIX2s4eWZZTXhnSDJ6SExwdHZfcVZVYg?oc=5",
     "source": "afrik soir",
-    "date": "2026-11-30T20:23+00:00"
+    "date": "2026-11-30T22:00+00:00"
    }
   ],
   "Tam Sir": [],
@@ -213,22 +249,22 @@
     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2dGNjZKWDB5a2I3c1BqR09paWpKX1RrTlNGbjZlTlZZZmwwVFd4Y3dqQ1I0OVdqNzNtVzFGTmhVOTl3cEdRZlB4WHZSTUJSV0hiWVVFMHM2cEM2eDJmMFlKLTlTUG5tVnlSWkNiRGFBR0hoRDJIdEQ2cnhKZHU1RG1LaW1QREw5RS14WA?oc=5",
     "source": "Nil Mirum _ Buzz - Actualité - People",
     "date": "2026-11-30T10:03+00:00"
-   },
-   {
-    "titre": "Roseline Layo dévoile son projet « Divas » avec huit artistes féminines de la musique africaine",
-    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVFJN1J2dzdRX1EzcnBTT3dybHpQMGdlOENJajdyR0hSM21VakQ4U3NGN3ZuMGhRVnFLRGlsVHZQTUFmQzlSMkpBb3REajMteDl1SHVDT3RqaEtpMGRmX01SdE1TclRiOGpVWEppQTctcEdrWDhnU2ZhbTZOc0RWYVQ0b0VDd1hYZmVYQ2NENjhGWHRkRWUtNEgtXzlZSGhmX3dNVHVNTEFrUkxKOUE?oc=5",
-    "source": "RTI info",
-    "date": "2026-11-29T18:09+00:00"
    }
   ],
   "Team Paiya": [],
   "DJ Kedjevara": [],
-  "Nash": [],
+  "Nash": [
+   {
+    "titre": "Kevin Nash se souvient que Jim Ross lui a dit de « tenir bon » en tant qu’Oz et remet en question le timing de la cascade ambulante de Je’Von Evans à la WWE ! – Info-Lutte",
+    "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUGpsRFhEbTJkb0VxNHhxOWdyblY1WjVTWUR3OExTWkV6N2Z1N05uOV8yWlpIdDZ6MFc5V0VZTDVBZlNwNlFhaGctTmpzZTk5cjk1ckJCVTdHZXRxWDVoS29Pc0RkQThYa216aVVJemx5azJpUXFpNVB0N3pxM01RamJnd2RTVWo1UG4zSEtYbEhDYi1DQUpTcG1fSklrX2FNTzB0d20ySnBtSHp4WHo5U2E4WElQX1BMXzhRRmZaNkRtdFFLYm9RWXhiOUJEUlQ5blBKXzlVM180aHZ5Qi1MaXZvRTcxQ0tYSkxFaHNkQTRqTGZTMDJFb2ZFT3BYOHg2NjRVQmp1X1ZZdXNSclFCVUhpYkxxeHJT?oc=5",
+    "source": "Info-Lutte",
+    "date": "2026-11-30T16:11+00:00"
+   }
+  ],
   "Monique Séka": [],
   "Gadji Céli": [],
   "Lil Jay Bingerack": [],
   "Yabongo Lova": [],
-  "Sindika": [],
   "Aïcha Koné": [],
   "Ariel Sheney": [],
   "Fadal Dey": [],

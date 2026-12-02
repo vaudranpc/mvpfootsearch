@@ -12,7 +12,7 @@
  "1hxsx": {
   "nom": "1HXSX",
   "statut": null,
-  "verifie": "2026-10-27T15:25+00:00"
+  "verifie": "2026-12-02T02:54+00:00"
  },
  "1plike140": {
   "nom": "1PLIKÉ140",
@@ -67,7 +67,7 @@
  "adela": {
   "nom": "ADÉLA",
   "statut": null,
-  "verifie": "2026-11-19T11:50+00:00"
+  "verifie": "2026-12-02T02:54+00:00"
  },
  "adele": {
   "nom": "Adele",
@@ -99,10 +99,20 @@
   "statut": null,
   "verifie": "2026-10-23T11:47+00:00"
  },
+ "alejandro sanz": {
+  "nom": "Alejandro Sanz",
+  "statut": "autre",
+  "verifie": "2026-12-02T02:54+00:00"
+ },
  "alex g": {
   "nom": "Alex G",
   "statut": "autre",
   "verifie": "2026-11-13T19:49+00:00"
+ },
+ "alibaba": {
+  "nom": "Alibaba",
+  "statut": null,
+  "verifie": "2026-12-02T02:54+00:00"
  },
  "alice deejay": {
   "nom": "Alice Deejay",
@@ -202,7 +212,7 @@
  "azazou satelite": {
   "nom": "AZAZOU SATELITE",
   "statut": null,
-  "verifie": "2026-11-17T16:11+00:00"
+  "verifie": "2026-12-02T02:54+00:00"
  },
  "azzi on the beat": {
   "nom": "Azzi on the beat",
@@ -342,7 +352,7 @@
  "bouss": {
   "nom": "Bouss",
   "statut": null,
-  "verifie": "2026-11-24T23:55+00:00"
+  "verifie": "2026-12-02T02:54+00:00"
  },
  "brandi carlile": {
   "nom": "Brandi Carlile",
@@ -383,6 +393,11 @@
   "nom": "Capo Plaza",
   "statut": "autre",
   "verifie": "2026-11-26T17:02+00:00"
+ },
+ "case sanga": {
+  "nom": "Case Sanga",
+  "statut": null,
+  "verifie": "2026-12-02T02:54+00:00"
  },
  "cca": {
   "nom": "CØCA",
@@ -794,6 +809,11 @@
   "statut": "autre",
   "verifie": "2026-11-20T11:51+00:00"
  },
+ "force one": {
+  "nom": "Force One",
+  "statut": null,
+  "verifie": "2026-12-02T02:54+00:00"
+ },
  "forest blakk": {
   "nom": "Forest Blakk",
   "statut": null,
@@ -862,7 +882,7 @@
  "goh dedi": {
   "nom": "Goh Dedi",
   "statut": null,
-  "verifie": "2026-11-24T23:55+00:00"
+  "verifie": "2026-12-02T02:54+00:00"
  },
  "graham coxon": {
   "nom": "Graham Coxon",
@@ -1067,7 +1087,7 @@
  "joe dwet file": {
   "nom": "Joé Dwet Filé",
   "statut": null,
-  "verifie": "2026-11-24T23:55+00:00"
+  "verifie": "2026-12-02T02:54+00:00"
  },
  "joe kirby": {
   "nom": "Joe Kirby",
@@ -1637,7 +1657,7 @@
  "mik": {
   "nom": "MIK",
   "statut": null,
-  "verifie": "2026-10-31T12:43+00:00"
+  "verifie": "2026-12-02T02:54+00:00"
  },
  "milky abreggor": {
   "nom": "MiLKY ABREGGOR",
@@ -1858,6 +1878,11 @@
   "nom": "OVI NANI",
   "statut": null,
   "verifie": "2026-10-20T11:47+00:00"
+ },
+ "oyoki onanayo": {
+  "nom": "Oyoki Onanayo",
+  "statut": null,
+  "verifie": "2026-12-02T02:54+00:00"
  },
  "ozaki": {
   "nom": "Ozaki",
@@ -2293,6 +2318,11 @@
   "nom": "Suspect95",
   "statut": null,
   "verifie": "2026-11-25T19:23+00:00"
+ },
+ "susu": {
+  "nom": "SuSu",
+  "statut": null,
+  "verifie": "2026-12-02T02:54+00:00"
  },
  "sylvain kashila": {
   "nom": "Sylvain Kashila",
