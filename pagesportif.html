@@ -151,10 +151,6 @@
           lien: "https://www.facebook.com/laligue1civ",
         },
         {
-          nom: "pro du foot ivoirien ",
-          lien: "https://www.facebook.com/produfootivoirien",
-        },
-        {
           nom: "Actus Éléphant Côte d'Ivoire",
           lien: "https://www.facebook.com/profile.php?id=61557357321326",
         },
@@ -166,6 +162,12 @@
         { nom: "Magate Officiel", lien: "https://www.facebook.com/magateofficiel" },
         { nom: "Eza Boto", lien: "https://www.facebook.com/eza.boto" },
         { nom: "Tamy Flo", lien: "https://www.facebook.com/profile.php?id=100075593877551" },
+        { nom: "Pros du foot ivoirien", lien: "https://www.facebook.com/Prosdufootivoirien" },
+        { nom: "FOF Football", lien: "https://www.facebook.com/FOF.Football.3158/" },
+        { nom: "Football 90mn", lien: "https://www.facebook.com/football90mn" },
+        { nom: "Foot d'Afrique Officiel", lien: "https://www.facebook.com/footdafriqueofficiel" },
+        // TODO : remplacer par le vrai nom de la page
+        { nom: "Page Facebook 61589103827439", lien: "https://www.facebook.com/profile.php?id=61589103827439" },
       ];
 
       const colors = [
@@ -201,7 +203,17 @@
 
       // Tri alphabétique (NFKD : "𝐒𝐏𝐎𝐑𝐓 𝟐𝟐𝟓" est classé comme "SPORT 225", accents et majuscules ignorés)
       const sortKey = (nom) => nom.normalize("NFKD").trim();
-      myArray.sort((a, b) =>
+      // Anti-doublons : un même lien ou un même nom n'est affiché qu'une fois
+      const normLien = (lien) => lien.trim().toLowerCase().replace(/^https?:\/\/(www\.|m\.)?/, "").replace(/\/+$/, "");
+      const normNom = (nom) => nom.normalize("NFKD").replace(/[^\p{L}\p{N}]/gu, "").toLowerCase();
+      const vus = new Set();
+      const pagesUniques = myArray.filter(({ nom, lien }) => {
+        const cles = ["lien:" + normLien(lien), "nom:" + normNom(nom)];
+        const doublon = cles.some((c) => vus.has(c));
+        cles.forEach((c) => vus.add(c));
+        return !doublon;
+      });
+      pagesUniques.sort((a, b) =>
         sortKey(a.nom).localeCompare(sortKey(b.nom), "fr", { sensitivity: "base", numeric: true })
       );
 
@@ -211,7 +223,7 @@
         return /[A-Z]/.test(c) ? c : "#";
       };
       const groups = new Map();
-      myArray.forEach((page) => {
+      pagesUniques.forEach((page) => {
         const l = letterOf(page.nom);
         if (!groups.has(l)) groups.set(l, []);
         groups.get(l).push(page);
