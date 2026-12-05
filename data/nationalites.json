@@ -304,6 +304,11 @@
   "statut": null,
   "verifie": "2026-11-27T12:40+00:00"
  },
+ "big thief": {
+  "nom": "Big Thief",
+  "statut": "autre",
+  "verifie": "2026-12-05T07:58+00:00"
+ },
  "bigflo": {
   "nom": "Bigflo",
   "statut": "autre",
@@ -847,7 +852,7 @@
  "fola": {
   "nom": "FOLA",
   "statut": null,
-  "verifie": "2026-11-26T17:02+00:00"
+  "verifie": "2026-12-05T07:58+00:00"
  },
  "foo fighters": {
   "nom": "Foo Fighters",
@@ -863,6 +868,11 @@
   "nom": "Forest Blakk",
   "statut": null,
   "verifie": "2026-11-26T17:02+00:00"
+ },
+ "foushee": {
+  "nom": "Fousheé",
+  "statut": "autre",
+  "verifie": "2026-12-05T07:58+00:00"
  },
  "fr2d": {
   "nom": "FR2D!",
@@ -1016,8 +1026,8 @@
  },
  "hotkeed": {
   "nom": "Hotkeed",
-  "statut": null,
-  "verifie": "2026-10-31T12:43+00:00"
+  "statut": "autre",
+  "verifie": "2026-12-05T07:58+00:00"
  },
  "hugh masekela": {
   "nom": "Hugh Masekela",
@@ -1198,6 +1208,11 @@
   "nom": "Justin Bieber",
   "statut": "autre",
   "verifie": "2026-11-20T11:51+00:00"
+ },
+ "justin timberlake": {
+  "nom": "Justin Timberlake",
+  "statut": "autre",
+  "verifie": "2026-12-05T07:58+00:00"
  },
  "jvke": {
   "nom": "JVKE",
@@ -1899,6 +1914,11 @@
   "statut": "autre",
   "verifie": "2026-10-22T12:02+00:00"
  },
+ "noj": {
+  "nom": "Noj",
+  "statut": null,
+  "verifie": "2026-12-05T07:58+00:00"
+ },
  "nono la grinta": {
   "nom": "Nono La Grinta",
   "statut": "autre",
@@ -2308,6 +2328,11 @@
   "nom": "Shenseea",
   "statut": "autre",
   "verifie": "2026-10-22T12:02+00:00"
+ },
+ "shoday": {
+  "nom": "Shoday",
+  "statut": "autre",
+  "verifie": "2026-12-05T07:58+00:00"
  },
  "shotgun willy": {
   "nom": "Shotgun Willy",
