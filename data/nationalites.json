@@ -469,6 +469,11 @@
   "statut": "autre",
   "verifie": "2026-10-30T18:04+00:00"
  },
+ "chris tsuanna": {
+  "nom": "Chris Tsuanna",
+  "statut": null,
+  "verifie": "2026-12-06T17:57+00:00"
+ },
  "cinco": {
   "nom": "Cinco",
   "statut": "autre",
@@ -533,6 +538,11 @@
   "nom": "Damso",
   "statut": "autre",
   "verifie": "2026-10-19T02:50+00:00"
+ },
+ "dan gibson s solitudes": {
+  "nom": "Dan Gibson's Solitudes",
+  "statut": null,
+  "verifie": "2026-12-06T17:57+00:00"
  },
  "daniel leggs": {
   "nom": "Daniel Leggs",
@@ -617,7 +627,7 @@
  "dj kerozen": {
   "nom": "DJ KEROZEN",
   "statut": null,
-  "verifie": "2026-11-29T07:38+00:00"
+  "verifie": "2026-12-06T17:57+00:00"
  },
  "dj ram s": {
   "nom": "Dj Ram's",
@@ -723,6 +733,11 @@
   "nom": "Efosa",
   "statut": null,
   "verifie": "2026-10-31T12:43+00:00"
+ },
+ "el roro": {
+  "nom": "El Roro",
+  "statut": null,
+  "verifie": "2026-12-06T17:57+00:00"
  },
  "elgrandetoto": {
   "nom": "ElGrandeToto",
@@ -1352,7 +1367,7 @@
  "kokosvoice": {
   "nom": "Kokosvoice",
   "statut": null,
-  "verifie": "2026-11-29T17:56+00:00"
+  "verifie": "2026-12-06T17:57+00:00"
  },
  "kommander samo": {
   "nom": "KOMMANDER SAMO",
@@ -1489,6 +1504,11 @@
   "statut": null,
   "verifie": "2026-10-27T15:25+00:00"
  },
+ "lateci": {
+  "nom": "LATECI",
+  "statut": null,
+  "verifie": "2026-12-06T17:57+00:00"
+ },
  "laufey": {
   "nom": "Laufey",
   "statut": "autre",
@@ -1619,6 +1639,11 @@
   "statut": "autre",
   "verifie": "2026-11-26T17:02+00:00"
  },
+ "luminati suns": {
+  "nom": "Luminati Suns",
+  "statut": null,
+  "verifie": "2026-12-06T17:57+00:00"
+ },
  "lyfestyle corporation": {
   "nom": "Lyfestyle Corporation",
   "statut": null,
@@ -1722,7 +1747,7 @@
  "mc yoshi": {
   "nom": "MC YOSHI",
   "statut": null,
-  "verifie": "2026-11-29T17:56+00:00"
+  "verifie": "2026-12-06T17:57+00:00"
  },
  "mehro": {
   "nom": "mehro",
@@ -2452,7 +2477,7 @@
  "suspect95": {
   "nom": "Suspect95",
   "statut": null,
-  "verifie": "2026-11-25T19:23+00:00"
+  "verifie": "2026-12-06T17:57+00:00"
  },
  "susu": {
   "nom": "SuSu",
@@ -2649,6 +2674,11 @@
   "statut": "autre",
   "verifie": "2026-11-17T16:11+00:00"
  },
+ "vj": {
+  "nom": "VJ",
+  "statut": null,
+  "verifie": "2026-12-06T17:57+00:00"
+ },
  "wally b seck": {
   "nom": "Wally B. Seck",
   "statut": null,
@@ -2773,6 +2803,11 @@
   "nom": "Zlatan",
   "statut": null,
   "verifie": "2026-12-01T05:51+00:00"
+ },
+ "zt": {
+  "nom": "ZT",
+  "statut": null,
+  "verifie": "2026-12-06T17:57+00:00"
  },
  "zvc": {
   "nom": "ZVC",
