@@ -19,6 +19,11 @@
   "statut": "autre",
   "verifie": "2026-11-05T20:02+00:00"
  },
+ "2 chainz": {
+  "nom": "2 Chainz",
+  "statut": "autre",
+  "verifie": "2026-12-07T13:43+00:00"
+ },
  "2 metres": {
   "nom": "2 Mètres",
   "statut": "autre",
@@ -179,6 +184,11 @@
   "statut": null,
   "verifie": "2026-12-06T00:12+00:00"
  },
+ "asa": {
+  "nom": "Asa",
+  "statut": "autre",
+  "verifie": "2026-12-07T13:43+00:00"
+ },
  "asake": {
   "nom": "Asake",
   "statut": "autre",
@@ -338,6 +348,11 @@
   "nom": "Birdman",
   "statut": "autre",
   "verifie": "2026-11-18T11:53+00:00"
+ },
+ "bjork": {
+  "nom": "Björk",
+  "statut": "autre",
+  "verifie": "2026-12-07T13:43+00:00"
  },
  "black sherif": {
   "nom": "Black Sherif",
@@ -618,6 +633,11 @@
   "nom": "disiz",
   "statut": "autre",
   "verifie": "2026-10-31T12:43+00:00"
+ },
+ "dj bull blood": {
+  "nom": "DJ Bull Blood",
+  "statut": null,
+  "verifie": "2026-12-07T13:43+00:00"
  },
  "dj johnny by": {
   "nom": "DJ Johnny By",
@@ -1164,6 +1184,11 @@
   "statut": null,
   "verifie": "2026-10-25T16:31+00:00"
  },
+ "joel corry": {
+  "nom": "Joel Corry",
+  "statut": "autre",
+  "verifie": "2026-12-07T13:43+00:00"
+ },
  "johnny depp": {
   "nom": "Johnny Depp",
   "statut": "autre",
@@ -1623,6 +1648,11 @@
   "nom": "Lounge Ibiza Cafè",
   "statut": null,
   "verifie": "2026-10-27T15:25+00:00"
+ },
+ "louzio": {
+  "nom": "Louzio",
+  "statut": null,
+  "verifie": "2026-12-07T13:43+00:00"
  },
  "loveli lori": {
   "nom": "LOVELI LORI",
@@ -2187,7 +2217,7 @@
  "renard barakissa": {
   "nom": "Renard Barakissa",
   "statut": null,
-  "verifie": "2026-11-30T00:24+00:00"
+  "verifie": "2026-12-07T13:43+00:00"
  },
  "revolution": {
   "nom": "Revolution",
