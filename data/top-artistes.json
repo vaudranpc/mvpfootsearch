@@ -1,15 +1,15 @@
 {
- "genere": "2026-12-09T05:53+00:00",
+ "genere": "2026-12-09T21:15+00:00",
  "classements": {
-  "Apple Music": "Wed, 9 Dec 2026 05:53:23 +0000",
-  "Apple Music albums": "Wed, 9 Dec 2026 05:53:24 +0000",
-  "Deezer": "2026-12-09T05:53+00:00"
+  "Apple Music": "Wed, 9 Dec 2026 21:15:44 +0000",
+  "Apple Music albums": "Wed, 9 Dec 2026 21:15:47 +0000",
+  "Deezer": "2026-12-09T21:15+00:00"
  },
  "source": "Apple Music (top morceaux + top albums) et Deezer (Top Ivory Coast), Côte d'Ivoire",
  "artistes": [
   {
    "nom": "Himra",
-   "score": 3096,
+   "score": 2977,
    "classe": true,
    "titres": [
     {
@@ -36,7 +36,7 @@
   },
   {
    "nom": "Didi B",
-   "score": 1249,
+   "score": 1742,
    "classe": true,
    "titres": [
     {
@@ -45,7 +45,7 @@
      "source": "Apple Music"
     },
     {
-     "rang": 9,
+     "rang": 11,
      "titre": "ADIOS",
      "source": "Apple Music"
     },
@@ -62,21 +62,21 @@
   },
   {
    "nom": "døpelym",
-   "score": 295,
+   "score": 238,
    "classe": true,
    "titres": [
     {
-     "rang": 45,
+     "rang": 46,
      "titre": "FAUT PAS TE FÂCHER",
      "source": "Apple Music"
     },
     {
-     "rang": 49,
+     "rang": 48,
      "titre": "CELLOPHANE",
      "source": "Apple Music"
     },
     {
-     "rang": 88,
+     "rang": 86,
      "titre": "Armageddon",
      "source": "Apple Music"
     }
@@ -87,21 +87,21 @@
   },
   {
    "nom": "Josey",
-   "score": 174,
+   "score": 192,
    "classe": true,
    "titres": [
     {
-     "rang": 97,
+     "rang": 94,
      "titre": "C'est Toi Qui Vois",
      "source": "Apple Music"
     },
     {
-     "rang": 14,
+     "rang": 5,
      "titre": "C'est Toi Qui Vois",
      "source": "Deezer"
     },
     {
-     "rang": 18,
+     "rang": 12,
      "titre": "N'soukôh",
      "source": "Deezer"
     }
@@ -114,7 +114,7 @@
   },
   {
    "nom": "Philipayne",
-   "score": 129,
+   "score": 125,
    "classe": true,
    "titres": [
     {
@@ -123,12 +123,12 @@
      "source": "Apple Music"
     },
     {
-     "rang": 90,
+     "rang": 91,
      "titre": "DEUX MONDES",
      "source": "Apple Music"
     },
     {
-     "rang": 23,
+     "rang": 26,
      "titre": "BLACK OPPS",
      "source": "Apple Music albums"
     }
@@ -139,17 +139,17 @@
   },
   {
    "nom": "Suspect 95",
-   "score": 108,
+   "score": 102,
    "classe": true,
    "titres": [
     {
-     "rang": 42,
+     "rang": 45,
      "titre": "HÉ TCHAI (feat. Jojo le Barbu & Suspect 95)",
      "source": "Apple Music"
     },
     {
-     "rang": 52,
-     "titre": "Désmothène Zeus",
+     "rang": 55,
+     "titre": "Démosthène Zeus",
      "source": "Apple Music albums"
     }
    ],
@@ -159,11 +159,11 @@
   },
   {
    "nom": "Tripa Gninnin",
-   "score": 76,
+   "score": 74,
    "classe": true,
    "titres": [
     {
-     "rang": 25,
+     "rang": 27,
      "titre": "Panthère noire",
      "source": "Apple Music albums"
     }
@@ -173,27 +173,33 @@
    "rang": 7
   },
   {
-   "nom": "Fior 2 Bior",
-   "score": 63,
+   "nom": "KS Bloom",
+   "score": 72,
    "classe": true,
    "titres": [
     {
-     "rang": 38,
-     "titre": "Mauvais Djo",
+     "rang": 42,
+     "titre": "Youyou Oplus",
+     "source": "Apple Music albums"
+    },
+    {
+     "rang": 88,
+     "titre": "Vlaga vlaga",
      "source": "Deezer"
     }
    ],
-   "genre": "Coupé-décalé",
-   "lien": "https://www.deezer.com/artist/74430452",
+   "genre": "Gospel urbain",
+   "lien": "https://music.apple.com/ci/artist/ks-bloom/1480156313",
+   "info": "N°1 sur YouTube en Côte d'Ivoire.",
    "rang": 8
   },
   {
    "nom": "Jeune Lion",
-   "score": 62,
+   "score": 61,
    "classe": true,
    "titres": [
     {
-     "rang": 39,
+     "rang": 40,
      "titre": "MYSTIC&SIMPLE",
      "source": "Apple Music albums"
     }
@@ -203,134 +209,163 @@
    "rang": 9
   },
   {
-   "nom": "KS Bloom",
-   "score": 55,
-   "classe": true,
-   "titres": [
-    {
-     "rang": 46,
-     "titre": "Youyou Oplus",
-     "source": "Apple Music albums"
-    }
-   ],
-   "genre": "Gospel urbain",
-   "lien": "https://music.apple.com/ci/artist/ks-bloom/1480156313",
-   "info": "N°1 sur YouTube en Côte d'Ivoire.",
-   "rang": 10
-  },
-  {
    "nom": "Jeune Morty",
-   "score": 35,
+   "score": 36,
    "classe": true,
    "titres": [
     {
-     "rang": 66,
+     "rang": 69,
      "titre": "Eponyme",
      "source": "Apple Music albums"
+    },
+    {
+     "rang": 97,
+     "titre": "Souljah",
+     "source": "Deezer"
     }
    ],
    "genre": "Hip-hop/Rap",
    "lien": "https://music.apple.com/ci/artist/jeune-morty/1524030885",
+   "rang": 10
+  },
+  {
+   "nom": "Magic System",
+   "score": 20,
+   "classe": true,
+   "titres": [
+    {
+     "rang": 81,
+     "titre": "TAPER POTO",
+     "source": "Deezer"
+    }
+   ],
+   "genre": "Zouglou",
+   "lien": "https://www.deezer.com/artist/734",
+   "info": "Nouvel album Doni Doni défendu en tournée en 2026.",
+   "source": "RTBF",
    "rang": 11
   },
   {
-   "nom": "Tiken Jah Fakoly",
+   "nom": "Fior 2 Bior",
+   "score": 18,
+   "classe": true,
+   "titres": [
+    {
+     "rang": 83,
+     "titre": "Mauvais Djo",
+     "source": "Deezer"
+    }
+   ],
+   "genre": "Coupé-décalé",
+   "lien": "https://www.deezer.com/artist/74430452",
+   "rang": 12
+  },
+  {
+   "nom": "Sindika",
+   "score": 10,
+   "classe": true,
+   "titres": [
+    {
+     "rang": 91,
+     "titre": "INVASION TOME II",
+     "source": "Apple Music albums"
+    }
+   ],
+   "genre": "Rap",
+   "lien": "https://music.apple.com/ci/artist/sindika/1619810116",
+   "rang": 13
+  },
+  {
+   "nom": "DJ Arafat",
    "score": 9,
    "classe": true,
    "titres": [
     {
      "rang": 92,
+     "titre": "Ventripotent",
+     "source": "Deezer"
+    }
+   ],
+   "genre": "Coupé-décalé",
+   "lien": "https://www.deezer.com/artist/55440",
+   "rang": 14
+  },
+  {
+   "nom": "Tiken Jah Fakoly",
+   "score": 4,
+   "classe": true,
+   "titres": [
+    {
+     "rang": 97,
      "titre": "Cours d'Histoire",
      "source": "Apple Music albums"
     }
    ],
    "genre": "Reggae",
    "lien": "https://music.apple.com/ci/artist/tiken-jah-fakoly/16254664",
-   "rang": 12
-  },
-  {
-   "nom": "Magic System",
-   "score": 0,
-   "classe": false,
-   "fans_deezer": 828254,
-   "titres": [],
-   "lien": "https://www.deezer.com/artist/734",
-   "info": "Nouvel album Doni Doni défendu en tournée en 2026.",
-   "source": "RTBF",
-   "genre": "Zouglou",
-   "rang": 13
+   "rang": 15
   },
   {
    "nom": "Alpha Blondy",
    "score": 0,
    "classe": false,
-   "fans_deezer": 744860,
+   "fans_deezer": 744878,
    "titres": [],
    "lien": "https://www.deezer.com/artist/714",
    "genre": "Reggae",
-   "rang": 14
-  },
-  {
-   "nom": "DJ Arafat",
-   "score": 0,
-   "classe": false,
-   "fans_deezer": 201678,
-   "titres": [],
-   "lien": "https://www.deezer.com/artist/55440",
-   "genre": "Coupé-décalé",
-   "rang": 15
+   "rang": 16
   },
   {
    "nom": "Serge Beynaud",
    "score": 0,
    "classe": false,
-   "fans_deezer": 117660,
+   "fans_deezer": 117666,
    "titres": [],
    "lien": "https://www.deezer.com/artist/895583",
    "info": "Placé dans le top africain 2026.",
    "genre": "Coupé-décalé",
-   "rang": 16
+   "rang": 17
   },
   {
    "nom": "Kiff No Beat",
    "score": 0,
    "classe": false,
-   "fans_deezer": 110844,
+   "fans_deezer": 110851,
    "titres": [],
    "lien": "https://www.deezer.com/artist/5516905",
    "genre": "Rap",
-   "rang": 17
+   "rang": 18
   },
   {
    "nom": "Bebi Philip",
    "score": 0,
    "classe": false,
-   "fans_deezer": 80586,
+   "fans_deezer": 80588,
    "titres": [],
    "lien": "https://www.deezer.com/artist/4071156",
    "genre": "Afro-pop / Coupé-décalé",
-   "rang": 18
+   "rang": 19
   },
   {
    "nom": "Mix Premier",
    "score": 0,
    "classe": false,
-   "fans_deezer": 41799,
+   "fans_deezer": 41801,
    "titres": [],
    "lien": "https://www.deezer.com/artist/10822152",
    "genre": "Zouglou",
-   "rang": 19
+   "rang": 20
   },
   {
    "nom": "Meiway",
    "score": 0,
    "classe": false,
-   "fans_deezer": 29621,
+   "fans_deezer": 29624,
    "titres": [],
    "lien": "https://www.deezer.com/artist/56268",
    "info": "Vétéran toujours sur scène.",
    "genre": "Zoblazo",
-   "rang": 20
+   "rang": 21
   },
   {
    "nom": "Soum Bill",
@@ -340,179 +375,179 @@
    "titres": [],
    "lien": "https://www.deezer.com/artist/68805",
    "genre": "Zouglou",
-   "rang": 21
+   "rang": 22
   },
   {
    "nom": "Shado Chris",
    "score": 0,
    "classe": false,
-   "fans_deezer": 28290,
+   "fans_deezer": 28291,
    "titres": [],
    "lien": "https://www.deezer.com/artist/7642532",
    "genre": "Coupé-décalé",
-   "rang": 22
+   "rang": 23
   },
   {
    "nom": "Debordo Leekunfa",
    "score": 0,
    "classe": false,
-   "fans_deezer": 27161,
+   "fans_deezer": 27163,
    "titres": [],
    "lien": "https://www.deezer.com/artist/4409992",
    "genre": "Coupé-décalé",
-   "rang": 23
+   "rang": 24
   },
   {
    "nom": "Widgunz",
    "score": 0,
    "classe": false,
-   "fans_deezer": 23700,
+   "fans_deezer": 23703,
    "titres": [],
    "lien": "https://www.deezer.com/artist/12265454",
    "genre": "Rap",
-   "rang": 24
+   "rang": 25
   },
   {
    "nom": "Molare",
    "score": 0,
    "classe": false,
-   "fans_deezer": 18891,
+   "fans_deezer": 18892,
    "titres": [],
    "lien": "https://www.deezer.com/artist/196350",
    "genre": "Coupé-décalé",
-   "rang": 25
+   "rang": 26
   },
   {
    "nom": "Tam Sir",
    "score": 0,
    "classe": false,
-   "fans_deezer": 17987,
+   "fans_deezer": 17995,
    "titres": [],
    "lien": "https://www.deezer.com/artist/14872317",
    "genre": "Coupé-décalé / Afro",
-   "rang": 26
+   "rang": 27
   },
   {
    "nom": "Ismaël Isaac",
    "score": 0,
    "classe": false,
-   "fans_deezer": 16006,
+   "fans_deezer": 16007,
    "titres": [],
    "lien": "https://www.deezer.com/artist/55407",
    "genre": "Reggae",
-   "rang": 27
+   "rang": 28
   },
   {
    "nom": "Les Garagistes",
    "score": 0,
    "classe": false,
-   "fans_deezer": 15019,
+   "fans_deezer": 15023,
    "titres": [],
    "lien": "https://www.deezer.com/artist/68838",
    "genre": "Zouglou",
-   "rang": 28
+   "rang": 29
   },
   {
    "nom": "Espoir 2000",
    "score": 0,
    "classe": false,
-   "fans_deezer": 14695,
+   "fans_deezer": 14699,
    "titres": [],
    "lien": "https://www.deezer.com/artist/68931",
    "genre": "Zouglou",
-   "rang": 29
+   "rang": 30
   },
   {
    "nom": "Dobet Gnahoré",
    "score": 0,
    "classe": false,
-   "fans_deezer": 14580,
+   "fans_deezer": 14585,
    "titres": [],
    "lien": "https://www.deezer.com/artist/12742",
    "genre": "Afro / World",
-   "rang": 30
+   "rang": 31
   },
   {
    "nom": "Safarel Obiang",
    "score": 0,
    "classe": false,
-   "fans_deezer": 13357,
+   "fans_deezer": 13358,
    "titres": [],
    "lien": "https://www.deezer.com/artist/3742541",
    "genre": "Coupé-décalé",
-   "rang": 31
+   "rang": 32
   },
   {
    "nom": "Roseline Layo",
    "score": 0,
    "classe": false,
-   "fans_deezer": 13187,
+   "fans_deezer": 13189,
    "titres": [],
    "lien": "https://www.deezer.com/artist/150574192",
    "info": "Distinguée aux Kundé 2026 au Burkina Faso.",
    "source": "AllAfrica",
    "genre": "Afro-pop / Tradi-moderne",
-   "rang": 32
+   "rang": 33
   },
   {
    "nom": "Team Paiya",
    "score": 0,
    "classe": false,
-   "fans_deezer": 12658,
+   "fans_deezer": 12663,
    "titres": [],
    "lien": "https://www.deezer.com/artist/246149552",
    "genre": "Afro / Coupé-décalé",
-   "rang": 33
+   "rang": 34
   },
   {
    "nom": "DJ Kedjevara",
    "score": 0,
    "classe": false,
-   "fans_deezer": 9966,
+   "fans_deezer": 9967,
    "titres": [],
    "lien": "https://www.deezer.com/artist/4409993",
    "genre": "Coupé-décalé",
-   "rang": 34
+   "rang": 35
   },
   {
    "nom": "Nash",
    "score": 0,
    "classe": false,
-   "fans_deezer": 8551,
+   "fans_deezer": 8552,
    "titres": [],
    "lien": "https://www.deezer.com/artist/264387",
    "genre": "Rap",
-   "rang": 35
+   "rang": 36
   },
   {
    "nom": "Gadji Céli",
    "score": 0,
    "classe": false,
-   "fans_deezer": 7885,
+   "fans_deezer": 7886,
    "titres": [],
    "lien": "https://www.deezer.com/artist/55405",
    "genre": "Zouglou",
-   "rang": 36
+   "rang": 37
   },
   {
    "nom": "Monique Séka",
    "score": 0,
    "classe": false,
-   "fans_deezer": 7377,
+   "fans_deezer": 7378,
    "titres": [],
    "lien": "https://www.deezer.com/artist/57180",
    "genre": "Afro-zouk",
-   "rang": 37
+   "rang": 38
   },
   {
    "nom": "Lil Jay Bingerack",
    "score": 0,
    "classe": false,
-   "fans_deezer": 6864,
+   "fans_deezer": 6869,
    "titres": [],
    "lien": "https://www.deezer.com/artist/97178962",
    "genre": "Rap",
-   "rang": 38
+   "rang": 39
   },
   {
    "nom": "Yabongo Lova",
@@ -524,16 +559,6 @@
    "info": "Concert géant à l'Hôtel de Ville de Bouaké le 14 juin 2026.",
    "source": "RTI",
    "genre": "Zouglou",
-   "rang": 39
-  },
-  {
-   "nom": "Sindika",
-   "score": 0,
-   "classe": false,
-   "fans_deezer": 5620,
-   "titres": [],
-   "lien": "https://www.deezer.com/artist/14834143",
-   "genre": "Rap",
    "rang": 40
   },
   {
@@ -550,7 +575,7 @@
    "nom": "Ariel Sheney",
    "score": 0,
    "classe": false,
-   "fans_deezer": 1947,
+   "fans_deezer": 1952,
    "titres": [],
    "lien": "https://www.deezer.com/artist/249166222",
    "genre": "Coupé-décalé",
@@ -580,7 +605,7 @@
    "nom": "Nayanka Bell",
    "score": 0,
    "classe": false,
-   "fans_deezer": 685,
+   "fans_deezer": 686,
    "titres": [],
    "lien": "https://www.deezer.com/artist/84310",
    "genre": "Afro-pop",
@@ -590,7 +615,7 @@
    "nom": "Petit Yodé & L'Enfant Siro",
    "score": 0,
    "classe": false,
-   "fans_deezer": 414,
+   "fans_deezer": 415,
    "titres": [],
    "lien": "https://www.deezer.com/artist/1237651",
    "genre": "Zouglou",
@@ -640,7 +665,7 @@
  "a_verifier": [
   {
    "nom": "LA B7",
-   "score": 505,
+   "score": 604,
    "titre": {
     "rang": 3,
     "titre": "Bébé Lion",
@@ -649,7 +674,7 @@
   },
   {
    "nom": "TRK.",
-   "score": 427,
+   "score": 409,
    "titre": {
     "rang": 8,
     "titre": "CONTROLLA",
@@ -658,16 +683,16 @@
   },
   {
    "nom": "Kadirov Mania",
-   "score": 316,
+   "score": 396,
    "titre": {
-    "rang": 30,
+    "rang": 23,
     "titre": "Tchô tchô (feat. Renard Barakissa)",
     "source": "Apple Music"
    }
   },
   {
    "nom": "AsapJo",
-   "score": 308,
+   "score": 311,
    "titre": {
     "rang": 2,
     "titre": "BIRDMAN & WEEZY (feat. Himra)",
@@ -676,173 +701,155 @@
   },
   {
    "nom": "KAGE",
-   "score": 305,
+   "score": 238,
    "titre": {
-    "rang": 21,
+    "rang": 20,
     "titre": "Right Now",
     "source": "Apple Music"
    }
   },
   {
    "nom": "Bouss",
-   "score": 189,
+   "score": 221,
    "titre": {
-    "rang": 14,
+    "rang": 15,
     "titre": "J'peux pas reculer",
     "source": "Apple Music albums"
    }
   },
   {
-   "nom": "THB",
-   "score": 181,
-   "titre": {
-    "rang": 49,
-    "titre": "CELLOPHANE",
-    "source": "Apple Music"
-   }
-  },
-  {
-   "nom": "BabyDaiz",
-   "score": 152,
-   "titre": {
-    "rang": 20,
-    "titre": "BITCH & MONEY",
-    "source": "Apple Music"
-   }
-  },
-  {
-   "nom": "KRM",
-   "score": 139,
-   "titre": {
-    "rang": 56,
-    "titre": "COCODY",
-    "source": "Apple Music"
-   }
-  },
-  {
    "nom": "Ameka Zrai",
-   "score": 129,
+   "score": 204,
    "titre": {
-    "rang": 48,
+    "rang": 50,
     "titre": "Adriano",
     "source": "Apple Music"
    }
   },
   {
-   "nom": "BadX55",
-   "score": 128,
+   "nom": "BabyDaiz",
+   "score": 162,
    "titre": {
-    "rang": 32,
-    "titre": "ABOBOLAIS MIGNON",
-    "source": "Apple Music"
-   }
-  },
-  {
-   "nom": "Zlatan",
-   "score": 125,
-   "titre": {
-    "rang": 20,
+    "rang": 21,
     "titre": "BITCH & MONEY",
     "source": "Apple Music"
    }
   },
   {
-   "nom": "gbon lion",
-   "score": 125,
+   "nom": "THB",
+   "score": 161,
    "titre": {
-    "rang": 47,
+    "rang": 48,
+    "titre": "CELLOPHANE",
+    "source": "Apple Music"
+   }
+  },
+  {
+   "nom": "KRM",
+   "score": 143,
+   "titre": {
+    "rang": 52,
+    "titre": "COCODY",
+    "source": "Apple Music"
+   }
+  },
+  {
+   "nom": "6uff",
+   "score": 134,
+   "titre": {
+    "rang": 27,
+    "titre": "GAOU LA (feat. 6uff)",
+    "source": "Apple Music"
+   }
+  },
+  {
+   "nom": "Zlatan",
+   "score": 124,
+   "titre": {
+    "rang": 21,
+    "titre": "BITCH & MONEY",
+    "source": "Apple Music"
+   }
+  },
+  {
+   "nom": "Joé Dwèt Filé",
+   "score": 124,
+   "titre": {
+    "rang": 77,
+    "titre": "HateLove",
+    "source": "Apple Music albums"
+   }
+  },
+  {
+   "nom": "Arii",
+   "score": 123,
+   "titre": {
+    "rang": 41,
+    "titre": "HENNESSY",
+    "source": "Apple Music"
+   }
+  },
+  {
+   "nom": "gbon lion",
+   "score": 123,
+   "titre": {
+    "rang": 49,
     "titre": "AVG CLAN",
     "source": "Apple Music"
    }
   },
   {
    "nom": "PERENIMO",
-   "score": 125,
+   "score": 123,
    "titre": {
-    "rang": 47,
+    "rang": 49,
     "titre": "AVG CLAN",
     "source": "Apple Music"
    }
   },
   {
-   "nom": "La B 7",
-   "score": 106,
+   "nom": "Pluie et Tonnerre de TraxLab",
+   "score": 96,
    "titre": {
-    "rang": 53,
+    "rang": 34,
+    "titre": "Bruits de Pluie et Vent (01)",
+    "source": "Apple Music"
+   }
+  },
+  {
+   "nom": "La B 7",
+   "score": 91,
+   "titre": {
+    "rang": 56,
     "titre": "Accélération (feat. La B 7)",
     "source": "Apple Music"
    }
   },
   {
    "nom": "FLOCKY45",
-   "score": 90,
+   "score": 89,
    "titre": {
-    "rang": 11,
+    "rang": 12,
     "titre": "Le 45",
     "source": "Apple Music albums"
    }
   },
   {
-   "nom": "Beeztrap KOTM",
-   "score": 85,
+   "nom": "Renard Barakissa",
+   "score": 78,
    "titre": {
-    "rang": 16,
-    "titre": "GANJAMAN (feat. Beeztrap KOTM, Kwaku DMC, Reggie & O'Kenneth)",
-    "source": "Deezer"
-   }
-  },
-  {
-   "nom": "Kwaku DMC",
-   "score": 85,
-   "titre": {
-    "rang": 16,
-    "titre": "GANJAMAN (feat. Beeztrap KOTM, Kwaku DMC, Reggie & O'Kenneth)",
-    "source": "Deezer"
-   }
-  },
-  {
-   "nom": "Reggie",
-   "score": 85,
-   "titre": {
-    "rang": 16,
-    "titre": "GANJAMAN (feat. Beeztrap KOTM, Kwaku DMC, Reggie & O'Kenneth)",
-    "source": "Deezer"
-   }
-  },
-  {
-   "nom": "O'Kenneth",
-   "score": 85,
-   "titre": {
-    "rang": 16,
-    "titre": "GANJAMAN (feat. Beeztrap KOTM, Kwaku DMC, Reggie & O'Kenneth)",
-    "source": "Deezer"
-   }
-  },
-  {
-   "nom": "6kohsly",
-   "score": 82,
-   "titre": {
-    "rang": 47,
-    "titre": "AVG CLAN",
+    "rang": 23,
+    "titre": "Tchô tchô (feat. Renard Barakissa)",
     "source": "Apple Music"
    }
   },
   {
-   "nom": "Theodora",
+   "nom": "Lamoula$",
    "score": 78,
    "titre": {
-    "rang": 23,
-    "titre": "La Nocturne",
+    "rang": 46,
+    "titre": "FAUT PAS TE FÂCHER",
     "source": "Apple Music"
-   }
-  },
-  {
-   "nom": "FOLA",
-   "score": 78,
-   "titre": {
-    "rang": 23,
-    "titre": "miss u ii (nriri)",
-    "source": "Deezer"
    }
   },
   {
@@ -855,57 +862,75 @@
    }
   },
   {
-   "nom": "6uff",
+   "nom": "Theodora",
    "score": 76,
    "titre": {
     "rang": 25,
-    "titre": "GAOU LA (feat. 6uff)",
+    "titre": "La Nocturne",
     "source": "Apple Music"
    }
   },
   {
-   "nom": "Arii",
-   "score": 76,
+   "nom": "Madouro tchoutchou",
+   "score": 75,
    "titre": {
-    "rang": 39,
-    "titre": "HENNESSY",
+    "rang": 26,
+    "titre": "Sympa",
     "source": "Apple Music"
    }
   },
   {
-   "nom": "Renard Barakissa",
-   "score": 71,
+   "nom": "6kohsly",
+   "score": 75,
    "titre": {
-    "rang": 30,
-    "titre": "Tchô tchô (feat. Renard Barakissa)",
+    "rang": 49,
+    "titre": "AVG CLAN",
     "source": "Apple Music"
    }
   },
   {
-   "nom": "Pluie et Tonnerre de TraxLab",
-   "score": 71,
+   "nom": "Dyce",
+   "score": 70,
    "titre": {
-    "rang": 38,
-    "titre": "Bruits de Pluie et Vent (01)",
-    "source": "Apple Music"
+    "rang": 31,
+    "titre": "Ready",
+    "source": "Deezer"
    }
   },
   {
-   "nom": "Lamoula$",
-   "score": 67,
+   "nom": "BadX55",
+   "score": 66,
    "titre": {
-    "rang": 45,
-    "titre": "FAUT PAS TE FÂCHER",
+    "rang": 35,
+    "titre": "ABOBOLAIS MIGNON",
     "source": "Apple Music"
    }
   },
   {
    "nom": "TVLM",
-   "score": 66,
+   "score": 65,
    "titre": {
-    "rang": 35,
+    "rang": 36,
     "titre": "Bottega",
     "source": "Apple Music"
+   }
+  },
+  {
+   "nom": "Nooche",
+   "score": 65,
+   "titre": {
+    "rang": 36,
+    "titre": "Bottega",
+    "source": "Apple Music"
+   }
+  },
+  {
+   "nom": "Wantché",
+   "score": 64,
+   "titre": {
+    "rang": 37,
+    "titre": "PLATINUM TRAPPER",
+    "source": "Apple Music albums"
    }
   }
  ]

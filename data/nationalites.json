@@ -464,6 +464,11 @@
   "statut": null,
   "verifie": "2026-10-25T04:52+00:00"
  },
+ "charlotte dipanda": {
+  "nom": "Charlotte Dipanda",
+  "statut": "autre",
+  "verifie": "2026-12-09T21:15+00:00"
+ },
  "cheb houssem": {
   "nom": "Cheb Houssem",
   "statut": null,
@@ -752,7 +757,7 @@
  "dyce": {
   "nom": "Dyce",
   "statut": null,
-  "verifie": "2026-10-31T12:43+00:00"
+  "verifie": "2026-12-09T21:15+00:00"
  },
  "dydy yeman": {
   "nom": "Dydy Yeman",
@@ -1842,7 +1847,7 @@
  "mik": {
   "nom": "MIK",
   "statut": null,
-  "verifie": "2026-12-02T02:54+00:00"
+  "verifie": "2026-12-09T21:15+00:00"
  },
  "milky abreggor": {
   "nom": "MiLKY ABREGGOR",
@@ -2053,6 +2058,11 @@
   "nom": "OG Plugging",
   "statut": null,
   "verifie": "2026-11-28T17:39+00:00"
+ },
+ "ogoman nmg": {
+  "nom": "Ogoman-NMG",
+  "statut": null,
+  "verifie": "2026-12-09T21:15+00:00"
  },
  "olamide": {
   "nom": "Olamide",
@@ -2362,7 +2372,7 @@
  "sarai": {
   "nom": "SARAÏ",
   "statut": null,
-  "verifie": "2026-11-28T17:39+00:00"
+  "verifie": "2026-12-09T21:15+00:00"
  },
  "sarz": {
   "nom": "Sarz",
@@ -2428,6 +2438,11 @@
   "nom": "Shay",
   "statut": "autre",
   "verifie": "2026-10-20T11:47+00:00"
+ },
+ "sheikh maher al muaiqly": {
+  "nom": "Sheikh Maher Al Muaiqly",
+  "statut": null,
+  "verifie": "2026-12-09T21:15+00:00"
  },
  "shenseea": {
   "nom": "Shenseea",
@@ -2524,6 +2539,11 @@
   "statut": null,
   "verifie": "2026-11-27T12:40+00:00"
  },
+ "stavo": {
+  "nom": "Stavo",
+  "statut": "autre",
+  "verifie": "2026-12-09T21:15+00:00"
+ },
  "ste milano": {
   "nom": "Ste Milano",
   "statut": "ivoirien",
@@ -2562,7 +2582,7 @@
  "susu": {
   "nom": "SuSu",
   "statut": null,
-  "verifie": "2026-12-02T02:54+00:00"
+  "verifie": "2026-12-09T21:15+00:00"
  },
  "sylvain kashila": {
   "nom": "Sylvain Kashila",
@@ -2764,6 +2784,11 @@
   "statut": null,
   "verifie": "2026-12-06T17:57+00:00"
  },
+ "w sound": {
+  "nom": "W Sound",
+  "statut": null,
+  "verifie": "2026-12-09T21:15+00:00"
+ },
  "wally b seck": {
   "nom": "Wally B. Seck",
   "statut": null,
@@ -2838,6 +2863,11 @@
   "nom": "Youles International",
   "statut": null,
   "verifie": "2026-11-05T20:02+00:00"
+ },
+ "young em": {
+  "nom": "Young Em",
+  "statut": null,
+  "verifie": "2026-12-09T21:15+00:00"
  },
  "young jonn": {
   "nom": "Young Jonn",
