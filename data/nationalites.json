@@ -72,7 +72,7 @@
  "adela": {
   "nom": "ADÉLA",
   "statut": null,
-  "verifie": "2026-12-02T02:54+00:00"
+  "verifie": "2026-12-12T14:53+00:00"
  },
  "adele": {
   "nom": "Adele",
@@ -319,6 +319,11 @@
   "statut": null,
   "verifie": "2026-12-08T18:41+00:00"
  },
+ "benedictines of mary": {
+  "nom": "Benedictines of Mary",
+  "statut": null,
+  "verifie": "2026-12-12T14:53+00:00"
+ },
  "best of hits": {
   "nom": "Best Of Hits",
   "statut": null,
@@ -519,6 +524,11 @@
   "statut": "autre",
   "verifie": "2026-10-30T18:04+00:00"
  },
+ "chris isaak": {
+  "nom": "Chris Isaak",
+  "statut": "autre",
+  "verifie": "2026-12-12T14:53+00:00"
+ },
  "chris tsuanna": {
   "nom": "Chris Tsuanna",
   "statut": null,
@@ -653,6 +663,11 @@
   "nom": "Deeper Ace",
   "statut": null,
   "verifie": "2026-10-30T18:04+00:00"
+ },
+ "demis roussos": {
+  "nom": "Demis Roussos",
+  "statut": "autre",
+  "verifie": "2026-12-12T14:53+00:00"
  },
  "derek jones": {
   "nom": "Derek-Jones",
@@ -982,7 +997,7 @@
  "fridayy": {
   "nom": "Fridayy",
   "statut": null,
-  "verifie": "2026-11-26T17:02+00:00"
+  "verifie": "2026-12-12T14:53+00:00"
  },
  "future": {
   "nom": "Future",
@@ -1003,6 +1018,11 @@
   "nom": "GENERATION NERF",
   "statut": null,
   "verifie": "2026-12-06T00:12+00:00"
+ },
+ "genevieve": {
+  "nom": "Genevieve",
+  "statut": null,
+  "verifie": "2026-12-12T14:53+00:00"
  },
  "genevieve brou": {
   "nom": "Geneviève Brou",
@@ -1052,7 +1072,7 @@
  "gunna": {
   "nom": "Gunna",
   "statut": null,
-  "verifie": "2026-11-20T11:51+00:00"
+  "verifie": "2026-12-12T14:53+00:00"
  },
  "guy christ israel": {
   "nom": "Guy Christ Israël",
@@ -1219,6 +1239,11 @@
   "statut": null,
   "verifie": "2026-11-30T13:55+00:00"
  },
+ "jeremih": {
+  "nom": "Jeremih",
+  "statut": "autre",
+  "verifie": "2026-12-12T14:53+00:00"
+ },
  "jeune morty": {
   "nom": "Jeune Morty",
   "statut": "ivoirien",
@@ -1279,6 +1304,11 @@
   "statut": null,
   "verifie": "2026-10-24T11:13+00:00"
  },
+ "jorge rivera herrans": {
+  "nom": "Jorge Rivera-Herrans",
+  "statut": null,
+  "verifie": "2026-12-12T14:53+00:00"
+ },
  "jorja smith": {
   "nom": "Jorja Smith",
   "statut": "autre",
@@ -1303,6 +1333,11 @@
   "nom": "Julian Casablancas",
   "statut": null,
   "verifie": "2026-10-22T12:02+00:00"
+ },
+ "jungle jack": {
+  "nom": "Jungle Jack",
+  "statut": "autre",
+  "verifie": "2026-12-12T14:53+00:00"
  },
  "junius meyvant": {
   "nom": "Júníus Meyvant",
@@ -1473,6 +1508,11 @@
   "nom": "KrsLyam",
   "statut": null,
   "verifie": "2026-10-29T10:08+00:00"
+ },
+ "kstylis": {
+  "nom": "Kstylis",
+  "statut": null,
+  "verifie": "2026-12-12T14:53+00:00"
  },
  "kulturr": {
   "nom": "kulturr",
@@ -1689,6 +1729,11 @@
   "statut": "autre",
   "verifie": "2026-11-09T11:45+00:00"
  },
+ "linkin park": {
+  "nom": "Linkin Park",
+  "statut": "autre",
+  "verifie": "2026-12-12T14:53+00:00"
+ },
  "lithe": {
   "nom": "Lithe",
   "statut": null,
@@ -1803,6 +1848,11 @@
   "nom": "Malcolm Todd",
   "statut": "autre",
   "verifie": "2026-11-26T17:02+00:00"
+ },
+ "mamadou diabate": {
+  "nom": "Mamadou Diabaté",
+  "statut": "autre",
+  "verifie": "2026-12-12T14:53+00:00"
  },
  "manu dibango": {
   "nom": "Manu Dibango",
@@ -2013,6 +2063,11 @@
   "nom": "Nemzzz",
   "statut": "autre",
   "verifie": "2026-11-20T11:51+00:00"
+ },
+ "neoni": {
+  "nom": "Neoni",
+  "statut": null,
+  "verifie": "2026-12-12T14:53+00:00"
  },
  "nessbeal": {
   "nom": "Nessbeal",
@@ -2294,6 +2349,11 @@
   "statut": "autre",
   "verifie": "2026-11-06T19:29+00:00"
  },
+ "queen of apostles": {
+  "nom": "Queen of Apostles",
+  "statut": null,
+  "verifie": "2026-12-12T14:53+00:00"
+ },
  "r2": {
   "nom": "R2",
   "statut": null,
@@ -2413,6 +2473,11 @@
   "nom": "S/o The L",
   "statut": null,
   "verifie": "2026-12-03T02:33+00:00"
+ },
+ "sabai": {
+  "nom": "Sabai",
+  "statut": null,
+  "verifie": "2026-12-12T14:53+00:00"
  },
  "sade": {
   "nom": "Sade",
@@ -2572,7 +2637,7 @@
  "snappy jit": {
   "nom": "Snappy Jit",
   "statut": null,
-  "verifie": "2026-11-20T11:51+00:00"
+  "verifie": "2026-12-12T14:53+00:00"
  },
  "snorre kirk": {
   "nom": "Snorre Kirk",
