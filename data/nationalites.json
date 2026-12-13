@@ -702,7 +702,7 @@
  "dj johnny by": {
   "nom": "DJ Johnny By",
   "statut": null,
-  "verifie": "2026-11-24T23:55+00:00"
+  "verifie": "2026-12-13T21:52+00:00"
  },
  "dj kerozen": {
   "nom": "DJ KEROZEN",
@@ -813,6 +813,11 @@
   "nom": "Dydyfat",
   "statut": null,
   "verifie": "2026-12-03T02:33+00:00"
+ },
+ "eden": {
+  "nom": "EDEN",
+  "statut": "autre",
+  "verifie": "2026-12-13T21:52+00:00"
  },
  "efosa": {
   "nom": "Efosa",
@@ -1329,6 +1334,11 @@
   "statut": "autre",
   "verifie": "2026-10-19T09:02+00:00"
  },
+ "jul": {
+  "nom": "Jul",
+  "statut": "autre",
+  "verifie": "2026-12-13T21:52+00:00"
+ },
  "julian casablancas": {
   "nom": "Julian Casablancas",
   "statut": null,
@@ -1427,7 +1437,7 @@
  "kedjevara": {
   "nom": "Kedjevara",
   "statut": null,
-  "verifie": "2026-11-28T17:39+00:00"
+  "verifie": "2026-12-13T21:52+00:00"
  },
  "kerchak": {
   "nom": "Kerchak",
@@ -1492,7 +1502,7 @@
  "kokosvoice": {
   "nom": "Kokosvoice",
   "statut": null,
-  "verifie": "2026-12-06T17:57+00:00"
+  "verifie": "2026-12-13T21:52+00:00"
  },
  "kommander samo": {
   "nom": "KOMMANDER SAMO",
@@ -1907,7 +1917,7 @@
  "mc yoshi": {
   "nom": "MC YOSHI",
   "statut": null,
-  "verifie": "2026-12-06T17:57+00:00"
+  "verifie": "2026-12-13T21:52+00:00"
  },
  "mehro": {
   "nom": "mehro",
