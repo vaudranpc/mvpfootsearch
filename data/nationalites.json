@@ -669,6 +669,11 @@
   "statut": "autre",
   "verifie": "2026-12-12T14:53+00:00"
  },
+ "depeche mode": {
+  "nom": "Depeche Mode",
+  "statut": "autre",
+  "verifie": "2026-12-14T14:27+00:00"
+ },
  "derek jones": {
   "nom": "Derek-Jones",
   "statut": "autre",
@@ -707,7 +712,7 @@
  "dj kerozen": {
   "nom": "DJ KEROZEN",
   "statut": null,
-  "verifie": "2026-12-06T17:57+00:00"
+  "verifie": "2026-12-14T14:27+00:00"
  },
  "dj ram s": {
   "nom": "Dj Ram's",
@@ -1020,9 +1025,9 @@
   "verifie": "2026-12-13T05:59+00:00"
  },
  "generation nerf": {
-  "nom": "GENERATION NERF",
+  "nom": "Generation Nerf",
   "statut": null,
-  "verifie": "2026-12-06T00:12+00:00"
+  "verifie": "2026-12-14T14:27+00:00"
  },
  "genevieve": {
   "nom": "Genevieve",
@@ -1672,7 +1677,7 @@
  "le couteau": {
   "nom": "Le couteau",
   "statut": null,
-  "verifie": "2026-11-24T02:16+00:00"
+  "verifie": "2026-12-14T14:27+00:00"
  },
  "le marco": {
   "nom": "Le Marco",
@@ -1943,6 +1948,11 @@
   "nom": "Michael Bolton",
   "statut": "autre",
   "verifie": "2026-11-12T20:02+00:00"
+ },
+ "michael buble": {
+  "nom": "Michael Bublé",
+  "statut": "autre",
+  "verifie": "2026-12-14T14:27+00:00"
  },
  "michael jackson": {
   "nom": "Michael Jackson",
@@ -2329,6 +2339,11 @@
   "statut": "autre",
   "verifie": "2026-11-27T12:40+00:00"
  },
+ "princ": {
+  "nom": "PRINC€",
+  "statut": null,
+  "verifie": "2026-12-14T14:27+00:00"
+ },
  "projexx": {
   "nom": "Projexx",
   "statut": "autre",
@@ -2412,7 +2427,7 @@
  "renard barakissa": {
   "nom": "Renard Barakissa",
   "statut": null,
-  "verifie": "2026-12-07T13:43+00:00"
+  "verifie": "2026-12-14T14:27+00:00"
  },
  "revolution": {
   "nom": "Revolution",
@@ -2639,6 +2654,11 @@
   "statut": "autre",
   "verifie": "2026-12-11T23:41+00:00"
  },
+ "skuluch": {
+  "nom": "Skuluch",
+  "statut": null,
+  "verifie": "2026-12-14T14:27+00:00"
+ },
  "slayyyter": {
   "nom": "Slayyyter",
   "statut": "autre",
@@ -2718,6 +2738,11 @@
   "nom": "Stray Kids",
   "statut": "autre",
   "verifie": "2026-11-18T11:53+00:00"
+ },
+ "suena": {
+  "nom": "Suena",
+  "statut": "autre",
+  "verifie": "2026-12-14T14:27+00:00"
  },
  "sufjan stevens": {
   "nom": "Sufjan Stevens",
@@ -3079,10 +3104,20 @@
   "statut": null,
   "verifie": "2026-12-08T18:41+00:00"
  },
+ "zola": {
+  "nom": "Zola",
+  "statut": "autre",
+  "verifie": "2026-12-14T14:27+00:00"
+ },
  "zt": {
   "nom": "ZT",
   "statut": null,
   "verifie": "2026-12-06T17:57+00:00"
+ },
+ "zuchu": {
+  "nom": "Zuchu",
+  "statut": "autre",
+  "verifie": "2026-12-14T14:27+00:00"
  },
  "zvc": {
   "nom": "ZVC",
