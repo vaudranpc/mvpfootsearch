@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Affiche joueur — Pascou Foot</title>
+<script src="header.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #07120c; --panel: #0e1d15; --panel2: #13271c; --line: #1f3a2a;
+    --text: #e8f5ec; --muted: #8fb09b; --accent: #2ee07a; --warn: #ffc53d;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: Montserrat, system-ui, sans-serif; }
+  .top { padding: 14px 20px; border-bottom: 1px solid var(--line); background: linear-gradient(90deg, #0b2416, #07120c); }
+  .top h1 { font-family: Anton, Impact, sans-serif; font-weight: 400; letter-spacing: 1px; font-size: 26px; margin: 0; }
+  .top h1 span { color: var(--accent); }
+  .top p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+  .wrap { display: grid; grid-template-columns: 410px minmax(0, 1fr); gap: 20px; padding: 20px; max-width: 1400px; margin: 0 auto; }
+  .wrap > * { min-width: 0; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+  .panel + .panel { margin-top: 14px; }
+  .panel h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--accent); margin: 0 0 6px; }
+  label { display: block; font-size: 12px; color: var(--muted); margin: 10px 0 4px; font-weight: 600; }
+  label.check { display: flex; align-items: center; gap: 8px; color: var(--text); font-weight: 500; font-size: 13px; }
+  input[type="text"], textarea, select {
+    width: 100%; background: var(--panel2); border: 1px solid var(--line); color: var(--text);
+    border-radius: 8px; padding: 8px 10px; font: inherit; font-size: 14px;
+  }
+  textarea { resize: vertical; min-height: 58px; }
+  input[type="range"] { width: 100%; accent-color: var(--accent); }
+  input[type="color"] { width: 34px; height: 30px; border: none; background: none; padding: 0; cursor: pointer; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .stats { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 6px 8px; margin-top: 6px; }
+  .btn {
+    background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 8px;
+    padding: 9px 14px; font: inherit; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn.main { background: var(--accent); color: #04140a; border-color: var(--accent); }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .drop { border: 2px dashed var(--line); border-radius: 12px; padding: 16px; text-align: center; cursor: pointer; color: var(--muted); font-size: 13px; }
+  .drop.over { border-color: var(--accent); color: var(--text); }
+  .drop b { color: var(--text); }
+  .status { font-size: 12px; color: var(--muted); margin-top: 8px; min-height: 1em; }
+  .swatches { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .swatches button { width: 28px; height: 28px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; }
+  .swatches button.on { border-color: #fff; }
+  .note { font-size: 12px; color: var(--muted); line-height: 1.45; margin: 8px 0 0; }
+  .note.warn { color: var(--warn); }
+  .inline { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .stage { position: sticky; top: 12px; align-self: start; text-align: center; }
+  #cv { width: 100%; max-width: 560px; height: auto; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,.5); background: #000; touch-action: none; }
+  #cv.movable { cursor: grab; }
+  .hint { font-size: 12px; color: var(--muted); margin: 8px 0 0; }
+  .actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 12px; }
+  @media (max-width: 900px) {
+    .wrap { grid-template-columns: minmax(0, 1fr); padding: 12px; }
+    .stage { position: static; order: -1; }
+  }
+</style>
+</head>
+<body>
+<div id="header-container"></div>
+<div class="top">
+  <h1>AFFICHE <span>JOUEUR</span></h1>
+  <p>Une photo de joueur → affiche journalistique au format Facebook 4:5 (1080 × 1350)</p>
+</div>
+
+<div class="wrap">
+  <div class="controls">
+    <div class="panel">
+      <h2>1. Photo du joueur</h2>
+      <div class="drop" id="drop"><b>Clique, glisse ou colle (Ctrl+V)</b><br />une photo du joueur</div>
+      <input type="file" id="photoFile" accept="image/*" hidden />
+      <label class="check"><input type="checkbox" id="autoCut" checked /> Détourer automatiquement (IA)</label>
+      <div class="inline">
+        <button class="btn" id="btnCut" disabled>✂️ Détourer</button>
+        <button class="btn" id="btnCutFile">Importer un PNG déjà détouré</button>
+        <button class="btn" id="btnUncut" disabled>Annuler le détourage</button>
+      </div>
+      <input type="file" id="cutFile" accept="image/png,image/webp" hidden />
+      <div class="status" id="cutStatus"></div>
+      <label>Taille du joueur</label>
+      <input type="range" min="0.5" max="1.8" step="0.01" data-k="pscale" />
+      <div class="row">
+        <div><label>Décalage horizontal</label><input type="range" min="-500" max="500" step="1" data-k="px" /></div>
+        <div><label>Décalage vertical</label><input type="range" min="-400" max="400" step="1" data-k="py" /></div>
+      </div>
+      <label class="check"><input type="checkbox" data-k="glow" /> Halo lumineux autour du joueur</label>
+      <p class="note">Tu peux aussi déplacer le joueur directement sur l'affiche (glisser) et changer sa taille avec la molette.</p>
+    </div>
+
+    <div class="panel">
+      <h2>2. Fond et couleurs</h2>
+      <label>Flou du fond (<span id="blurVal"></span>)</label>
+      <input type="range" min="0" max="50" step="1" data-k="blur" />
+      <label>Assombrir le fond (<span id="dimVal"></span>)</label>
+      <input type="range" min="0" max="0.85" step="0.01" data-k="dim" />
+      <label>Couleur d'accent</label>
+      <div class="swatches" id="swatches"></div>
+      <label class="check"><input type="checkbox" data-k="watermark" /> Nom géant en fond</label>
+      <p class="note">Sans détourage, la photo reste nette en plein écran et le flou ne s'applique pas.</p>
+    </div>
+
+    <div class="panel">
+      <h2>3. Logo</h2>
+      <select data-k="logo">
+        <option value="foot">MVP FOOT</option>
+        <option value="info">MVP INFO</option>
+        <option value="pascou">PASCOU FOOT</option>
+        <option value="custom">Mon logo (image)</option>
+        <option value="none">Pas de logo</option>
+      </select>
+      <div class="inline" id="logoCustom">
+        <button class="btn" id="btnLogo">Choisir mon logo (PNG)</button>
+        <button class="btn" id="btnLogoReset">Retirer</button>
+      </div>
+      <input type="file" id="logoFile" accept="image/*" hidden />
+    </div>
+
+    <div class="panel">
+      <h2>4. Texte journalistique</h2>
+      <div class="row">
+        <div><label>Joueur</label><input type="text" data-k="name" /></div>
+        <div><label>Club / sélection</label><input type="text" data-k="club" /></div>
+      </div>
+      <label>Étiquette</label>
+      <input type="text" data-k="tag" list="tags" />
+      <datalist id="tags">
+        <option value="OFFICIEL"></option><option value="EXCLU"></option><option value="TRANSFERT"></option>
+        <option value="STATS"></option><option value="RECORD"></option><option value="BLESSURE"></option>
+        <option value="DERNIÈRE MINUTE"></option><option value="ÉLÉPHANTS"></option>
+      </datalist>
+      <label>Titre — mets un mot entre *étoiles* pour le colorer</label>
+      <textarea data-k="title" rows="2"></textarea>
+      <div class="inline"><button class="btn" id="btnIdea">💡 Idée de titre</button></div>
+      <label>Sous-titre (chapô)</label>
+      <textarea data-k="sub" rows="2"></textarea>
+      <div class="row">
+        <div><label>Date</label><input type="text" data-k="date" /></div>
+        <div><label>Signature</label><input type="text" data-k="handle" /></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>5. Statistiques</h2>
+      <div class="row">
+        <div><label>Titre du bloc</label><input type="text" data-k="statsTitle" /></div>
+        <div><label>Position</label>
+          <select data-k="statsPos"><option value="right">À droite</option><option value="bottom">En bas</option></select>
+        </div>
+      </div>
+      <div class="stats" id="stats"></div>
+      <label>Source des chiffres (obligatoire si des stats sont remplies)</label>
+      <input type="text" data-k="source" placeholder="ex. Transfermarkt, 15/12/2026" />
+      <p class="note">Vérifie chaque chiffre sur une source fiable (site du club, de la ligue, Transfermarkt, FotMob…) avant de publier. Une case vide n'est pas affichée.</p>
+      <p class="note warn" id="srcWarn" hidden>⚠️ Des stats sont remplies mais aucune source n'est indiquée.</p>
+    </div>
+  </div>
+
+  <div class="stage">
+    <canvas id="cv" width="1080" height="1350"></canvas>
+    <p class="hint">Aperçu en taille réduite. Le fichier téléchargé fait 1080 × 1350.</p>
+    <div class="actions">
+      <button class="btn main" id="btnPng">⬇️ Télécharger PNG</button>
+      <button class="btn" id="btnJpg">⬇️ Télécharger JPG</button>
+      <button class="btn" id="btnReset">Réinitialiser les textes</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const W = 1080, H = 1350, PADX = 60;
+const BGR_URL = "https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm";
+const KEY = "afficheJoueur.v1", LOGO_KEY = "afficheJoueur.logo";
+const ACCENTS = ["#2ee07a", "#ff8200", "#ffc53d", "#e63946", "#3a86ff", "#b06bff", "#ffffff"];
+const $ = (id) => document.getElementById(id);
+const cv = $("cv"), ctx = cv.getContext("2d");
+
+const today = () => new Date().toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+const DEFAULT = {
+  name: "Nom du joueur", club: "Club", tag: "OFFICIEL",
+  title: "Il entre dans *l'histoire*",
+  sub: "Écris ici une phrase qui résume l'info en une ligne ou deux.",
+  date: "", handle: "@mvpfoot",
+  statsTitle: "Saison 2025-26", statsPos: "right",
+  stats: [["", "Buts"], ["", "Passes déc."], ["", "Matchs"], ["", ""]],
+  source: "",
+  logo: "foot", accent: "#2ee07a", blur: 22, dim: 0.4, watermark: true,
+  pscale: 1, px: 0, py: 0, glow: true,
+};
+const clone = (o) => JSON.parse(JSON.stringify(o));
+let S = clone(DEFAULT);
+try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) S = Object.assign(clone(DEFAULT), s); } catch (e) {}
+if (!S.date) S.date = today();
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+
+let photo = null, photoBlob = null, cut = null, logoImg = null, playerRect = null;
+try { const l = localStorage.getItem(LOGO_KEY); if (l) { const i = new Image(); i.onload = () => { logoImg = i; draw(); }; i.src = l; } } catch (e) {}
+
+const canFilter = (() => { const t = document.createElement("canvas").getContext("2d"); t.filter = "blur(2px)"; return t.filter === "blur(2px)"; })();
+
+/* ---------- helpers ---------- */
+function rgba(hex, a) {
+  const n = parseInt(hex.slice(1), 16);
+  return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`;
+}
+function rr(c, x, y, w, h, r) {
+  c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r);
+  c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath();
+}
+function cover(iw, ih, w, h) { const s = Math.max(w / iw, h / ih); return [(w - iw * s) / 2, (h - ih * s) / 2, iw * s, ih * s]; }
+const lum = (hex) => { const n = parseInt(hex.slice(1), 16); return (0.299 * ((n >> 16) & 255) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; };
+const onAccent = () => (lum(S.accent) > 0.6 ? "#06110a" : "#ffffff");
+
+/* Texte avec *surlignage* : renvoie des paragraphes de mots {w, hl, sp} */
+function parse(text) {
+  return String(text || "").toUpperCase().split("\n").map((p) => {
+    const out = []; let hl = false, space = false;
+    p.split(/(\*)/).forEach((seg) => {
+      if (seg === "*") { hl = !hl; return; }
+      seg.split(/(\s+)/).forEach((w) => {
+        if (!w) return;
+        if (/^\s+$/.test(w)) { space = true; return; }
+        out.push({ w, hl, sp: space && out.length > 0 }); space = false;
+      });
+    });
+    return out;
+  }).filter((p) => p.length);
+}
+function wrapWords(c, paras, maxW) {
+  const lines = [], sw = c.measureText(" ").width;
+  for (const words of paras) {
+    let line = [], lw = 0;
+    for (const t of words) {
+      const w = c.measureText(t.w).width, add = (line.length && t.sp ? sw : 0) + w;
+      if (line.length && t.sp && lw + add > maxW) { lines.push({ words: line, w: lw }); line = []; lw = 0; t.sp = false; }
+      line.push({ ...t, width: w }); lw += (line.length > 1 && t.sp ? sw : 0) + w;
+    }
+    if (line.length) lines.push({ words: line, w: lw });
+  }
+  return lines;
+}
+function drawWords(c, line, x, y, color, hlColor) {
+  const sw = c.measureText(" ").width;
+  line.words.forEach((t, i) => {
+    if (i && t.sp) x += sw;
+    c.fillStyle = t.hl ? hlColor : color; c.fillText(t.w, x, y); x += t.width;
+  });
+}
+function plainWrap(c, text, maxW, maxLines) {
+  const words = String(text || "").split(/\s+/).filter(Boolean), lines = [];
+  let cur = "";
+  for (const w of words) {
+    const t = cur ? cur + " " + w : w;
+    if (cur && c.measureText(t).width > maxW) { lines.push(cur); cur = w; } else cur = t;
+  }
+  if (cur) lines.push(cur);
+  if (lines.length > maxLines) { lines.length = maxLines; lines[maxLines - 1] = lines[maxLines - 1].replace(/\s*\S*$/, "") + "…"; }
+  return lines;
+}
+
+/* ---------- dessin ---------- */
+function drawBg(c) {
+  if (!photo) {
+    const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#143a27"); g.addColorStop(1, "#040806");
+    c.fillStyle = g; c.fillRect(0, 0, W, H);
+  } else {
+    const b = cut ? S.blur : 0, [x, y, w, h] = cover(photo.naturalWidth, photo.naturalHeight, W, H);
+    if (b > 0 && canFilter) {
+      const m = b * 2.5; c.save(); c.filter = `blur(${b}px)`; c.drawImage(photo, x - m, y - m, w + 2 * m, h + 2 * m); c.restore();
+    } else if (b > 0) {
+      const k = Math.max(3, b / 2), t = document.createElement("canvas");
+      t.width = Math.ceil(W / k); t.height = Math.ceil(H / k);
+      t.getContext("2d").drawImage(photo, x / k, y / k, w / k, h / k);
+      c.imageSmoothingQuality = "high"; c.drawImage(t, 0, 0, W, H);
+    } else c.drawImage(photo, x, y, w, h);
+    c.fillStyle = `rgba(0,0,0,${S.dim})`; c.fillRect(0, 0, W, H);
+  }
+  if (cut || !photo) {
+    const g = c.createRadialGradient(W / 2 + S.px, 560 + S.py, 40, W / 2 + S.px, 560 + S.py, 620);
+    g.addColorStop(0, rgba(S.accent, 0.42)); g.addColorStop(1, rgba(S.accent, 0));
+    c.fillStyle = g; c.fillRect(0, 0, W, H);
+  }
+}
+function drawWatermark(c) {
+  if (!S.watermark || !(cut || !photo)) return;
+  const word = String(S.name || "").trim().split(/\s+/).pop().toUpperCase();
+  if (!word) return;
+  let size = 340; c.font = `${size}px Anton`;
+  const mw = c.measureText(word).width; if (mw > W - 40) { size *= (W - 40) / mw; c.font = `${size}px Anton`; }
+  c.save(); c.textAlign = "center"; c.textBaseline = "alphabetic";
+  c.fillStyle = "rgba(255,255,255,0.05)"; c.fillText(word, W / 2, 520);
+  c.lineWidth = 3; c.strokeStyle = rgba(S.accent, 0.4); c.strokeText(word, W / 2, 520);
+  c.restore();
+}
+function drawPlayer(c) {
+  playerRect = null; if (!cut) return;
+  const h = H * 0.8 * S.pscale, w = h * cut.naturalWidth / cut.naturalHeight;
+  const x = W / 2 + S.px - w / 2, y = H * 0.9 + S.py - h;
+  if (S.glow) {
+    c.save(); c.shadowColor = rgba(S.accent, 0.9); c.shadowBlur = 60;
+    c.globalAlpha = 0.85; c.drawImage(cut, x, y, w, h); c.restore();
+  }
+  c.save(); c.shadowColor = "rgba(0,0,0,.55)"; c.shadowBlur = 30; c.shadowOffsetY = 12;
+  c.drawImage(cut, x, y, w, h); c.restore();
+  playerRect = { x, y, w, h };
+}
+function drawShades(c) {
+  let g = c.createLinearGradient(0, H * 0.45, 0, H);
+  g.addColorStop(0, "rgba(4,8,6,0)"); g.addColorStop(0.55, "rgba(4,8,6,.85)"); g.addColorStop(1, "rgba(4,8,6,.97)");
+  c.fillStyle = g; c.fillRect(0, H * 0.45, W, H * 0.55);
+  g = c.createLinearGradient(0, 0, 0, 240); g.addColorStop(0, "rgba(0,0,0,.5)"); g.addColorStop(1, "rgba(0,0,0,0)");
+  c.fillStyle = g; c.fillRect(0, 0, W, 240);
+}
+function drawLogo(c) {
+  const x = 50, y = 46;
+  if (S.logo === "none") return;
+  if (S.logo === "custom") {
+    if (!logoImg) return;
+    const s = Math.min(240 / logoImg.naturalWidth, 120 / logoImg.naturalHeight);
+    c.drawImage(logoImg, x, y, logoImg.naturalWidth * s, logoImg.naturalHeight * s); return;
+  }
+  const [a, b] = { foot: ["MVP", "FOOT"], info: ["MVP", "INFO"], pascou: ["PASCOU", "FOOT"] }[S.logo] || ["MVP", "FOOT"];
+  const hgt = 76; c.font = "54px Anton";
+  const wa = c.measureText(a).width + 32, wb = c.measureText(b).width + 32;
+  c.save(); c.shadowColor = "rgba(0,0,0,.45)"; c.shadowBlur = 18;
+  c.fillStyle = "#0a130e"; rr(c, x, y, wa + wb, hgt, 14); c.fill(); c.restore();
+  c.fillStyle = S.accent; rr(c, x, y, wa, hgt, 14); c.fill(); c.fillRect(x + wa - 14, y, 14, hgt);
+  c.textBaseline = "middle"; c.textAlign = "center";
+  c.fillStyle = onAccent(); c.fillText(a, x + wa / 2, y + hgt / 2 + 3);
+  c.fillStyle = "#ffffff"; c.fillText(b, x + wa + wb / 2, y + hgt / 2 + 3);
+  c.textAlign = "left"; c.textBaseline = "alphabetic";
+}
+function drawTopRight(c) {
+  if (!S.date) return;
+  c.font = "700 26px Montserrat"; c.textAlign = "right"; c.fillStyle = "rgba(255,255,255,.88)";
+  c.fillText(S.date.toUpperCase(), W - 50, 94); c.textAlign = "left";
+}
+const filledStats = () => S.stats.filter(([v, l]) => String(v).trim() && String(l).trim());
+
+function drawText(c) {
+  const maxW = W - 2 * PADX;
+  let y = H - 42;
+  // pied : source + signature
+  c.font = "600 21px Montserrat"; c.fillStyle = "rgba(255,255,255,.6)";
+  const stats = filledStats();
+  if (stats.length && S.source.trim()) c.fillText("Source : " + S.source.trim(), PADX, y);
+  if (S.handle) { c.textAlign = "right"; c.fillStyle = S.accent; c.font = "800 22px Montserrat"; c.fillText(S.handle, W - PADX, y); c.textAlign = "left"; }
+  c.fillStyle = rgba(S.accent, 0.8); c.fillRect(PADX, y - 40, maxW, 3);
+  y -= 66;
+  // sous-titre
+  c.font = "500 33px Montserrat";
+  const subLines = plainWrap(c, S.sub, maxW, 3);
+  if (subLines.length) {
+    c.fillStyle = "rgba(255,255,255,.9)";
+    subLines.forEach((l, i) => c.fillText(l, PADX, y - (subLines.length - 1 - i) * 43));
+    y -= (subLines.length - 1) * 43 + 33 + 26;
+  }
+  // titre : taille automatique (3 lignes max)
+  const paras = parse(S.title);
+  if (paras.length) {
+    let size = 132, lines;
+    for (; size >= 54; size -= 4) {
+      c.font = `${size}px Anton`;
+      lines = wrapWords(c, clone(paras), maxW);
+      if (lines.length <= 3 && lines.every((l) => l.w <= maxW) && lines.length * size * 1.04 <= 430) break;
+    }
+    const lh = size * 1.04;
+    c.save(); c.shadowColor = "rgba(0,0,0,.5)"; c.shadowBlur = 16;
+    lines.forEach((l, i) => drawWords(c, l, PADX, y - (lines.length - 1 - i) * lh, "#ffffff", S.accent));
+    c.restore();
+    y -= (lines.length - 1) * lh + size * 0.9 + 22;
+  }
+  // étiquette
+  if (S.tag.trim()) {
+    const t = S.tag.trim().toUpperCase(); c.font = "800 26px Montserrat";
+    const tw = c.measureText(t).width + 36;
+    c.fillStyle = S.accent; rr(c, PADX, y - 46, tw, 46, 8); c.fill();
+    c.fillStyle = onAccent(); c.textBaseline = "middle"; c.fillText(t, PADX + 18, y - 22); c.textBaseline = "alphabetic";
+    y -= 46 + 22;
+  }
+  return y; // haut du bloc texte
+}
+function statsHeader(c, x, y, align) {
+  c.textAlign = align;
+  const who = [S.name, S.club].map((s) => String(s || "").trim()).filter(Boolean).join(" · ").toUpperCase();
+  c.font = "42px 'Bebas Neue'"; c.fillStyle = "#ffffff"; if (who) c.fillText(who, x, y);
+  if (S.statsTitle) { c.font = "700 20px Montserrat"; c.fillStyle = S.accent; c.fillText(S.statsTitle.toUpperCase(), x, y + 30); }
+  c.textAlign = "left";
+}
+function card(c, x, y, w, h, v, l, center) {
+  c.fillStyle = "rgba(8,16,11,.72)"; rr(c, x, y, w, h, 14); c.fill();
+  c.strokeStyle = "rgba(255,255,255,.08)"; c.lineWidth = 2; c.stroke();
+  c.fillStyle = S.accent; rr(c, x, y + 14, 6, h - 28, 3); c.fill();
+  c.textAlign = center ? "center" : "left"; const tx = center ? x + w / 2 : x + 28;
+  let size = 68; c.font = `${size}px Anton`;
+  const vw = c.measureText(String(v)).width; if (vw > w - 40) { size *= (w - 40) / vw; c.font = `${size}px Anton`; }
+  c.fillStyle = "#ffffff"; c.fillText(String(v), tx, y + h * 0.58);
+  c.font = "700 19px Montserrat"; c.fillStyle = "rgba(255,255,255,.75)";
+  c.fillText(String(l).toUpperCase(), tx, y + h * 0.58 + 32); c.textAlign = "left";
+}
+function drawStats(c, textTop) {
+  const st = filledStats(); if (!st.length) return textTop;
+  if (S.statsPos === "bottom") {
+    const gap = 14, h = 140, w = (W - 2 * PADX - gap * (st.length - 1)) / st.length, y = textTop - h;
+    st.forEach(([v, l], i) => card(c, PADX + i * (w + gap), y, w, h, v, l, true));
+    statsHeader(c, PADX, y - 50, "left");
+    return y - 90;
+  }
+  const w = 250, h = 128, gap = 14, x = W - PADX - w;
+  const total = st.length * h + (st.length - 1) * gap + 80;
+  const top = Math.max(170, Math.min((170 + textTop - 30) / 2 - total / 2, textTop - 30 - total));
+  statsHeader(c, W - PADX, top + 34, "right");
+  st.forEach(([v, l], i) => card(c, x, top + 80 + i * (h + gap), w, h, v, l, false));
+  return textTop;
+}
+function draw() {
+  const c = ctx; c.save(); c.clearRect(0, 0, W, H);
+  drawBg(c); drawWatermark(c); drawPlayer(c); drawShades(c);
+  const top = drawText(c); drawStats(c, top); drawLogo(c); drawTopRight(c);
+  c.restore();
+  cv.classList.toggle("movable", !!cut);
+  $("srcWarn").hidden = !(filledStats().length && !S.source.trim());
+}
+
+/* ---------- formulaire ---------- */
+function syncForm() {
+  document.querySelectorAll("[data-k]").forEach((el) => {
+    const k = el.dataset.k;
+    if (el.type === "checkbox") el.checked = !!S[k]; else el.value = S[k];
+  });
+  $("blurVal").textContent = S.blur + " px"; $("dimVal").textContent = Math.round(S.dim * 100) + " %";
+  $("logoCustom").style.display = S.logo === "custom" ? "" : "none";
+  document.querySelectorAll("#swatches button").forEach((b) => b.classList.toggle("on", b.dataset.c === S.accent));
+  $("accentPick").value = S.accent;
+  document.querySelectorAll("[data-stat]").forEach((el) => { const [i, j] = el.dataset.stat.split(","); el.value = S.stats[i][j]; });
+}
+document.querySelectorAll("[data-k]").forEach((el) => {
+  el.addEventListener("input", () => {
+    const k = el.dataset.k;
+    S[k] = el.type === "checkbox" ? el.checked : el.type === "range" ? +el.value : el.value;
+    save(); syncForm(); draw();
+  });
+});
+for (let i = 0; i < 4; i++) {
+  for (const [j, ph] of [[0, "Chiffre"], [1, "Libellé (ex. Buts)"]]) {
+    const inp = document.createElement("input"); inp.type = "text"; inp.placeholder = ph; inp.dataset.stat = `${i},${j}`;
+    inp.addEventListener("input", () => { S.stats[i][j] = inp.value; save(); draw(); });
+    $("stats").appendChild(inp);
+  }
+}
+ACCENTS.forEach((col) => {
+  const b = document.createElement("button"); b.type = "button"; b.dataset.c = col; b.style.background = col; b.title = col;
+  b.onclick = () => { S.accent = col; save(); syncForm(); draw(); };
+  $("swatches").appendChild(b);
+});
+const pick = document.createElement("input"); pick.type = "color"; pick.id = "accentPick"; pick.title = "Autre couleur";
+pick.oninput = () => { S.accent = pick.value; save(); syncForm(); draw(); };
+$("swatches").appendChild(pick);
+
+const IDEAS = [
+  ["OFFICIEL", "*{N}* signe à {C}"],
+  ["STATS", "Les chiffres *fous* de {N}"],
+  ["RECORD", "{N} entre dans *l'histoire*"],
+  ["EXCLU", "{N} vers un *départ* ?"],
+  ["ÉLÉPHANTS", "{N}, l'homme *du match*"],
+  ["RETOUR", "Le grand retour de *{N}*"],
+  ["BLESSURE", "Coup dur pour *{N}*"],
+];
+let idea = 0;
+$("btnIdea").onclick = () => {
+  const [tag, t] = IDEAS[idea++ % IDEAS.length];
+  const n = String(S.name || "").trim().split(/\s+/).pop() || "Le joueur";
+  S.tag = tag; S.title = t.replaceAll("{N}", n).replaceAll("{C}", S.club || "son nouveau club");
+  save(); syncForm(); draw();
+};
+$("btnReset").onclick = () => {
+  const keep = { logo: S.logo, accent: S.accent, handle: S.handle };
+  S = Object.assign(clone(DEFAULT), keep, { date: today() }); save(); syncForm(); draw();
+};
+
+/* ---------- photo + détourage ---------- */
+function loadImg(src) { return new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ko; i.src = src; }); }
+async function setPhoto(file) {
+  if (!file || !file.type.startsWith("image/")) return;
+  photoBlob = file; photo = await loadImg(URL.createObjectURL(file)); cut = null;
+  S.px = 0; S.py = 0; S.pscale = 1; save(); syncForm();
+  $("btnCut").disabled = false; $("btnUncut").disabled = true; $("cutStatus").textContent = "";
+  draw();
+  if ($("autoCut").checked) runCutout();
+}
+let bgr = null;
+async function runCutout() {
+  if (!photoBlob) return;
+  const st = $("cutStatus"), btn = $("btnCut"); btn.disabled = true; st.textContent = "Chargement du détoureur…";
+  try {
+    bgr ||= await import(BGR_URL);
+    const removeBackground = bgr.removeBackground || bgr.default;
+    const out = await removeBackground(photoBlob, {
+      output: { format: "image/png" },
+      progress: (key, cur, total) => { if (total) st.textContent = `Téléchargement du modèle IA… ${Math.round((cur / total) * 100)} % (une seule fois)`; },
+    });
+    st.textContent = "Finalisation…";
+    cut = await loadImg(URL.createObjectURL(out));
+    st.textContent = "✂️ Joueur détouré. Fond flou appliqué."; $("btnUncut").disabled = false;
+  } catch (e) {
+    console.error(e);
+    st.textContent = "❌ Le détourage a échoué. Détoure la photo sur remove.bg puis clique sur « Importer un PNG déjà détouré ».";
+  }
+  btn.disabled = false; draw();
+}
+$("drop").onclick = () => $("photoFile").click();
+$("photoFile").onchange = (e) => setPhoto(e.target.files[0]);
+for (const el of [$("drop"), cv]) {
+  el.addEventListener("dragover", (e) => { e.preventDefault(); $("drop").classList.add("over"); });
+  el.addEventListener("dragleave", () => $("drop").classList.remove("over"));
+  el.addEventListener("drop", (e) => { e.preventDefault(); $("drop").classList.remove("over"); setPhoto(e.dataTransfer.files[0]); });
+}
+document.addEventListener("paste", (e) => {
+  if (/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName)) return;
+  const f = [...(e.clipboardData?.files || [])].find((x) => x.type.startsWith("image/")); if (f) setPhoto(f);
+});
+$("btnCut").onclick = runCutout;
+$("btnUncut").onclick = () => { cut = null; $("btnUncut").disabled = true; $("cutStatus").textContent = ""; draw(); };
+$("btnCutFile").onclick = () => $("cutFile").click();
+$("cutFile").onchange = async (e) => {
+  const f = e.target.files[0]; if (!f) return;
+  cut = await loadImg(URL.createObjectURL(f));
+  if (!photo) { photo = cut; photoBlob = f; $("btnCut").disabled = false; }
+  $("btnUncut").disabled = false; $("cutStatus").textContent = "PNG détouré importé."; draw();
+};
+
+/* ---------- logo perso ---------- */
+$("btnLogo").onclick = () => $("logoFile").click();
+$("logoFile").onchange = (e) => {
+  const f = e.target.files[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = async () => {
+    logoImg = await loadImg(r.result);
+    try { localStorage.setItem(LOGO_KEY, r.result); } catch (err) {}
+    draw();
+  };
+  r.readAsDataURL(f);
+};
+$("btnLogoReset").onclick = () => { logoImg = null; try { localStorage.removeItem(LOGO_KEY); } catch (e) {} draw(); };
+
+/* ---------- déplacer / zoomer le joueur sur l'affiche ---------- */
+const toCanvas = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * W / r.width, (e.clientY - r.top) * H / r.height]; };
+let dragging = null;
+cv.addEventListener("pointerdown", (e) => {
+  if (!cut || !playerRect) return;
+  const [x, y] = toCanvas(e), p = playerRect;
+  if (x < p.x || x > p.x + p.w || y < p.y || y > p.y + p.h) return;
+  dragging = { x, y, px: S.px, py: S.py }; cv.setPointerCapture(e.pointerId); cv.style.cursor = "grabbing";
+});
+cv.addEventListener("pointermove", (e) => {
+  if (!dragging) return;
+  const [x, y] = toCanvas(e);
+  S.px = Math.round(dragging.px + x - dragging.x); S.py = Math.round(dragging.py + y - dragging.y); draw();
+});
+const endDrag = () => { if (dragging) { dragging = null; cv.style.cursor = ""; save(); syncForm(); } };
+cv.addEventListener("pointerup", endDrag); cv.addEventListener("pointercancel", endDrag);
+cv.addEventListener("wheel", (e) => {
+  if (!cut) return; e.preventDefault();
+  S.pscale = Math.min(1.8, Math.max(0.5, +(S.pscale * (e.deltaY < 0 ? 1.04 : 0.96)).toFixed(3))); save(); syncForm(); draw();
+}, { passive: false });
+
+/* ---------- export ---------- */
+function exportImg(type, ext) {
+  if (filledStats().length && !S.source.trim() &&
+      !confirm("Des statistiques sont affichées sans source. Télécharger quand même ?")) return;
+  draw();
+  cv.toBlob((b) => {
+    const a = document.createElement("a");
+    const slug = String(S.name || "joueur").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "joueur";
+    a.href = URL.createObjectURL(b); a.download = `affiche-${slug}-1080x1350.${ext}`; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }, type, 0.93);
+}
+$("btnPng").onclick = () => exportImg("image/png", "png");
+$("btnJpg").onclick = () => exportImg("image/jpeg", "jpg");
+
+syncForm(); draw();
+Promise.all(["60px Anton", "40px 'Bebas Neue'", "500 30px Montserrat", "700 20px Montserrat", "800 26px Montserrat"].map((f) => document.fonts.load(f)))
+  .catch(() => {}).then(draw);
+</script>
+</body>
+</html>
