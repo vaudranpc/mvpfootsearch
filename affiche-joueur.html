@@ -66,11 +66,19 @@
 <div id="header-container"></div>
 <div class="top">
   <h1>AFFICHE <span>JOUEUR</span></h1>
-  <p>Une photo de joueur → affiche journalistique au format Facebook 4:5 (1080 × 1350)</p>
+  <p>Une photo de joueur → affiche journalistique au format carré (1080 × 1080) pour les posts YouTube</p>
 </div>
 
 <div class="wrap">
   <div class="controls">
+    <div class="panel">
+      <h2>Format</h2>
+      <select data-k="format">
+        <option value="yt">Carré 1:1 — post YouTube (1080 × 1080)</option>
+        <option value="fb">Vertical 4:5 (1080 × 1350)</option>
+      </select>
+    </div>
+
     <div class="panel">
       <h2>1. Photo du joueur</h2>
       <div class="drop" id="drop"><b>Clique, glisse ou colle (Ctrl+V)</b><br />une photo du joueur</div>
@@ -160,8 +168,8 @@
   </div>
 
   <div class="stage">
-    <canvas id="cv" width="1080" height="1350"></canvas>
-    <p class="hint">Aperçu en taille réduite. Le fichier téléchargé fait 1080 × 1350.</p>
+    <canvas id="cv" width="1080" height="1080"></canvas>
+    <p class="hint">Aperçu en taille réduite. Le fichier téléchargé fait <span id="sizeVal">1080 × 1080</span>.</p>
     <div class="actions">
       <button class="btn main" id="btnPng">⬇️ Télécharger PNG</button>
       <button class="btn" id="btnJpg">⬇️ Télécharger JPG</button>
@@ -171,7 +179,9 @@
 </div>
 
 <script>
-const W = 1080, H = 1350, PADX = 60;
+const FORMATS = { fb: [1080, 1350], yt: [1080, 1080] };
+const PADX = 60;
+let W = 1080, H = 1080;
 const BGR_URL = "https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm";
 const KEY = "afficheJoueur.v1", LOGO_KEY = "afficheJoueur.logo";
 const ACCENTS = ["#2ee07a", "#ff8200", "#ffc53d", "#e63946", "#3a86ff", "#b06bff", "#ffffff"];
@@ -181,7 +191,7 @@ const cv = $("cv"), ctx = cv.getContext("2d");
 const DEFAULT = {
   name: "Nom du joueur", club: "Club", tag: "OFFICIEL",
   title: "Il entre dans *l'histoire*",
-  handle: "@mvpfoot", titleScale: 0.6, v: 2,
+  handle: "@mvpfoot", titleScale: 0.6, v: 3, format: "yt",
   statsTitle: "Saison 2025-26", statsPos: "right",
   stats: [["", "Buts"], ["", "Passes déc."], ["", "Matchs"], ["", ""]],
   source: "",
@@ -195,7 +205,9 @@ let S = clone(DEFAULT);
 try {
   const s = JSON.parse(localStorage.getItem(KEY));
   // v2 : le titre passe à 60 % par défaut, même pour un réglage déjà enregistré
-  if (s) { if (s.v !== 2) { s.v = 2; s.titleScale = 0.6; } S = Object.assign(clone(DEFAULT), s); }
+  if (s) { if (!s.v || s.v < 2) s.titleScale = 0.6;
+    if (!s.v || s.v < 3) s.format = "yt"; // v3 : carré par défaut
+    s.v = 3; S = Object.assign(clone(DEFAULT), s); }
 } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
@@ -271,7 +283,7 @@ function drawBg(c) {
     c.fillStyle = `rgba(0,0,0,${S.dim})`; c.fillRect(0, 0, W, H);
   }
   if (cut || !photo) {
-    const g = c.createRadialGradient(W / 2 + S.px, 560 + S.py, 40, W / 2 + S.px, 560 + S.py, 620);
+    const g = c.createRadialGradient(W / 2 + S.px, H * 0.415 + S.py, 40, W / 2 + S.px, H * 0.415 + S.py, 620);
     g.addColorStop(0, rgba(S.accent, 0.42)); g.addColorStop(1, rgba(S.accent, 0));
     c.fillStyle = g; c.fillRect(0, 0, W, H);
   }
@@ -283,8 +295,8 @@ function drawWatermark(c) {
   let size = 340; c.font = `${size}px Anton`;
   const mw = c.measureText(word).width; if (mw > W - 40) { size *= (W - 40) / mw; c.font = `${size}px Anton`; }
   c.save(); c.textAlign = "center"; c.textBaseline = "alphabetic";
-  c.fillStyle = "rgba(255,255,255,0.05)"; c.fillText(word, W / 2, 520);
-  c.lineWidth = 3; c.strokeStyle = rgba(S.accent, 0.4); c.strokeText(word, W / 2, 520);
+  c.fillStyle = "rgba(255,255,255,0.05)"; c.fillText(word, W / 2, H * 0.385);
+  c.lineWidth = 3; c.strokeStyle = rgba(S.accent, 0.4); c.strokeText(word, W / 2, H * 0.385);
   c.restore();
 }
 function drawPlayer(c) {
@@ -347,7 +359,7 @@ function drawText(c) {
     for (; size >= 36; size -= 2) {
       c.font = `${size}px Anton`;
       lines = wrapWords(c, clone(paras), maxW);
-      if (lines.length <= maxLines && lines.every((l) => l.w <= maxW) && lines.length * size * 1.04 <= maxH) break;
+      if (lines.length <= maxLines && lines.every((l) => l.w <= maxW) && lines.length * size * 1.04 <= maxH * H / 1350) break;
     }
     const lh = size * 1.04;
     c.save(); c.shadowColor = "rgba(0,0,0,.5)"; c.shadowBlur = 16;
@@ -377,11 +389,11 @@ function card(c, x, y, w, h, v, l, center) {
   c.strokeStyle = "rgba(255,255,255,.08)"; c.lineWidth = 2; c.stroke();
   c.fillStyle = S.accent; rr(c, x, y + 14, 6, h - 28, 3); c.fill();
   c.textAlign = center ? "center" : "left"; const tx = center ? x + w / 2 : x + 28;
-  let size = 68; c.font = `${size}px Anton`;
+  let size = 68 * Math.min(1, h / 128); c.font = `${size}px Anton`;
   const vw = c.measureText(String(v)).width; if (vw > w - 40) { size *= (w - 40) / vw; c.font = `${size}px Anton`; }
   c.fillStyle = "#ffffff"; c.fillText(String(v), tx, y + h * 0.58);
   c.font = "700 19px Montserrat"; c.fillStyle = "rgba(255,255,255,.75)";
-  c.fillText(String(l).toUpperCase(), tx, y + h * 0.58 + 32); c.textAlign = "left";
+  c.fillText(String(l).toUpperCase(), tx, y + h * 0.58 + 32 * Math.min(1, h / 128)); c.textAlign = "left";
 }
 function drawStats(c, textTop) {
   const st = filledStats(); if (!st.length) return textTop;
@@ -391,7 +403,8 @@ function drawStats(c, textTop) {
     statsHeader(c, PADX, y - 50, "left");
     return y - 90;
   }
-  const w = 250, h = 128, gap = 14, x = W - PADX - w;
+  const gap = 14, avail = textTop - 30 - 170;
+  const h = Math.max(84, Math.min(128, (avail - 80 - (st.length - 1) * gap) / st.length)), w = 250, x = W - PADX - w;
   const total = st.length * h + (st.length - 1) * gap + 80;
   const top = Math.max(170, Math.min((170 + textTop - 30) / 2 - total / 2, textTop - 30 - total));
   statsHeader(c, W - PADX, top + 34, "right");
@@ -399,6 +412,9 @@ function drawStats(c, textTop) {
   return textTop;
 }
 function draw() {
+  [W, H] = FORMATS[S.format] || FORMATS.yt;
+  if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
+  $("sizeVal").textContent = `${W} × ${H}`;
   const c = ctx; c.save(); c.clearRect(0, 0, W, H);
   drawBg(c); drawWatermark(c); drawPlayer(c); drawShades(c);
   const top = drawText(c); drawStats(c, top); drawLogo(c);
@@ -559,7 +575,7 @@ function exportImg(type, ext) {
   cv.toBlob((b) => {
     const a = document.createElement("a");
     const slug = String(S.name || "joueur").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "joueur";
-    a.href = URL.createObjectURL(b); a.download = `affiche-${slug}-1080x1350.${ext}`; a.click();
+    a.href = URL.createObjectURL(b); a.download = `affiche-${slug}-${S.format === "yt" ? "youtube" : "facebook"}-${W}x${H}.${ext}`; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   }, type, 0.93);
 }
