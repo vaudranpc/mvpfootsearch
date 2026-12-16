@@ -136,6 +136,8 @@
       </datalist>
       <label>Titre — mets un mot entre *étoiles* pour le colorer</label>
       <textarea data-k="title" rows="2"></textarea>
+      <label>Taille du titre (<span id="tsVal"></span>)</label>
+      <input type="range" min="0.5" max="1.6" step="0.05" data-k="titleScale" />
       <div class="inline"><button class="btn" id="btnIdea">💡 Idée de titre</button></div>
       <label>Signature (change avec le logo)</label>
       <input type="text" data-k="handle" />
@@ -179,7 +181,7 @@ const cv = $("cv"), ctx = cv.getContext("2d");
 const DEFAULT = {
   name: "Nom du joueur", club: "Club", tag: "OFFICIEL",
   title: "Il entre dans *l'histoire*",
-  handle: "@mvpfoot",
+  handle: "@mvpfoot", titleScale: 0.6, v: 2,
   statsTitle: "Saison 2025-26", statsPos: "right",
   stats: [["", "Buts"], ["", "Passes déc."], ["", "Matchs"], ["", ""]],
   source: "",
@@ -190,7 +192,11 @@ const DEFAULT = {
 const HANDLES = { foot: "@mvpfoot", info: "@mvpinfo", pascou: "@pascoufoot" };
 const clone = (o) => JSON.parse(JSON.stringify(o));
 let S = clone(DEFAULT);
-try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) S = Object.assign(clone(DEFAULT), s); } catch (e) {}
+try {
+  const s = JSON.parse(localStorage.getItem(KEY));
+  // v2 : le titre passe à 60 % par défaut, même pour un réglage déjà enregistré
+  if (s) { if (s.v !== 2) { s.v = 2; s.titleScale = 0.6; } S = Object.assign(clone(DEFAULT), s); }
+} catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
 let photo = null, photoBlob = null, cut = null, logoImg = null, playerRect = null;
@@ -335,11 +341,13 @@ function drawText(c) {
   // titre : taille automatique (3 lignes max)
   const paras = parse(S.title);
   if (paras.length) {
-    let size = 132, lines;
-    for (; size >= 54; size -= 4) {
+    // la jauge règle la taille de départ ; le titre rétrécit seulement s'il ne tient pas
+    const k = S.titleScale || 0.6, maxLines = k > 1.15 ? 4 : 3, maxH = 430 * Math.max(1, k);
+    let size = Math.round(132 * k), lines;
+    for (; size >= 36; size -= 2) {
       c.font = `${size}px Anton`;
       lines = wrapWords(c, clone(paras), maxW);
-      if (lines.length <= 3 && lines.every((l) => l.w <= maxW) && lines.length * size * 1.04 <= 430) break;
+      if (lines.length <= maxLines && lines.every((l) => l.w <= maxW) && lines.length * size * 1.04 <= maxH) break;
     }
     const lh = size * 1.04;
     c.save(); c.shadowColor = "rgba(0,0,0,.5)"; c.shadowBlur = 16;
@@ -405,6 +413,7 @@ function syncForm() {
     const k = el.dataset.k;
     if (el.type === "checkbox") el.checked = !!S[k]; else el.value = S[k];
   });
+  $("tsVal").textContent = Math.round((S.titleScale || 0.6) * 100) + " %";
   $("blurVal").textContent = S.blur + " px"; $("dimVal").textContent = Math.round(S.dim * 100) + " %";
   $("logoCustom").style.display = S.logo === "custom" ? "" : "none";
   document.querySelectorAll("#swatches button").forEach((b) => b.classList.toggle("on", b.dataset.c === S.accent));
