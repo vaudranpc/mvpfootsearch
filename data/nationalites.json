@@ -247,7 +247,7 @@
  "azazou satelite": {
   "nom": "AZAZOU SATELITE",
   "statut": null,
-  "verifie": "2026-12-09T05:53+00:00"
+  "verifie": "2026-12-16T17:23+00:00"
  },
  "azzi on the beat": {
   "nom": "Azzi on the beat",
@@ -323,6 +323,11 @@
   "nom": "Beeztrap KOTM",
   "statut": null,
   "verifie": "2026-12-08T18:41+00:00"
+ },
+ "bekar": {
+  "nom": "Bekar",
+  "statut": "autre",
+  "verifie": "2026-12-16T17:23+00:00"
  },
  "benedictines of mary": {
   "nom": "Benedictines of Mary",
@@ -402,7 +407,7 @@
  "bnxn": {
   "nom": "BNXN",
   "statut": null,
-  "verifie": "2026-11-29T07:38+00:00"
+  "verifie": "2026-12-16T17:23+00:00"
  },
  "booba": {
   "nom": "Booba",
@@ -949,6 +954,11 @@
   "statut": "autre",
   "verifie": "2026-11-12T20:02+00:00"
  },
+ "finn askew": {
+  "nom": "Finn Askew",
+  "statut": null,
+  "verifie": "2026-12-16T17:23+00:00"
+ },
  "fireboy dml": {
   "nom": "Fireboy DML",
   "statut": "autre",
@@ -1098,6 +1108,11 @@
   "nom": "Greedbanks",
   "statut": null,
   "verifie": "2026-12-16T06:00+00:00"
+ },
+ "green montana": {
+  "nom": "Green Montana",
+  "statut": "autre",
+  "verifie": "2026-12-16T17:23+00:00"
  },
  "guizmo": {
   "nom": "Guizmo",
@@ -1582,7 +1597,7 @@
  "kylliann tyga": {
   "nom": "KYLLIANN TYGA",
   "statut": null,
-  "verifie": "2026-12-03T02:33+00:00"
+  "verifie": "2026-12-16T17:23+00:00"
  },
  "l oiseau rare": {
   "nom": "L'Oiseau Rare",
@@ -2364,6 +2379,11 @@
   "statut": "autre",
   "verifie": "2026-11-07T10:24+00:00"
  },
+ "plk": {
+  "nom": "PLK",
+  "statut": "autre",
+  "verifie": "2026-12-16T17:23+00:00"
+ },
  "pluie et tonnerre de traxlab": {
   "nom": "Pluie et Tonnerre de TraxLab",
   "statut": null,
@@ -2984,6 +3004,11 @@
   "statut": "autre",
   "verifie": "2026-10-19T02:50+00:00"
  },
+ "vano baby": {
+  "nom": "Vano Baby",
+  "statut": "autre",
+  "verifie": "2026-12-16T17:23+00:00"
+ },
  "vda": {
   "nom": "VDA",
   "statut": null,
@@ -3123,6 +3148,11 @@
   "nom": "Yuna",
   "statut": "autre",
   "verifie": "2026-11-24T23:55+00:00"
+ },
+ "yuss": {
+  "nom": "YØUSS",
+  "statut": null,
+  "verifie": "2026-12-16T17:23+00:00"
  },
  "zach webb": {
   "nom": "Zach Webb",
