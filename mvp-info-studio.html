@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Studio MVP info — posts Instagram</title>
+<title>Studio Pascou Foot — posts Instagram</title>
 <script src="header.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
@@ -64,7 +64,7 @@
 <header class="top">
   <div style="font-size:30px">📸</div>
   <div>
-    <h1>STUDIO <span>MVP INFO</span></h1>
+    <h1>STUDIO <span>PASCOU FOOT</span></h1>
     <div class="tag">Collage polaroid, citation sur photo, cadre sur fond flouté — export PNG/JPG prêt pour Instagram</div>
   </div>
 </header>
@@ -171,7 +171,7 @@ const DEFAULT = {
   quotes: { collage: false, quote: true, frame: false }, upper: true,
   cols: 4, clean: 0.55, empty: 0, chaos: 1, area: 0.72, seed: 7, border: true, borderQ: false,
   shade: 0.55,
-  frameShape: "1", frameW: 0.67, blur: 0.6, arrow: true, watermark: "MVP INFO", showWm: true,
+  frameShape: "1", frameW: 0.67, blur: 0.6, arrow: true, watermark: "PASCOU FOOT", showWm: true,
   pos: POS(),
 };
 let S = load();
@@ -254,8 +254,8 @@ function drawLogo(ctx, cx, cy, size) {
   ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(cx, cy, r, 0, 7); ctx.fill(); ctx.shadowBlur = 0;
   ctx.lineWidth = r * 0.12; ctx.strokeStyle = S.accent; ctx.beginPath(); ctx.arc(cx, cy, r * 0.88, 0, 7); ctx.stroke();
   ctx.fillStyle = "#0b2a14"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
-  ctx.font = `${r * 0.78}px Anton, Impact`; ctx.fillText("MVP", cx, cy - r * 0.12);
-  ctx.font = `900 ${r * 0.26}px Montserrat`; ctx.fillStyle = S.accent; ctx.fillText("INFO", cx, cy + r * 0.42);
+  ctx.font = `${r * 0.42}px Anton, Impact`; ctx.fillText("PASCOU", cx, cy - r * 0.12);
+  ctx.font = `900 ${r * 0.26}px Montserrat`; ctx.fillStyle = S.accent; ctx.fillText("FOOT", cx, cy + r * 0.42);
   ctx.restore(); return { x: cx - r, y: cy - r, w: size, h: size };
 }
 
@@ -528,7 +528,7 @@ $("btnResetPos").onclick = () => { S.pos[S.tpl] = POS()[S.tpl]; changed(); };
 function exportTpl(tpl, type) {
   const [W, H] = FORMATS[S.format]; const c = document.createElement("canvas"); c.width = W; c.height = H;
   render(c.getContext("2d"), W, H, tpl);
-  const a = document.createElement("a"); a.download = `mvp-info-${tpl}-${S.format.replace(":", "x")}.${type === "image/png" ? "png" : "jpg"}`;
+  const a = document.createElement("a"); a.download = `pascou-foot-${tpl}-${S.format.replace(":", "x")}.${type === "image/png" ? "png" : "jpg"}`;
   a.href = c.toDataURL(type, 0.93); document.body.appendChild(a); a.click(); a.remove();
 }
 $("btnPng").onclick = () => exportTpl(S.tpl, "image/png");

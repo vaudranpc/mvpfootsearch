@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Collage photos — MVP info</title>
+    <title>Collage photos — Pascou Foot</title>
     <script src="header.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
@@ -282,9 +282,9 @@
   <body>
     <div id="header-container"></div>
     <header class="top">
-      <h1>COLLAGE <span>MVP INFO</span></h1>
+      <h1>COLLAGE <span>PASCOU FOOT</span></h1>
       <div class="tag">
-        1 à 4 photos → montage + logo MVP INFO → téléchargement
+        1 à 4 photos → montage + logo PASCOU FOOT → téléchargement
       </div>
     </header>
 
@@ -358,12 +358,12 @@
         <div class="panel">
           <h2>3. Texte / logo</h2>
           <label>Texte</label>
-          <input type="text" id="txt" value="MVP INFO" />
+          <input type="text" id="txt" value="PASCOU FOOT" />
           <div class="row">
             <div>
               <label>Style</label>
               <select id="style">
-                <option value="stack" selected>Empilé (MVP / INFO)</option>
+                <option value="stack" selected>Empilé (PASCOU / FOOT)</option>
                 <option value="line">Une ligne</option>
               </select>
             </div>
@@ -949,7 +949,7 @@
               const a = document.createElement("a");
               const d = new Date(),
                 pad = (v) => String(v).padStart(2, "0");
-              a.download = `mvp-info-${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}-${pad(d.getHours())}${pad(d.getMinutes())}${pad(d.getSeconds())}.${jpg ? "jpg" : "png"}`;
+              a.download = `pascou-foot-${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}-${pad(d.getHours())}${pad(d.getMinutes())}${pad(d.getSeconds())}.${jpg ? "jpg" : "png"}`;
               a.href = URL.createObjectURL(blob);
               a.click();
               setTimeout(() => URL.revokeObjectURL(a.href), 2000);
