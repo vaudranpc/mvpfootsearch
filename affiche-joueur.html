@@ -137,12 +137,8 @@
       <label>Titre — mets un mot entre *étoiles* pour le colorer</label>
       <textarea data-k="title" rows="2"></textarea>
       <div class="inline"><button class="btn" id="btnIdea">💡 Idée de titre</button></div>
-      <label>Sous-titre (chapô)</label>
-      <textarea data-k="sub" rows="2"></textarea>
-      <div class="row">
-        <div><label>Date</label><input type="text" data-k="date" /></div>
-        <div><label>Signature</label><input type="text" data-k="handle" /></div>
-      </div>
+      <label>Signature (change avec le logo)</label>
+      <input type="text" data-k="handle" />
     </div>
 
     <div class="panel">
@@ -180,22 +176,21 @@ const ACCENTS = ["#2ee07a", "#ff8200", "#ffc53d", "#e63946", "#3a86ff", "#b06bff
 const $ = (id) => document.getElementById(id);
 const cv = $("cv"), ctx = cv.getContext("2d");
 
-const today = () => new Date().toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
 const DEFAULT = {
   name: "Nom du joueur", club: "Club", tag: "OFFICIEL",
   title: "Il entre dans *l'histoire*",
-  sub: "Écris ici une phrase qui résume l'info en une ligne ou deux.",
-  date: "", handle: "@mvpfoot",
+  handle: "@mvpfoot",
   statsTitle: "Saison 2025-26", statsPos: "right",
   stats: [["", "Buts"], ["", "Passes déc."], ["", "Matchs"], ["", ""]],
   source: "",
   logo: "foot", accent: "#2ee07a", blur: 22, dim: 0.4, watermark: true,
   pscale: 1, px: 0, py: 0, glow: true,
 };
+// Signature associée à chaque logo (modifiable ensuite à la main)
+const HANDLES = { foot: "@mvpfoot", info: "@mvpinfo", pascou: "@pascoufoot" };
 const clone = (o) => JSON.parse(JSON.stringify(o));
 let S = clone(DEFAULT);
 try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) S = Object.assign(clone(DEFAULT), s); } catch (e) {}
-if (!S.date) S.date = today();
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
 let photo = null, photoBlob = null, cut = null, logoImg = null, playerRect = null;
@@ -250,17 +245,6 @@ function drawWords(c, line, x, y, color, hlColor) {
     if (i && t.sp) x += sw;
     c.fillStyle = t.hl ? hlColor : color; c.fillText(t.w, x, y); x += t.width;
   });
-}
-function plainWrap(c, text, maxW, maxLines) {
-  const words = String(text || "").split(/\s+/).filter(Boolean), lines = [];
-  let cur = "";
-  for (const w of words) {
-    const t = cur ? cur + " " + w : w;
-    if (cur && c.measureText(t).width > maxW) { lines.push(cur); cur = w; } else cur = t;
-  }
-  if (cur) lines.push(cur);
-  if (lines.length > maxLines) { lines.length = maxLines; lines[maxLines - 1] = lines[maxLines - 1].replace(/\s*\S*$/, "") + "…"; }
-  return lines;
 }
 
 /* ---------- dessin ---------- */
@@ -335,31 +319,19 @@ function drawLogo(c) {
   c.fillStyle = "#ffffff"; c.fillText(b, x + wa + wb / 2, y + hgt / 2 + 3);
   c.textAlign = "left"; c.textBaseline = "alphabetic";
 }
-function drawTopRight(c) {
-  if (!S.date) return;
-  c.font = "700 26px Montserrat"; c.textAlign = "right"; c.fillStyle = "rgba(255,255,255,.88)";
-  c.fillText(S.date.toUpperCase(), W - 50, 94); c.textAlign = "left";
-}
 const filledStats = () => S.stats.filter(([v, l]) => String(v).trim() && String(l).trim());
 
 function drawText(c) {
   const maxW = W - 2 * PADX;
   let y = H - 42;
-  // pied : source + signature
-  c.font = "600 21px Montserrat"; c.fillStyle = "rgba(255,255,255,.6)";
-  const stats = filledStats();
-  if (stats.length && S.source.trim()) c.fillText("Source : " + S.source.trim(), PADX, y);
-  if (S.handle) { c.textAlign = "right"; c.fillStyle = S.accent; c.font = "800 22px Montserrat"; c.fillText(S.handle, W - PADX, y); c.textAlign = "left"; }
-  c.fillStyle = rgba(S.accent, 0.8); c.fillRect(PADX, y - 40, maxW, 3);
-  y -= 66;
-  // sous-titre
-  c.font = "500 33px Montserrat";
-  const subLines = plainWrap(c, S.sub, maxW, 3);
-  if (subLines.length) {
-    c.fillStyle = "rgba(255,255,255,.9)";
-    subLines.forEach((l, i) => c.fillText(l, PADX, y - (subLines.length - 1 - i) * 43));
-    y -= (subLines.length - 1) * 43 + 33 + 26;
-  }
+  // pied : source des stats + signature
+  const src = filledStats().length && S.source.trim(), handle = String(S.handle || "").trim();
+  if (src || handle) {
+    if (src) { c.font = "600 21px Montserrat"; c.fillStyle = "rgba(255,255,255,.6)"; c.fillText("Source : " + S.source.trim(), PADX, y); }
+    if (handle) { c.font = "800 22px Montserrat"; c.fillStyle = S.accent; c.textAlign = "right"; c.fillText(handle, W - PADX, y); c.textAlign = "left"; }
+    c.fillStyle = rgba(S.accent, 0.8); c.fillRect(PADX, y - 40, maxW, 3);
+    y -= 66;
+  } else y -= 20;
   // titre : taille automatique (3 lignes max)
   const paras = parse(S.title);
   if (paras.length) {
@@ -421,7 +393,7 @@ function drawStats(c, textTop) {
 function draw() {
   const c = ctx; c.save(); c.clearRect(0, 0, W, H);
   drawBg(c); drawWatermark(c); drawPlayer(c); drawShades(c);
-  const top = drawText(c); drawStats(c, top); drawLogo(c); drawTopRight(c);
+  const top = drawText(c); drawStats(c, top); drawLogo(c);
   c.restore();
   cv.classList.toggle("movable", !!cut);
   $("srcWarn").hidden = !(filledStats().length && !S.source.trim());
@@ -443,6 +415,7 @@ document.querySelectorAll("[data-k]").forEach((el) => {
   el.addEventListener("input", () => {
     const k = el.dataset.k;
     S[k] = el.type === "checkbox" ? el.checked : el.type === "range" ? +el.value : el.value;
+    if (k === "logo" && HANDLES[S.logo]) S.handle = HANDLES[S.logo];
     save(); syncForm(); draw();
   });
 });
@@ -480,7 +453,7 @@ $("btnIdea").onclick = () => {
 };
 $("btnReset").onclick = () => {
   const keep = { logo: S.logo, accent: S.accent, handle: S.handle };
-  S = Object.assign(clone(DEFAULT), keep, { date: today() }); save(); syncForm(); draw();
+  S = Object.assign(clone(DEFAULT), keep); save(); syncForm(); draw();
 };
 
 /* ---------- photo + détourage ---------- */
