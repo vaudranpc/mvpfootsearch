@@ -85,6 +85,9 @@
         "#9f69b4",
       ];
 
+      // Ordre alphabétique (accents et majuscules ignorés)
+      myArray.sort((a, b) => a.localeCompare(b, "fr", { sensitivity: "base" }));
+
       myArray.forEach((item) => {
         const firstChar = item.trim()[0].toLowerCase();
         const alphabetIndex = firstChar.charCodeAt(0) - 97;
