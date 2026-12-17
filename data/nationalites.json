@@ -34,6 +34,11 @@
   "statut": null,
   "verifie": "2026-12-15T12:04+00:00"
  },
+ "3xdavs": {
+  "nom": "3xdavs",
+  "statut": null,
+  "verifie": "2026-12-17T13:21+00:00"
+ },
  "4 heures": {
   "nom": "4 Heures",
   "statut": null,
@@ -229,6 +234,11 @@
   "statut": "autre",
   "verifie": "2026-10-20T11:47+00:00"
  },
+ "axel merryl": {
+  "nom": "Axel Merryl",
+  "statut": null,
+  "verifie": "2026-12-17T13:21+00:00"
+ },
  "aya nakamura": {
   "nom": "Aya Nakamura",
   "statut": "autre",
@@ -408,6 +418,11 @@
   "nom": "BNXN",
   "statut": null,
   "verifie": "2026-12-16T17:23+00:00"
+ },
+ "bob marley": {
+  "nom": "Bob Marley",
+  "statut": "autre",
+  "verifie": "2026-12-17T13:21+00:00"
  },
  "booba": {
   "nom": "Booba",
@@ -1207,7 +1222,7 @@
  "iconic": {
   "nom": "Iconic",
   "statut": null,
-  "verifie": "2026-12-10T09:47+00:00"
+  "verifie": "2026-12-17T13:21+00:00"
  },
  "ino casablanca": {
   "nom": "Ino Casablanca",
@@ -1398,6 +1413,11 @@
   "nom": "Júníus Meyvant",
   "statut": "autre",
   "verifie": "2026-11-05T20:02+00:00"
+ },
+ "justice": {
+  "nom": "Justice",
+  "statut": "autre",
+  "verifie": "2026-12-17T13:21+00:00"
  },
  "justin bieber": {
   "nom": "Justin Bieber",
@@ -1769,6 +1789,11 @@
   "statut": "autre",
   "verifie": "2026-11-06T19:29+00:00"
  },
+ "lil nas x": {
+  "nom": "Lil Nas X",
+  "statut": "autre",
+  "verifie": "2026-12-17T13:21+00:00"
+ },
  "lil pcs": {
   "nom": "LIL PCS",
   "statut": null,
@@ -1852,7 +1877,7 @@
  "luminati suns": {
   "nom": "Luminati Suns",
   "statut": null,
-  "verifie": "2026-12-06T17:57+00:00"
+  "verifie": "2026-12-17T13:21+00:00"
  },
  "lyfestyle corporation": {
   "nom": "Lyfestyle Corporation",
@@ -2118,6 +2143,11 @@
   "nom": "Naza",
   "statut": "autre",
   "verifie": "2026-11-18T11:53+00:00"
+ },
+ "ne yo": {
+  "nom": "Ne-Yo",
+  "statut": "autre",
+  "verifie": "2026-12-17T13:21+00:00"
  },
  "nej": {
   "nom": "Nej",
@@ -2872,7 +2902,7 @@
  "tems": {
   "nom": "Tems",
   "statut": null,
-  "verifie": "2026-11-29T07:38+00:00"
+  "verifie": "2026-12-17T13:21+00:00"
  },
  "thahomey": {
   "nom": "ThaHomey",
@@ -2903,6 +2933,11 @@
   "nom": "The Motans",
   "statut": null,
   "verifie": "2026-10-20T11:47+00:00"
+ },
+ "the wailers": {
+  "nom": "The Wailers",
+  "statut": "autre",
+  "verifie": "2026-12-17T13:21+00:00"
  },
  "the weeknd": {
   "nom": "The Weeknd",
@@ -2948,6 +2983,11 @@
   "nom": "Tiwa Savage",
   "statut": "autre",
   "verifie": "2026-11-03T10:59+00:00"
+ },
+ "transco leopard": {
+  "nom": "Transco Leopard",
+  "statut": null,
+  "verifie": "2026-12-17T13:21+00:00"
  },
  "travis scott": {
   "nom": "Travis Scott",
