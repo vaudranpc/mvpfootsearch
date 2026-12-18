@@ -67,12 +67,17 @@
  "6uff": {
   "nom": "6uff",
   "statut": null,
-  "verifie": "2026-12-11T05:57+00:00"
+  "verifie": "2026-12-18T09:47+00:00"
  },
  "abdel halim hafez": {
   "nom": "Abdel Halim Hafez",
   "statut": null,
   "verifie": "2026-11-27T12:40+00:00"
+ },
+ "abdxxl": {
+  "nom": "Abdxxl",
+  "statut": null,
+  "verifie": "2026-12-18T09:47+00:00"
  },
  "adeba konan": {
   "nom": "Adeba Konan",
@@ -133,6 +138,11 @@
   "nom": "Alice Deejay",
   "statut": "autre",
   "verifie": "2026-10-28T20:20+00:00"
+ },
+ "alicia keys": {
+  "nom": "Alicia Keys",
+  "statut": "autre",
+  "verifie": "2026-12-18T09:47+00:00"
  },
  "alkilados": {
   "nom": "Alkilados",
@@ -942,7 +952,7 @@
  "famous freaky": {
   "nom": "Famous Freaky",
   "statut": null,
-  "verifie": "2026-11-27T12:40+00:00"
+  "verifie": "2026-12-18T09:47+00:00"
  },
  "faouzia": {
   "nom": "Faouzia",
@@ -1093,6 +1103,11 @@
   "nom": "Genezio",
   "statut": "autre",
   "verifie": "2026-10-19T02:50+00:00"
+ },
+ "gg buckss700": {
+  "nom": "GG Buckss700",
+  "statut": null,
+  "verifie": "2026-12-18T09:47+00:00"
  },
  "gims": {
   "nom": "GIMS",
@@ -1454,6 +1469,11 @@
   "statut": null,
   "verifie": "2026-12-04T22:33+00:00"
  },
+ "kaestrings": {
+  "nom": "kaestrings",
+  "statut": "autre",
+  "verifie": "2026-12-18T09:47+00:00"
+ },
  "kage": {
   "nom": "KAGE",
   "statut": null,
@@ -1694,6 +1714,11 @@
   "statut": null,
   "verifie": "2026-11-13T19:49+00:00"
  },
+ "lamine lssa": {
+  "nom": "Lamine løssa",
+  "statut": null,
+  "verifie": "2026-12-18T09:47+00:00"
+ },
  "lamoula$": {
   "nom": "Lamoula$",
   "statut": null,
@@ -1748,6 +1773,11 @@
   "nom": "Le Marco",
   "statut": null,
   "verifie": "2026-11-11T06:39+00:00"
+ },
+ "lebombardier": {
+  "nom": "LEBOMBARDIER",
+  "statut": null,
+  "verifie": "2026-12-18T09:47+00:00"
  },
  "leeland": {
   "nom": "Leeland",
@@ -1852,7 +1882,7 @@
  "louzio": {
   "nom": "Louzio",
   "statut": null,
-  "verifie": "2026-12-07T13:43+00:00"
+  "verifie": "2026-12-18T09:47+00:00"
  },
  "loveli lori": {
   "nom": "LOVELI LORI",
@@ -2047,7 +2077,7 @@
  "milky abreggor": {
   "nom": "MiLKY ABREGGOR",
   "statut": null,
-  "verifie": "2026-12-10T09:47+00:00"
+  "verifie": "2026-12-18T09:47+00:00"
  },
  "minz": {
   "nom": "Minz",
@@ -2454,6 +2484,11 @@
   "statut": null,
   "verifie": "2026-10-30T22:26+00:00"
  },
+ "pvul k": {
+  "nom": "Pvul K",
+  "statut": null,
+  "verifie": "2026-12-18T09:47+00:00"
+ },
  "pyrex": {
   "nom": "Pyrex",
   "statut": null,
@@ -2492,12 +2527,12 @@
  "rbib": {
   "nom": "RBIB",
   "statut": null,
-  "verifie": "2026-11-24T23:55+00:00"
+  "verifie": "2026-12-18T09:47+00:00"
  },
  "rbib archives": {
   "nom": "RBIB archives.",
   "statut": null,
-  "verifie": "2026-11-27T12:40+00:00"
+  "verifie": "2026-12-18T09:47+00:00"
  },
  "reggie": {
   "nom": "Reggie",
@@ -2834,6 +2869,11 @@
   "statut": "autre",
   "verifie": "2026-11-18T11:53+00:00"
  },
+ "stromae": {
+  "nom": "Stromae",
+  "statut": "autre",
+  "verifie": "2026-12-18T09:47+00:00"
+ },
  "suena": {
   "nom": "Suena",
   "statut": "autre",
@@ -2887,7 +2927,7 @@
  "tazeboy": {
   "nom": "Tazeboy",
   "statut": null,
-  "verifie": "2026-11-21T11:18+00:00"
+  "verifie": "2026-12-18T09:47+00:00"
  },
  "tc levrai": {
   "nom": "TC Levrai",
@@ -3033,6 +3073,11 @@
   "nom": "Udeyfa",
   "statut": null,
   "verifie": "2026-11-06T19:29+00:00"
+ },
+ "usher": {
+  "nom": "USHER",
+  "statut": "autre",
+  "verifie": "2026-12-18T09:47+00:00"
  },
  "v dat": {
   "nom": "V-Dat",
