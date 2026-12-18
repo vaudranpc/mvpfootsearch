@@ -51,8 +51,20 @@
         "Yan Diomandé",
       ];
       const baseUrl = "https://www.facebook.com/search/posts?q=";
-      const suite =
-        "&filters=eyJyZWNlbnRfcG9zdHM6MCI6IntcIm5hbWVcIjpcInJlY2VudF9wb3N0c1wiLFwiYXJnc1wiOlwiXCJ9In0%3D";
+      // Filtre Facebook : « Publications récentes » + publiées ces 30 derniers jours
+      const suite = (() => {
+        const d = new Date(), s = new Date(d - 30 * 864e5);
+        const ym = (x) => `${x.getFullYear()}-${x.getMonth() + 1}`, ymd = (x) => `${ym(x)}-${x.getDate()}`;
+        const args = JSON.stringify({
+          start_year: String(s.getFullYear()), start_month: ym(s), start_day: ymd(s),
+          end_year: String(d.getFullYear()), end_month: ym(d), end_day: ymd(d),
+        });
+        const f = {
+          "recent_posts:0": JSON.stringify({ name: "recent_posts", args: "" }),
+          "rp_creation_time:0": JSON.stringify({ name: "creation_time", args }),
+        };
+        return "&filters=" + encodeURIComponent(btoa(JSON.stringify(f)));
+      })();
 
       const container = document.getElementById("link-container");
 
