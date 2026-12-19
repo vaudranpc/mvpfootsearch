@@ -1,14 +1,14 @@
 {
- "genere": "2026-12-19T05:24+00:00",
+ "genere": "2026-12-19T12:25+00:00",
  "fenetre_heures": 72,
  "erreurs": [],
  "artistes": {
   "Himra": [
    {
     "titre": "Concert de Himra à Ebimpé : Une seule catégorie de billets encore disponible à huit jours du spectacle",
-    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOHZiRWFkWGh1NVR2V2E4MDlNUVlZdzBjOGhzSmJfY2cyZEdWMUVkbHJPYzFvMkVEa0ZIcWV5YUFKT2VUVlRIc1hCc3pCUHZtNnBDLThzMUV2LWRjd25fNk9sLTRmRkZ4aGE3YkpJZGZCYW92bDJOQVJXbzRWT3NYbDNxZ1BjNFhDV25ndGFUczZ3Y0IxdUdWR3piMVdCVEFfNGZ5WUUyM1hKVUZFdUlVNW9wNkxabjBwTVMtbERncmlQY1JJSWVOTjBhUVVYcm5FUDRUSkR2ZkFvdw?oc=5",
+    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbUFCWnFiRHBvOXBoY3FmS3FfdHdMNVhlX2FfeE1CdWpQN0lBV2lzTHdqMWFJNzNpLUxvSlZPSF9vLV9meHh1RmxFQnBMZGJ0TklJbFMzaVhKM1hlYk5odEtPMnhraXFvQzBMc0NYRERqOU1BQVhzYVItemtfbjFLRWdUTllmMjR0MEltOUFKVEhCVWo3OUhlWEVsYzhEbG5DVkxkQWVNYXRGdGxuZk52cGt5dkVQc2Y4ZHNDYUxpYXE0ZVB5RFVNSHZtal9yMVJNOUxKUGp0SEJuUQ?oc=5",
     "source": "Linfodrome",
-    "date": "2026-12-18T22:33+00:00"
+    "date": "2026-12-18T22:32+00:00"
    },
    {
     "titre": "Afro-Club 2026 : Shan’L surclasse Asake, Fally Ipupa et Himra avec son album «Résilience»",
@@ -50,17 +50,43 @@
    }
   ],
   "døpelym": [],
-  "Jeune Morty": [],
-  "Team Paiya": [],
-  "Jeune Lion": [],
   "Philipayne": [],
-  "Sindika": [],
+  "Sindika": [
+   {
+    "titre": "Sindika – Piccolo",
+    "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0bjRNR05ydlgzUGlHTlJCOGZjaGhYczh4MFlQWnhiMjZTdFQ3dF8yOTIzUkFoMXp2S3cwOEhxeWgxTFM1Rk85Ym01blFOY3Y0SkVfbTJlT0JMb3M?oc=5",
+    "source": "Sony Music Entertainment France",
+    "date": "2026-12-19T10:25+00:00"
+   }
+  ],
+  "Team Paiya": [],
   "Widgunz": [],
   "Suspect 95": [],
+  "Josey": [
+   {
+    "titre": "Josey a accouché ? Deux enfants, aucun troisième bébé annoncé",
+    "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xbGJDQ2NMSm9BOC1VUFNUZV9fUnpIc1dIVEo3TzlFNXBydmVTU3doVjgxMHdERUVvS0VNdHE0b2s5UUZvdXhZeVJBY0Jnc1VSanREVXRtRQ?oc=5",
+    "source": "Afrique sur 7",
+    "date": "2026-12-17T10:09+00:00"
+   },
+   {
+    "titre": "« N'soukô » de Josey: Entre message de paix, qualité artistique et clin d'œil au peuple baoulé",
+    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNExWMXh6NGxkSlFxMFRzb3J1elZmMXBna2xEMEhqNnRBZWdLVTNmaEdHZTg1eDRZMHJJUzBGVUo2MzJkTjRrR2l4Mkh0SkpKd3h5RGVWUjlqeWktbDRJZEVjNS12eUExWHpWby13YmduVVdBSm9tbGxSUnZyeTB2LUZ5N29iU0hpQVZaTU5ycS1sY1ctbGg4RERCS01QQWI0YTZOT2NIdzdCcmhjNlN3V25KWjBGZlZOQmE2bTNmSHo2dw?oc=5",
+    "source": "Lavenir.ci",
+    "date": "2026-12-16T21:40+00:00"
+   }
+  ],
   "KS Bloom": [],
-  "Morijah": [],
+  "Jeune Lion": [],
+  "Jeune Morty": [],
   "Tripa Gninnin": [],
   "Magic System": [
+   {
+    "titre": "MAGIC SYSTEM, REIMS ARENA, REIMS – 20 février 2027",
+    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYjRZeE1qMy1pMkp4dnpSbWstLWNBTlN5RVlnejY5clBOd3piQ3JJcWY2eS1mYklfM1ZxNml3ajFXX0x4RTM2dktvY3lFdGlJZVAzQUd5UFV4ZGRuZUg3UE0tNkdQTDllSGRIWmxwMDhqajZzNFN1S1JvdUlaMDVydW00UGQ4cjQ?oc=5",
+    "source": "Unidivers",
+    "date": "2026-12-19T08:13+00:00"
+   },
    {
     "titre": "MAGIC SYSTEM, Zénith de Lille, LILLE – 21 février 2027",
     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVlpYWk16SXRtN2x1VWZhUC1XVXR4cHZnX05KRV9zYVVxSmo1N0RHUGhIRHREUDM3RWJwRS1jSy1GSjZMaXZwQ2VzSXAzdkNNcTN5QzJKYUgtWVVMQzdWTGJyc1VrNXVjRHRmWldxTXc0Ym1mNEZ1aGlzVTJiOTFMM2hqb2w4LVplM1RNUnliWQ?oc=5",
@@ -175,7 +201,7 @@
    },
    {
     "titre": "Après Renan Luce et Tiken Jah Fakoly, Axelle Red complète l’affiche du Festival les Galettes du Monde, à Sainte-Anne-d’Auray",
-    "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPOHZDMHBfV09mc0Q2dUtwZVcxTFVXSG50aVpiQjdHZEJ2TVh4OFk3RF9EZGUtcXh1dHE4akxtUWFMS2pwWVc3Q25pZzhhSjNtZ1JadjhxaEFXeDNOWDRHa3EyNE5kTHFIbGswSHZLbGVCZzRCemZhbVpsZkRXdHdXNUFyNGZLdmJpdWlUQkg0eHlWelVzbzFGZzJnVlBYTlBhMG5iQ0tXSHhkWHhGc2pyZm56RTRSaXNUM1FUVW9nMTg5cFItSlk5cjVBeUhEcEdteHpObEtxdHM4X2VQYmdUNUpNYjFNQVdESnRkQnphSzlQdW40Njd3bGRtZDdoVVpNRjF0Q2h2TGVwZkpscEtFZl93?oc=5",
+    "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPa1ZGMW9pczg1UEZMT3k4V2JQaHpwY3pxOGhIdTVxZ2V0WHMyMnNZSm96UVVSc0Z6X0VRa1RDRlA0VTNSa1hpVlRBTWFLRllSb1hQRm9yVF9UMGxDZ3NmZjM0aXliMmtQNHBOTkNoSkVIekRIUDZEUE5hLS03bzRpR19nLVBVWG1rdW9mVmhQMXlCam5TRWlaaW1JeFdFaWZYTjg4U29BQU9XRmo2eDlUc0lybzJmVHUtbS04a296YkdUeTgzZGtnMFdyb3RoOEttUF92eTBtWFRiZHM5Q3p3eWs0aHhNT1M0OEhTalZuM3ZsNWJCOXBJcS1HUnNGNk1OdFc1WWFuaGJoMXFEM0ktRDRrdw?oc=5",
     "source": "maville.com",
     "date": "2026-12-16T12:59+00:00"
    }
@@ -191,20 +217,6 @@
   "Serge Beynaud": [],
   "Kiff No Beat": [],
   "Bebi Philip": [],
-  "Josey": [
-   {
-    "titre": "Josey a accouché ? Deux enfants, aucun troisième bébé annoncé",
-    "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xbGJDQ2NMSm9BOC1VUFNUZV9fUnpIc1dIVEo3TzlFNXBydmVTU3doVjgxMHdERUVvS0VNdHE0b2s5UUZvdXhZeVJBY0Jnc1VSanREVXRtRQ?oc=5",
-    "source": "Afrique sur 7",
-    "date": "2026-12-17T10:09+00:00"
-   },
-   {
-    "titre": "« N'soukô » de Josey: Entre message de paix, qualité artistique et clin d'œil au peuple baoulé",
-    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNExWMXh6NGxkSlFxMFRzb3J1elZmMXBna2xEMEhqNnRBZWdLVTNmaEdHZTg1eDRZMHJJUzBGVUo2MzJkTjRrR2l4Mkh0SkpKd3h5RGVWUjlqeWktbDRJZEVjNS12eUExWHpWby13YmduVVdBSm9tbGxSUnZyeTB2LUZ5N29iU0hpQVZaTU5ycS1sY1ctbGg4RERCS01QQWI0YTZOT2NIdzdCcmhjNlN3V25KWjBGZlZOQmE2bTNmSHo2dw?oc=5",
-    "source": "Lavenir.ci",
-    "date": "2026-12-16T21:40+00:00"
-   }
-  ],
   "Mix Premier": [],
   "Meiway": [
    {
@@ -245,14 +257,7 @@
   "Espoir 2000": [],
   "Dobet Gnahoré": [],
   "Safarel Obiang": [],
-  "Roseline Layo": [
-   {
-    "titre": "Musique : Quand Roseline Layo \"assume\" son titre de Diva",
-    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzZncElueUhidEJFTVVWdUljQ2VkWFBuc0l4cXVCczhvcDZoblJzUlRmY2l0SWtSRzlDaS1TWUxETnU4c1RzR2FTaFlaZTZxNUdWVlprV3BRYU10NDNQdlJlb1d3SXVaYlJqdGlJYTgzRG1nMVhGdE1EQndqVTlQQklpaEdtb05EQldxSzhhN29UUQ?oc=5",
-    "source": "Lavenir.ci",
-    "date": "2026-12-16T11:40+00:00"
-   }
-  ],
+  "Roseline Layo": [],
   "DJ Kedjevara": [],
   "Gadji Céli": [],
   "Monique Séka": [],
@@ -323,6 +328,7 @@
   "Petit Yodé & L'Enfant Siro": [],
   "Bamba Ami Sarah": [],
   "Zoh Cataleya": [],
-  "Kerozen DJ": []
+  "Kerozen DJ": [],
+  "Black K": []
  }
 }
