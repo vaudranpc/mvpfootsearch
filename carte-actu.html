@@ -122,6 +122,25 @@
       <p class="note">Glisse une image directement sur l'aperçu (ou colle-la avec Ctrl+V).<br />
         Pour recadrer : fais glisser l'image dans son cadre, et zoome avec la molette ou la jauge.</p>
     </div>
+
+    <div class="panel">
+      <h2>4. Bas de l'image</h2>
+      <div class="colors">
+        <label><input type="checkbox" data-k="footer" /> Afficher</label>
+        <label><input type="checkbox" data-k="footerYT" /> Logo YouTube</label>
+        <label><input type="checkbox" data-k="footerFB" /> Logo Facebook</label>
+      </div>
+      <label>Texte</label>
+      <input type="text" data-k="footerText" />
+      <div class="inline">
+        <button class="btn chip" data-ftext="MVP INFO">MVP INFO</button>
+        <button class="btn chip" data-ftext="MVP FOOT">MVP FOOT</button>
+        <button class="btn chip" data-ftext="PASCOU FOOT">PASCOU FOOT</button>
+      </div>
+      <div class="colors">
+        <label><input type="color" data-k="footerColor" /> Couleur du texte</label>
+      </div>
+    </div>
   </div>
 
   <div class="stage">
@@ -141,6 +160,7 @@ const DEFAULT = {
   format: "sq", brand: "MVP INFO", bandColor: "#3a4bf2", brandColor: "#ffffff",
   title: "Écris ici ton titre : il passe à la ligne tout seul", titleScale: 1,
   bgColor: "#ffffff", titleColor: "#000000",
+  footer: true, footerYT: true, footerFB: true, footerText: "MVP INFO", footerColor: "#000000",
 };
 // Thèmes : [nom, bandeau, texte bandeau, fond, titre]
 const THEMES = [
@@ -209,7 +229,8 @@ function draw() {
 
   // titre : taille automatique, la jauge règle la taille de départ
   const padX = 64, maxW = W - 2 * padX, top = bandH + 58, margin = 30;
-  const minImg = H * 0.42, maxTitleH = H - top - 44 - margin - minImg;
+  const footH = S.footer ? Math.round(W * 0.08) : 0;
+  const minImg = H * 0.42, maxTitleH = H - top - 44 - margin - minImg - footH;
   let size = Math.round(84 * (S.titleScale || 1)), lines = [];
   for (; size >= 30; size -= 2) {
     c.font = `800 ${size}px Montserrat`;
@@ -223,7 +244,8 @@ function draw() {
 
   // cadre image
   const by = top + (lines.length ? lines.length * lh + 40 : 0);
-  box = { x: margin, y: by, w: W - 2 * margin, h: H - margin - by, r: 26 };
+  const bottom = footH ? H - footH - 6 : H - margin;
+  box = { x: margin, y: by, w: W - 2 * margin, h: bottom - by, r: 26 };
   c.save(); rr(c, box.x, box.y, box.w, box.h, box.r); c.clip();
   if (img) {
     const p = placement(); c.drawImage(img, p.x, p.y, p.w, p.h);
@@ -235,12 +257,46 @@ function draw() {
     c.textAlign = "left"; c.textBaseline = "alphabetic";
   }
   c.restore();
+  if (footH) drawFooter(c, H - footH / 2 - 2, footH * 0.6);
   cv.style.cursor = img ? "grab" : "default";
+}
+
+// Bas de l'image : [logo YouTube] [logo Facebook] TEXTE, centré
+function drawFooter(c, cy, ih) {
+  const text = String(S.footerText || "").trim().toUpperCase(), gap = ih * 0.4;
+  const items = [];
+  if (S.footerYT) items.push({ w: ih * 1.42, draw: (x) => {
+    c.fillStyle = "#ff0000"; rr(c, x, cy - ih / 2, ih * 1.42, ih, ih * 0.26); c.fill();
+    const tx = x + ih * 0.71, t = ih * 0.22;
+    c.fillStyle = "#fff"; c.beginPath();
+    c.moveTo(tx - t * 0.8, cy - t); c.lineTo(tx + t * 1.1, cy); c.lineTo(tx - t * 0.8, cy + t); c.closePath(); c.fill();
+  } });
+  if (S.footerFB) items.push({ w: ih, draw: (x) => {
+    c.save(); c.beginPath(); c.arc(x + ih / 2, cy, ih / 2, 0, Math.PI * 2); c.fillStyle = "#1877f2"; c.fill(); c.clip();
+    c.fillStyle = "#fff"; c.font = `bold ${ih * 0.92}px Helvetica, Arial, sans-serif`;
+    c.textAlign = "center"; c.textBaseline = "alphabetic"; c.fillText("f", x + ih * 0.56, cy + ih * 0.5);
+    c.restore();
+  } });
+  if (text) {
+    let size = ih * 0.95; c.font = `${size}px Anton`;
+    const others = items.reduce((s, it) => s + it.w + gap, 0);
+    let tw = c.measureText(text).width;
+    if (tw > W - 120 - others) { size *= (W - 120 - others) / tw; c.font = `${size}px Anton`; tw = c.measureText(text).width; }
+    items.push({ w: tw, draw: (x) => {
+      c.font = `${size}px Anton`; c.fillStyle = S.footerColor; c.textAlign = "left"; c.textBaseline = "middle";
+      c.fillText(text, x, cy + size * 0.04); c.textBaseline = "alphabetic";
+    } });
+  }
+  const total = items.reduce((s, it) => s + it.w, 0) + gap * Math.max(0, items.length - 1);
+  let x = (W - total) / 2;
+  for (const it of items) { it.draw(x); x += it.w + gap; }
 }
 
 /* ---------- formulaire ---------- */
 function syncForm() {
-  document.querySelectorAll("[data-k]").forEach((el) => { el.value = S[el.dataset.k]; });
+  document.querySelectorAll("[data-k]").forEach((el) => {
+    if (el.type === "checkbox") el.checked = !!S[el.dataset.k]; else el.value = S[el.dataset.k];
+  });
   $("tsVal").textContent = Math.round((S.titleScale || 1) * 100) + " %";
   $("zoom").value = crop.z; $("zVal").textContent = Math.round(crop.z * 100) + " %";
   for (const id of ["zoom", "btnFit", "btnClear"]) $(id).disabled = !img;
@@ -248,15 +304,16 @@ function syncForm() {
   document.querySelectorAll(".theme").forEach((b) => b.classList.toggle("on", b.dataset.c.toLowerCase() === cur));
 }
 document.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => {
-  S[el.dataset.k] = el.type === "range" ? +el.value : el.value; save(); syncForm(); draw();
+  S[el.dataset.k] = el.type === "range" ? +el.value : el.type === "checkbox" ? el.checked : el.value; save(); syncForm(); draw();
 }));
 THEMES.forEach(([name, band, brandC, bg, title]) => {
   const b = document.createElement("button"); b.type = "button"; b.className = "theme"; b.title = name;
   b.innerHTML = `<span class="b" style="background:${band};color:${brandC}">ABC</span><span class="t" style="background:${bg};color:${title}">${name}</span>`;
   b.dataset.c = [band, brandC, bg, title].join();
-  b.onclick = () => { Object.assign(S, { bandColor: band, brandColor: brandC, bgColor: bg, titleColor: title }); save(); syncForm(); draw(); };
+  b.onclick = () => { Object.assign(S, { bandColor: band, brandColor: brandC, bgColor: bg, titleColor: title, footerColor: title }); save(); syncForm(); draw(); };
   $("themes").appendChild(b);
 });
+document.querySelectorAll("[data-ftext]").forEach((b) => b.onclick = () => { S.footerText = b.dataset.ftext; save(); syncForm(); draw(); });
 document.querySelectorAll("[data-brand]").forEach((b) => b.onclick = () => { S.brand = b.dataset.brand; save(); syncForm(); draw(); });
 
 /* ---------- image : choisir, glisser-déposer, coller ---------- */
