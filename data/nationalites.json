@@ -352,7 +352,7 @@
  "beeztrap kotm": {
   "nom": "Beeztrap KOTM",
   "statut": null,
-  "verifie": "2026-12-08T18:41+00:00"
+  "verifie": "2026-12-21T10:47+00:00"
  },
  "bekar": {
   "nom": "Bekar",
@@ -1647,7 +1647,7 @@
  "kwaku dmc": {
   "nom": "Kwaku DMC",
   "statut": null,
-  "verifie": "2026-12-08T18:41+00:00"
+  "verifie": "2026-12-21T10:47+00:00"
  },
  "kylie cantrall": {
   "nom": "Kylie Cantrall",
@@ -1788,6 +1788,11 @@
   "nom": "Le couteau",
   "statut": null,
   "verifie": "2026-12-14T14:27+00:00"
+ },
+ "le crime": {
+  "nom": "Le Crime",
+  "statut": null,
+  "verifie": "2026-12-21T10:47+00:00"
  },
  "le marco": {
   "nom": "Le Marco",
@@ -2028,6 +2033,11 @@
   "nom": "Mavo",
   "statut": null,
   "verifie": "2026-12-20T19:23+00:00"
+ },
+ "max fry": {
+  "nom": "Max Fry",
+  "statut": null,
+  "verifie": "2026-12-21T10:47+00:00"
  },
  "mayor boss": {
   "nom": "Mayor Boss",
@@ -2307,7 +2317,7 @@
  "o kenneth": {
   "nom": "O'Kenneth",
   "statut": null,
-  "verifie": "2026-12-08T18:41+00:00"
+  "verifie": "2026-12-21T10:47+00:00"
  },
  "oberz": {
   "nom": "Oberz",
@@ -2572,7 +2582,7 @@
  "reggie": {
   "nom": "Reggie",
   "statut": null,
-  "verifie": "2026-12-08T18:41+00:00"
+  "verifie": "2026-12-21T10:47+00:00"
  },
  "reli beats": {
   "nom": "Reli Beats",
@@ -3008,6 +3018,11 @@
   "nom": "The Chainsmokers",
   "statut": "autre",
   "verifie": "2026-10-19T09:02+00:00"
+ },
+ "the judds": {
+  "nom": "The Judds",
+  "statut": "autre",
+  "verifie": "2026-12-21T10:47+00:00"
  },
  "the killers": {
   "nom": "The Killers",

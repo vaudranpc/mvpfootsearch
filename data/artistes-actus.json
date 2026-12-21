@@ -1,14 +1,20 @@
 {
- "genere": "2026-12-21T00:27+00:00",
+ "genere": "2026-12-21T10:47+00:00",
  "fenetre_heures": 72,
  "erreurs": [],
  "artistes": {
   "Himra": [
    {
+    "titre": "À cinq jours du Stade d'Ébimpé, Himra dévoile sa setlist monumentale… et une star du rap français confirme sa présence en live",
+    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZmYzZkxuYXM1MjJmdF9oRVNTWUpIVUMtOU1qajRvRnJBemtJOW5pd1QxQnBjTWtBcnBWQWY5Y01ueGd6VUgwTmhXM1JUak1LU0F1cUppV1J3TkxNNGh2WFUyR1RWaUpEOWRNcW9QZ1RSVEQ2S1U4ZERyMVF0VTJlcjlOZ1M1cFRUY3ZhbFJfV3RiTS15T21sNmp4M0UxZW9zdzBKd1VoX0V0Wm5rT1BVZEw2N25fRjByWUx3YVNMcVAzSURaY1prREx2OTl3ZWkyNTZYMDdaenpDUVRibVNYclAyaTZKcmwyVFBz?oc=5",
+    "source": "Rap2France",
+    "date": "2026-12-21T00:47+00:00"
+   },
+   {
     "titre": "Himra reçu par Dominique Ouattara avant son pari géant du 26 décembre à Ebimpé",
     "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GZTlPRHVrUFZqZmtTOUpTYXd0Ym51TUJqZnVYLVJfY1dVM09CWnh4NUdwdHg2UHlDT3E4X21iY016UHdoXy1hZ3BTVzRCVzhRREwycUFQWTNVZEJpMk94d3FMeTlfQ1VqZ0hhcHh2YlhSNGhrODdMc1R4MXk?oc=5",
     "source": "Gnatepe",
-    "date": "2026-12-20T22:55+00:00"
+    "date": "2026-12-20T22:56+00:00"
    },
    {
     "titre": "Le concert de Himra au stade Alassane Ouattara d’Ebimpé affiche complet à une semaine",
@@ -43,6 +49,12 @@
   ],
   "Didi B": [
    {
+    "titre": "Didi B : âge, vrai nom, Kiff No Beat et carrière du rappeur",
+    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWHRoM0w2YTVacDZ6Mjh2bVE0YVZJOUEwaHFhaHRYSzZLaGZPSC1jUlVWamk3UWhzMFQwSi1ETkkta2NWZGNKekM2aGV1UnROcThwalJNRmlGY1RuaXhZX0VDTmJ2Y0pHd2hQRW4xLVh2aUZmeW9WdDFTSk13RVRBd05rUXMzUQ?oc=5",
+    "source": "Nil Mirum _ Buzz - Actualité - People",
+    "date": "2026-12-21T09:26+00:00"
+   },
+   {
     "titre": "AEAUSA 2026 : Didi B décroche deux trophées, le rap ivoirien à l’honneur",
     "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xWXQ4eHAyZU43ZzJSMzJVYkRRdmhVS3YzMFh0X2dJU3pjMDhlRzNGR3NZUE9BaS0ya3pHUlA4ZF9fMGs1TlN3NDhaSGFILTR0eXRVdDV0S1BNNlVoMHRmVzZXclRtbDdCTEZUUDZB?oc=5",
     "source": "Bénin Web TV",
@@ -68,15 +80,6 @@
    }
   ],
   "døpelym": [],
-  "Jeune Lion": [
-   {
-    "titre": "Concert de Jeune Lion à Abidjan : quels remboursements en cas d’annulation ?",
-    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNEtPQ0htYlpVeE55VXRSY3VxQzlKbW5FU1BrbDUxbU1sa0dGM1MwQXRUWEFtNlJVQmJGYWwxX0dfR19IM1N6M2RYcXlQUzN3cFV1TEpPTTBZNXR1Z1hWRkxudzlDN1B2Njg1U2NIcUR3RXJzMmVWZGoyYkxlRTdYeUdEalFnekRl?oc=5",
-    "source": "BENIN WEB TV",
-    "date": "2026-12-19T15:51+00:00"
-   }
-  ],
-  "Josey": [],
   "Philipayne": [],
   "Sindika": [
    {
@@ -87,12 +90,20 @@
    }
   ],
   "Team Paiya": [],
-  "Widgunz": [],
   "Suspect 95": [],
+  "Widgunz": [],
+  "Josey": [],
   "KS Bloom": [],
+  "Jeune Lion": [
+   {
+    "titre": "Concert de Jeune Lion à Abidjan : quels remboursements en cas d’annulation ?",
+    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNEtPQ0htYlpVeE55VXRSY3VxQzlKbW5FU1BrbDUxbU1sa0dGM1MwQXRUWEFtNlJVQmJGYWwxX0dfR19IM1N6M2RYcXlQUzN3cFV1TEpPTTBZNXR1Z1hWRkxudzlDN1B2Njg1U2NIcUR3RXJzMmVWZGoyYkxlRTdYeUdEalFnekRl?oc=5",
+    "source": "BENIN WEB TV",
+    "date": "2026-12-19T15:51+00:00"
+   }
+  ],
   "Jeune Morty": [],
-  "Espoir 2000": [],
-  "Ste Milano": [],
+  "Tripa Gninnin": [],
   "Magic System": [
    {
     "titre": "Zazie, Superbus et Magic System : Le Eh Cherry Festival dévoile une affiche anniversaire pour 2027",
@@ -123,18 +134,6 @@
     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRW8wbHNUZzdNY0pTVDkzVjlHaDNPLXUtalEwcWhDY2tiODJBT09sRGZhQmpYMzlfTE51ZkEwM240NGpnR0JwcnI5dkZIa0IwNGRMbXM5dTZHU3FvMHgzZUhWQjV6OVlJaldVNWE3UDhuMGJRODNiY3A1SXRFWlZoS3U2bk01SzQ?oc=5",
     "source": "Unidivers",
     "date": "2026-12-18T13:18+00:00"
-   },
-   {
-    "titre": "MAGIC SYSTEM, Le Liberté, RENNES – 13 mars 2027",
-    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWE00WDlJQ3N2d0NLVkhUNGlFb0pybzhCbEd6OUstYXZHWWtsN0VEZVZHckdWeFAtWmFRTGRfVWhYT3JHeS1KeE1FaWFLLWFmWFNWZGNKcVR5MmMwWTV5SEdSa2lCcXlMdi1qQW44Tk9CRGxramUtNW5lUXhMbUE3OUtpLUQ1Zjg?oc=5",
-    "source": "Unidivers",
-    "date": "2026-12-18T09:33+00:00"
-   },
-   {
-    "titre": "Rhône. Superbus rejoint Zazie, Magic System et Loïc Nottet à l’affiche du Eh Cherry festival",
-    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTmpyYllxeE5vWWN0eUZnVnRlaFRyVzZZSW9USy1hTkVhWkE4M0xZcHhIMzFKM04zVWRCZWluMlVMa3BiVWZrTU9wUmNaQjBxLUpGNW1TYllJQ2djTnJCQXFfUXg2ZFZUaG00U3RYa0VYa1d2bE5icWRndzhrUmppa0N1bFN4UDU3M2tKOXNqZkZmWjhBaXExeWtHdElLd3pyTHFNRk5UalcyMzkxdkVZZkk1cGdTVHFqRUNQeW5ETkxHTm5FRVdYU24zN1hqdWYtUVE?oc=5",
-    "source": "Le Progrès",
-    "date": "2026-12-18T05:00+00:00"
    }
   ],
   "Alpha Blondy": [],
@@ -147,8 +146,22 @@
    }
   ],
   "DJ Arafat": [],
-  "Serge Beynaud": [],
-  "Kiff No Beat": [],
+  "Serge Beynaud": [
+   {
+    "titre": "Serge Beynaud : le coupé-décalé a-t-il encore un avenir ?",
+    "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85MXYwM2lQTXQ5endQVVhCczR6OENPLVk5bHd0QzFPb2Exa19URU9PSmVQSGNvRzE0eXpETjNnMGcyanRZVm1Ccm1ZOURTNlV2MEpTa3ZITkNJTEZiMlZr0gFkQVVfeXFMTVNqdldxdTgzN0FlWWRBWXFWdkJIWUZmUFFhNkt1NFF6ZXZKMHlVbjhBR3ppNXI2NkRJZ0tNX3diSTJpTm5rbzFaY21sUnk0WUNIY2VhajJjSjBQeTBFQk8ybXZfVQ?oc=5",
+    "source": "BBC",
+    "date": "2026-12-21T10:12+00:00"
+   }
+  ],
+  "Kiff No Beat": [
+   {
+    "titre": "Didi B : âge, vrai nom, Kiff No Beat et carrière du rappeur",
+    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWHRoM0w2YTVacDZ6Mjh2bVE0YVZJOUEwaHFhaHRYSzZLaGZPSC1jUlVWamk3UWhzMFQwSi1ETkkta2NWZGNKekM2aGV1UnROcThwalJNRmlGY1RuaXhZX0VDTmJ2Y0pHd2hQRW4xLVh2aUZmeW9WdDFTSk13RVRBd05rUXMzUQ?oc=5",
+    "source": "Nil Mirum _ Buzz - Actualité - People",
+    "date": "2026-12-21T09:26+00:00"
+   }
+  ],
   "Bebi Philip": [],
   "Mix Premier": [],
   "Meiway": [],
@@ -190,14 +203,8 @@
   ],
   "Tam Sir": [],
   "Ismaël Isaac": [],
-  "Les Garagistes": [
-   {
-    "titre": "Les voitures Diesel ne peuvent plus s’en passer : cet additif AdBlue est à un prix qui séduit même les garagistes sur Amazon",
-    "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNdnR0NUxpYWlWZ3ZBX1FjRERxTHJIUmxwejNheWc0d0hJNnZ6enFVMkY2VlI5SzU4RVdwTkRucG0waURVQWxLRUgtWHJQbEhwUjRwaGtrdXdMSl9LZFpqSkJZNktTeHlwNjMxN21lRHB4UDZraUdDVVFDcTNFVEVZQXc4T2Vvdy12Q1dOcW40ejlJdExQc3RtZDloQk5IZGN0REpLb3FibU1pQUVwQmRDRy1qZkUxa2dsV1ladVAtZUt4NWlBYTE2dXFvbnZYLWV6UkJ4ODFyUE5zMVJmT3UyQVNZRW1GSUd3SW1LcUl0YWwzZkdOcTJjXzBfV0pNelJKVHBQczFHdmltems1ZVhsWkhWSUFubTVSVUxxMnk1QjlIeDBLVUhNY3owbEU?oc=5",
-    "source": "Ouest-France",
-    "date": "2026-12-20T19:26+00:00"
-   }
-  ],
+  "Les Garagistes": [],
+  "Espoir 2000": [],
   "Dobet Gnahoré": [],
   "Safarel Obiang": [],
   "Roseline Layo": [],
@@ -217,12 +224,6 @@
     "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDai1ZMjVYOHp5OGw1UnFKejl0RGljQVBOOTNidXMxUXlBdFozNDJIQVR4clNkOUZJM2pybkZ6Z0FqT0RneXUzS1YwSHN5cks5MUZSU05peTFHeTVSbUNWLWM4WmFvQ1Y5SDN3Z1NHaw?oc=5",
     "source": "Unidivers",
     "date": "2026-12-18T18:11+00:00"
-   },
-   {
-    "titre": "Nash – Bonchour – Tournée, THEATRE LE COLBERT, TOULON – 4 novembre 2027",
-    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUR5M0o3QVJJSEw4a3BRUVFhY0gzZDd1Tk8wWTRGZ0NlZVZLeTE2aTM2akt1UVZwc3p5OTNEc2hQQURlYnl1Wk5XUHEtRUcwVko1Mkc1amphQlV6SmRia0s5bGhsUEgzRmw3VG45UXIwOWhXVHlOWnFQZVYxbHc4Y1phenNzZE1Gd01PNFZkUkRLRmdSbGltcVVKSmlGZw?oc=5",
-    "source": "Unidivers",
-    "date": "2026-12-18T01:15+00:00"
    }
   ],
   "Yabongo Lova": [],
