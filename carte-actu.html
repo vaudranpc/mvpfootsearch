@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Carte actu — Pascou Foot</title>
+<script src="header.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #07120c; --panel: #0e1d15; --panel2: #13271c; --line: #1f3a2a;
+    --text: #e8f5ec; --muted: #8fb09b; --accent: #2ee07a;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: Montserrat, system-ui, sans-serif; }
+  .top { padding: 14px 20px; border-bottom: 1px solid var(--line); background: linear-gradient(90deg, #0b2416, #07120c); }
+  .top h1 { font-family: Anton, Impact, sans-serif; font-weight: 400; letter-spacing: 1px; font-size: 26px; margin: 0; }
+  .top h1 span { color: var(--accent); }
+  .top p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+  .wrap { display: grid; grid-template-columns: 400px minmax(0, 1fr); gap: 20px; padding: 20px; max-width: 1400px; margin: 0 auto; }
+  .wrap > * { min-width: 0; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+  .panel + .panel { margin-top: 14px; }
+  .panel h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--accent); margin: 0 0 6px; }
+  label { display: block; font-size: 12px; color: var(--muted); margin: 10px 0 4px; font-weight: 600; }
+  input[type="text"], textarea, select {
+    width: 100%; background: var(--panel2); border: 1px solid var(--line); color: var(--text);
+    border-radius: 8px; padding: 8px 10px; font: inherit; font-size: 14px;
+  }
+  textarea { resize: vertical; min-height: 80px; }
+  input[type="range"] { width: 100%; accent-color: var(--accent); }
+  input[type="color"] { width: 40px; height: 32px; border: none; background: none; padding: 0; cursor: pointer; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .colors { display: flex; gap: 14px; flex-wrap: wrap; }
+  .colors label { display: flex; align-items: center; gap: 6px; margin: 6px 0 0; }
+  .btn {
+    background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 8px;
+    padding: 9px 14px; font: inherit; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn.main { background: var(--accent); color: #04140a; border-color: var(--accent); }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .inline { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .chip { padding: 6px 10px; font-size: 12px; }
+  .themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 8px; }
+  .theme { border: 2px solid var(--line); border-radius: 8px; overflow: hidden; cursor: pointer; padding: 0; background: none; font: inherit; }
+  .theme.on { border-color: #fff; }
+  .theme .b { display: block; height: 16px; font: 9px/16px Anton, sans-serif; letter-spacing: .5px; }
+  .theme .t { display: block; padding: 6px 4px; font-size: 10px; font-weight: 800; }
+  .note { font-size: 12px; color: var(--muted); line-height: 1.45; margin: 8px 0 0; }
+  .stage { position: sticky; top: 12px; align-self: start; text-align: center; }
+  #cv { width: 100%; max-width: 560px; height: auto; border-radius: 6px; box-shadow: 0 10px 40px rgba(0,0,0,.5); background: #fff; touch-action: none; }
+  #cv.over { outline: 4px dashed var(--accent); outline-offset: 4px; }
+  .hint { font-size: 12px; color: var(--muted); margin: 8px 0 0; }
+  .actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 12px; }
+  @media (max-width: 900px) {
+    .wrap { grid-template-columns: minmax(0, 1fr); padding: 12px; }
+    .stage { position: static; order: -1; }
+  }
+</style>
+</head>
+<body>
+<div id="header-container"></div>
+<div class="top">
+  <h1>CARTE <span>ACTU</span></h1>
+  <p>Bandeau + titre + image recadrable → image prête à publier</p>
+</div>
+
+<div class="wrap">
+  <div class="controls">
+    <div class="panel">
+      <h2>Format</h2>
+      <select data-k="format">
+        <option value="sq">Carré 1:1 (1080 × 1080)</option>
+        <option value="v">Vertical 4:5 (1080 × 1350)</option>
+      </select>
+    </div>
+
+    <div class="panel">
+      <h2>Couleurs</h2>
+      <div class="themes" id="themes"></div>
+      <p class="note">Clique sur un thème, puis ajuste chaque couleur une par une ci-dessous si tu veux.</p>
+    </div>
+
+    <div class="panel">
+      <h2>1. Bandeau</h2>
+      <label>Nom affiché</label>
+      <input type="text" data-k="brand" />
+      <div class="inline">
+        <button class="btn chip" data-brand="MVP INFO">MVP INFO</button>
+        <button class="btn chip" data-brand="MVP FOOT">MVP FOOT</button>
+        <button class="btn chip" data-brand="PASCOU FOOT">PASCOU FOOT</button>
+      </div>
+      <div class="colors">
+        <label><input type="color" data-k="bandColor" /> Bandeau</label>
+        <label><input type="color" data-k="brandColor" /> Texte du bandeau</label>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>2. Titre</h2>
+      <textarea data-k="title"></textarea>
+      <label>Taille du titre (<span id="tsVal"></span>)</label>
+      <input type="range" min="0.5" max="1.5" step="0.05" data-k="titleScale" />
+      <div class="colors">
+        <label><input type="color" data-k="bgColor" /> Fond</label>
+        <label><input type="color" data-k="titleColor" /> Titre</label>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>3. Image</h2>
+      <div class="inline">
+        <button class="btn" id="btnImg">📁 Choisir une image</button>
+        <button class="btn" id="btnFit" disabled>Recentrer</button>
+        <button class="btn" id="btnClear" disabled>Retirer</button>
+      </div>
+      <input type="file" id="imgFile" accept="image/*" hidden />
+      <label>Zoom (<span id="zVal"></span>)</label>
+      <input type="range" min="1" max="4" step="0.01" id="zoom" disabled />
+      <p class="note">Glisse une image directement sur l'aperçu (ou colle-la avec Ctrl+V).<br />
+        Pour recadrer : fais glisser l'image dans son cadre, et zoome avec la molette ou la jauge.</p>
+    </div>
+  </div>
+
+  <div class="stage">
+    <canvas id="cv" width="1080" height="1080"></canvas>
+    <p class="hint">Aperçu réduit. Le fichier téléchargé fait <span id="sizeVal"></span>.</p>
+    <div class="actions">
+      <button class="btn main" id="btnPng">⬇️ Télécharger PNG</button>
+      <button class="btn" id="btnJpg">⬇️ Télécharger JPG</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const FORMATS = { sq: [1080, 1080], v: [1080, 1350] };
+const KEY = "carteActu.v1";
+const DEFAULT = {
+  format: "sq", brand: "MVP INFO", bandColor: "#3a4bf2", brandColor: "#ffffff",
+  title: "Écris ici ton titre : il passe à la ligne tout seul", titleScale: 1,
+  bgColor: "#ffffff", titleColor: "#000000",
+};
+// Thèmes : [nom, bandeau, texte bandeau, fond, titre]
+const THEMES = [
+  ["Bleu", "#3a4bf2", "#ffffff", "#ffffff", "#000000"],
+  ["Vert MVP", "#0f8a46", "#ffffff", "#ffffff", "#0b1a12"],
+  ["Orange CI", "#ff8200", "#ffffff", "#ffffff", "#000000"],
+  ["Rouge", "#e01e37", "#ffffff", "#ffffff", "#000000"],
+  ["Noir", "#000000", "#ffd23f", "#ffffff", "#000000"],
+  ["Nuit", "#2ee07a", "#04140a", "#0b0f0d", "#ffffff"],
+  ["Or", "#111111", "#f5c518", "#111111", "#ffffff"],
+  ["Violet", "#5622a5", "#ffffff", "#f4efff", "#1d0b3a"],
+];
+const $ = (id) => document.getElementById(id);
+const cv = $("cv"), ctx = cv.getContext("2d");
+let S = { ...DEFAULT };
+try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) S = Object.assign({ ...DEFAULT }, s); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+
+let W = 1080, H = 1080, img = null, box = null;
+// recadrage : zoom (1 = l'image remplit juste le cadre) et centre visible (0..1 dans l'image)
+let crop = { z: 1, cx: 0.5, cy: 0.5 };
+
+function rr(c, x, y, w, h, r) {
+  c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r);
+  c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath();
+}
+function wrap(c, text, maxW) {
+  const lines = [];
+  for (const para of String(text || "").split("\n")) {
+    let cur = "";
+    for (const w of para.split(/\s+/).filter(Boolean)) {
+      const t = cur ? cur + " " + w : w;
+      if (cur && c.measureText(t).width > maxW) { lines.push(cur); cur = w; } else cur = t;
+    }
+    if (cur) lines.push(cur);
+  }
+  return lines;
+}
+// Taille affichée de l'image dans le cadre + position, en gardant le cadre toujours rempli
+function placement() {
+  const s = Math.max(box.w / img.naturalWidth, box.h / img.naturalHeight) * crop.z;
+  const dw = img.naturalWidth * s, dh = img.naturalHeight * s;
+  const hx = box.w / (2 * dw), hy = box.h / (2 * dh);
+  crop.cx = Math.min(1 - hx, Math.max(hx, crop.cx)); crop.cy = Math.min(1 - hy, Math.max(hy, crop.cy));
+  return { x: box.x + box.w / 2 - crop.cx * dw, y: box.y + box.h / 2 - crop.cy * dh, w: dw, h: dh };
+}
+
+function draw() {
+  [W, H] = FORMATS[S.format] || FORMATS.sq;
+  if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
+  $("sizeVal").textContent = `${W} × ${H}`;
+  const c = ctx;
+  c.fillStyle = S.bgColor; c.fillRect(0, 0, W, H);
+
+  // bandeau
+  const bandH = Math.round(W * 0.14);
+  c.fillStyle = S.bandColor; c.fillRect(0, 0, W, bandH);
+  const brand = String(S.brand || "").trim().toUpperCase();
+  if (brand) {
+    let size = bandH * 0.78; c.font = `${size}px Anton`;
+    const bw = c.measureText(brand).width; if (bw > W - 80) { size *= (W - 80) / bw; c.font = `${size}px Anton`; }
+    c.fillStyle = S.brandColor; c.textAlign = "center"; c.textBaseline = "middle";
+    c.fillText(brand, W / 2, bandH / 2 + size * 0.04);
+    c.textAlign = "left"; c.textBaseline = "alphabetic";
+  }
+
+  // titre : taille automatique, la jauge règle la taille de départ
+  const padX = 64, maxW = W - 2 * padX, top = bandH + 58, margin = 30;
+  const minImg = H * 0.42, maxTitleH = H - top - 44 - margin - minImg;
+  let size = Math.round(84 * (S.titleScale || 1)), lines = [];
+  for (; size >= 30; size -= 2) {
+    c.font = `800 ${size}px Montserrat`;
+    lines = wrap(c, S.title, maxW);
+    if (lines.length * size * 1.18 <= maxTitleH) break;
+  }
+  const lh = size * 1.18;
+  c.fillStyle = S.titleColor; c.textBaseline = "top";
+  lines.forEach((l, i) => c.fillText(l, padX, top + i * lh));
+  c.textBaseline = "alphabetic";
+
+  // cadre image
+  const by = top + (lines.length ? lines.length * lh + 40 : 0);
+  box = { x: margin, y: by, w: W - 2 * margin, h: H - margin - by, r: 26 };
+  c.save(); rr(c, box.x, box.y, box.w, box.h, box.r); c.clip();
+  if (img) {
+    const p = placement(); c.drawImage(img, p.x, p.y, p.w, p.h);
+  } else {
+    c.fillStyle = "#e9ecef"; c.fillRect(box.x, box.y, box.w, box.h);
+    c.fillStyle = "#8a9099"; c.font = "700 34px Montserrat"; c.textAlign = "center"; c.textBaseline = "middle";
+    c.fillText("Glisse une image ici", W / 2, box.y + box.h / 2 - 20);
+    c.font = "600 24px Montserrat"; c.fillText("ou clique sur « Choisir une image »", W / 2, box.y + box.h / 2 + 26);
+    c.textAlign = "left"; c.textBaseline = "alphabetic";
+  }
+  c.restore();
+  cv.style.cursor = img ? "grab" : "default";
+}
+
+/* ---------- formulaire ---------- */
+function syncForm() {
+  document.querySelectorAll("[data-k]").forEach((el) => { el.value = S[el.dataset.k]; });
+  $("tsVal").textContent = Math.round((S.titleScale || 1) * 100) + " %";
+  $("zoom").value = crop.z; $("zVal").textContent = Math.round(crop.z * 100) + " %";
+  for (const id of ["zoom", "btnFit", "btnClear"]) $(id).disabled = !img;
+  const cur = [S.bandColor, S.brandColor, S.bgColor, S.titleColor].join().toLowerCase();
+  document.querySelectorAll(".theme").forEach((b) => b.classList.toggle("on", b.dataset.c.toLowerCase() === cur));
+}
+document.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => {
+  S[el.dataset.k] = el.type === "range" ? +el.value : el.value; save(); syncForm(); draw();
+}));
+THEMES.forEach(([name, band, brandC, bg, title]) => {
+  const b = document.createElement("button"); b.type = "button"; b.className = "theme"; b.title = name;
+  b.innerHTML = `<span class="b" style="background:${band};color:${brandC}">ABC</span><span class="t" style="background:${bg};color:${title}">${name}</span>`;
+  b.dataset.c = [band, brandC, bg, title].join();
+  b.onclick = () => { Object.assign(S, { bandColor: band, brandColor: brandC, bgColor: bg, titleColor: title }); save(); syncForm(); draw(); };
+  $("themes").appendChild(b);
+});
+document.querySelectorAll("[data-brand]").forEach((b) => b.onclick = () => { S.brand = b.dataset.brand; save(); syncForm(); draw(); });
+
+/* ---------- image : choisir, glisser-déposer, coller ---------- */
+function setImage(file) {
+  if (!file || !file.type.startsWith("image/")) return;
+  const i = new Image();
+  i.onload = () => { img = i; crop = { z: 1, cx: 0.5, cy: 0.5 }; syncForm(); draw(); };
+  i.src = URL.createObjectURL(file);
+}
+$("btnImg").onclick = () => $("imgFile").click();
+$("imgFile").onchange = (e) => { setImage(e.target.files[0]); e.target.value = ""; };
+$("btnFit").onclick = () => { crop = { z: 1, cx: 0.5, cy: 0.5 }; syncForm(); draw(); };
+$("btnClear").onclick = () => { img = null; syncForm(); draw(); };
+$("zoom").oninput = () => { crop.z = +$("zoom").value; syncForm(); draw(); };
+for (const el of [cv, document.body]) {
+  el.addEventListener("dragover", (e) => { e.preventDefault(); cv.classList.add("over"); });
+  el.addEventListener("dragleave", () => cv.classList.remove("over"));
+  el.addEventListener("drop", (e) => {
+    e.preventDefault(); e.stopPropagation(); cv.classList.remove("over");
+    setImage([...(e.dataTransfer?.files || [])].find((f) => f.type.startsWith("image/")));
+  });
+}
+document.addEventListener("paste", (e) => {
+  if (/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName)) return;
+  setImage([...(e.clipboardData?.files || [])].find((f) => f.type.startsWith("image/")));
+});
+
+/* ---------- recadrer : glisser l'image, molette / pincement pour zoomer ---------- */
+const toCanvas = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * W / r.width, (e.clientY - r.top) * H / r.height]; };
+const pointers = new Map();
+let drag = null, pinch = null;
+cv.addEventListener("pointerdown", (e) => {
+  if (!img) return;
+  const [x, y] = toCanvas(e);
+  if (pointers.size === 0 && (x < box.x || x > box.x + box.w || y < box.y || y > box.y + box.h)) return;
+  pointers.set(e.pointerId, [x, y]); cv.setPointerCapture(e.pointerId);
+  if (pointers.size === 1) { drag = { x, y, cx: crop.cx, cy: crop.cy }; cv.style.cursor = "grabbing"; }
+  if (pointers.size === 2) { const [a, b] = [...pointers.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), z: crop.z }; drag = null; }
+});
+cv.addEventListener("pointermove", (e) => {
+  if (!pointers.has(e.pointerId)) return;
+  pointers.set(e.pointerId, toCanvas(e));
+  if (pinch && pointers.size === 2) {
+    const [a, b] = [...pointers.values()];
+    crop.z = Math.min(4, Math.max(1, pinch.z * Math.hypot(a[0] - b[0], a[1] - b[1]) / pinch.d));
+  } else if (drag) {
+    const [x, y] = pointers.get(e.pointerId), p = placement();
+    crop.cx = drag.cx - (x - drag.x) / p.w; crop.cy = drag.cy - (y - drag.y) / p.h;
+  }
+  syncForm(); draw();
+});
+const up = (e) => {
+  pointers.delete(e.pointerId);
+  if (pointers.size < 2) pinch = null;
+  if (pointers.size === 0) { drag = null; cv.style.cursor = img ? "grab" : "default"; }
+};
+cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", up);
+cv.addEventListener("wheel", (e) => {
+  if (!img) return; e.preventDefault();
+  crop.z = Math.min(4, Math.max(1, crop.z * (e.deltaY < 0 ? 1.05 : 0.95))); syncForm(); draw();
+}, { passive: false });
+
+/* ---------- export ---------- */
+function exportImg(type, ext) {
+  draw();
+  cv.toBlob((b) => {
+    const a = document.createElement("a");
+    const slug = String(S.title || "carte").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "carte";
+    a.href = URL.createObjectURL(b); a.download = `carte-actu-${slug}-${W}x${H}.${ext}`; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }, type, 0.93);
+}
+$("btnPng").onclick = () => exportImg("image/png", "png");
+$("btnJpg").onclick = () => exportImg("image/jpeg", "jpg");
+
+syncForm(); draw();
+Promise.all(["60px Anton", "800 40px Montserrat", "700 30px Montserrat"].map((f) => document.fonts.load(f))).catch(() => {}).then(draw);
+</script>
+</body>
+</html>
