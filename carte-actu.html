@@ -229,7 +229,7 @@ function draw() {
 
   // titre : taille automatique, la jauge règle la taille de départ
   const padX = 64, maxW = W - 2 * padX, top = bandH + 58, margin = 30;
-  const footH = S.footer ? Math.round(W * 0.08) : 0;
+  const footH = S.footer ? Math.round(W * 0.04) : 0;
   const minImg = H * 0.42, maxTitleH = H - top - 44 - margin - minImg - footH;
   let size = Math.round(84 * (S.titleScale || 1)), lines = [];
   for (; size >= 30; size -= 2) {
