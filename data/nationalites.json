@@ -379,6 +379,11 @@
   "statut": null,
   "verifie": "2026-11-27T12:40+00:00"
  },
+ "big msv": {
+  "nom": "Big Møsv",
+  "statut": null,
+  "verifie": "2026-12-22T19:25+00:00"
+ },
  "big thief": {
   "nom": "Big Thief",
   "statut": "autre",
@@ -529,6 +534,11 @@
   "statut": null,
   "verifie": "2026-10-25T04:52+00:00"
  },
+ "chappell roan": {
+  "nom": "Chappell Roan",
+  "statut": "autre",
+  "verifie": "2026-12-22T19:25+00:00"
+ },
  "charlotte dipanda": {
   "nom": "Charlotte Dipanda",
   "statut": "autre",
@@ -583,6 +593,11 @@
   "nom": "Chris Tsuanna",
   "statut": null,
   "verifie": "2026-12-06T17:57+00:00"
+ },
+ "christina perri": {
+  "nom": "Christina Perri",
+  "statut": "autre",
+  "verifie": "2026-12-22T19:25+00:00"
  },
  "cinco": {
   "nom": "Cinco",
@@ -934,6 +949,11 @@
   "statut": null,
   "verifie": "2026-11-24T23:55+00:00"
  },
+ "erik satie": {
+  "nom": "Erik Satie",
+  "statut": "autre",
+  "verifie": "2026-12-22T19:25+00:00"
+ },
  "ernesto djedje": {
   "nom": "Ernesto djédjé",
   "statut": "ivoirien",
@@ -1107,7 +1127,7 @@
  "generation nerf": {
   "nom": "Generation Nerf",
   "statut": null,
-  "verifie": "2026-12-14T14:27+00:00"
+  "verifie": "2026-12-22T19:25+00:00"
  },
  "genevieve": {
   "nom": "Genevieve",
@@ -1233,6 +1253,11 @@
   "nom": "Hoodbaby",
   "statut": null,
   "verifie": "2026-12-16T06:00+00:00"
+ },
+ "hossein daneshi": {
+  "nom": "Hossein Daneshi",
+  "statut": null,
+  "verifie": "2026-12-22T19:25+00:00"
  },
  "hotkeed": {
   "nom": "Hotkeed",
@@ -1982,7 +2007,7 @@
  "madouro tchoutchou": {
   "nom": "Madouro tchoutchou",
   "statut": null,
-  "verifie": "2026-12-15T12:04+00:00"
+  "verifie": "2026-12-22T19:25+00:00"
  },
  "maiko": {
   "nom": "Maiko",
@@ -2107,7 +2132,7 @@
  "mik": {
   "nom": "MIK",
   "statut": null,
-  "verifie": "2026-12-09T21:15+00:00"
+  "verifie": "2026-12-22T19:25+00:00"
  },
  "milky abreggor": {
   "nom": "MiLKY ABREGGOR",
@@ -2193,6 +2218,11 @@
   "nom": "Nahid Bin Abdullah",
   "statut": null,
   "verifie": "2026-10-24T11:13+00:00"
+ },
+ "nahir": {
+  "nom": "Nahir",
+  "statut": "autre",
+  "verifie": "2026-12-22T19:25+00:00"
  },
  "natasha st pier": {
   "nom": "Natasha St-Pier",
