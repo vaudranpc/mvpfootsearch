@@ -57,7 +57,7 @@
  "63kluf": {
   "nom": "63KLUF",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "63og": {
   "nom": "63OG",
@@ -67,7 +67,7 @@
  "6kohsly": {
   "nom": "6kohsly",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "6uff": {
   "nom": "6uff",
@@ -172,7 +172,7 @@
  "ameka zrai": {
   "nom": "Ameka Zrai",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "amer mounib": {
   "nom": "Amer Mounib",
@@ -232,7 +232,7 @@
  "asapjo": {
   "nom": "AsapJo",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "ashe": {
   "nom": "Ashe",
@@ -312,7 +312,7 @@
  "babydaiz": {
   "nom": "BabyDaiz",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "bad bunny": {
   "nom": "Bad Bunny",
@@ -347,7 +347,7 @@
  "bedry": {
   "nom": "Bedry",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "beeby": {
   "nom": "Beeby",
@@ -442,7 +442,7 @@
  "bne": {
   "nom": "Bné",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "bnxn": {
   "nom": "BNXN",
@@ -467,7 +467,7 @@
  "bouss": {
   "nom": "Bouss",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "brandi carlile": {
   "nom": "Brandi Carlile",
@@ -522,7 +522,7 @@
  "cca": {
   "nom": "CØCA",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "celine dion": {
   "nom": "Céline Dion",
@@ -1157,7 +1157,7 @@
  "goh dedi": {
   "nom": "Goh Dedi",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "gradur": {
   "nom": "Gradur",
@@ -1177,12 +1177,22 @@
  "greedbanks": {
   "nom": "Greedbanks",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "green montana": {
   "nom": "Green Montana",
   "statut": "autre",
   "verifie": "2026-12-16T17:23+00:00"
+ },
+ "groupe sacre coeur bissim de yaounde": {
+  "nom": "Groupe Sacré Coeur Bissim de Yaoundé",
+  "statut": null,
+  "verifie": "2026-12-23T10:20+00:00"
+ },
+ "gucci mane": {
+  "nom": "Gucci Mane",
+  "statut": "autre",
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "guizmo": {
   "nom": "Guizmo",
@@ -1252,7 +1262,7 @@
  "hoodbaby": {
   "nom": "Hoodbaby",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "hossein daneshi": {
   "nom": "Hossein Daneshi",
@@ -1317,7 +1327,7 @@
  "jam$co": {
   "nom": "jam$co",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "james blunt": {
   "nom": "James Blunt",
@@ -1399,6 +1409,11 @@
   "statut": null,
   "verifie": "2026-10-25T16:31+00:00"
  },
+ "joeboy": {
+  "nom": "Joeboy",
+  "statut": "autre",
+  "verifie": "2026-12-23T10:20+00:00"
+ },
  "joel corry": {
   "nom": "Joel Corry",
   "statut": "autre",
@@ -1412,7 +1427,7 @@
  "jojo le barbu": {
   "nom": "Jojo le Barbu",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "jolagreen23": {
   "nom": "Jolagreen23",
@@ -1522,7 +1537,7 @@
  "kage": {
   "nom": "KAGE",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "kalash": {
   "nom": "Kalash",
@@ -1573,6 +1588,11 @@
   "nom": "Kedjevara",
   "statut": null,
   "verifie": "2026-12-13T21:52+00:00"
+ },
+ "kehlani": {
+  "nom": "Kehlani",
+  "statut": "autre",
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "keraconstantine": {
   "nom": "keraconstantine",
@@ -1652,7 +1672,7 @@
  "krm": {
   "nom": "KRM",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "krslyam": {
   "nom": "KrsLyam",
@@ -1702,7 +1722,7 @@
  "la b 7": {
   "nom": "La B 7",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "la b7": {
   "nom": "LA B7",
@@ -1772,7 +1792,7 @@
  "lamoula$": {
   "nom": "Lamoula$",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "lana del rey": {
   "nom": "Lana Del Rey",
@@ -1847,7 +1867,7 @@
  "les leaders": {
   "nom": "Les leaders",
   "statut": null,
-  "verifie": "2026-12-15T12:04+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "les patrons": {
   "nom": "Les Patrons",
@@ -2332,7 +2352,7 @@
  "nooche": {
   "nom": "Nooche",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "nothando hlophe": {
   "nom": "Nothando Hlophe",
@@ -2372,7 +2392,7 @@
  "og mahilet": {
   "nom": "OG Mahilet",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "og plugging": {
   "nom": "OG Plugging",
@@ -2467,7 +2487,7 @@
  "paulo chakal": {
   "nom": "Paulo Chakal",
   "statut": null,
-  "verifie": "2026-12-04T22:33+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "perenimo": {
   "nom": "PERENIMO",
@@ -2522,7 +2542,7 @@
  "pluie et tonnerre de traxlab": {
   "nom": "Pluie et Tonnerre de TraxLab",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "pnl": {
   "nom": "PNL",
@@ -3042,7 +3062,7 @@
  "thb": {
   "nom": "THB",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "the bangles": {
   "nom": "The Bangles",
@@ -3087,7 +3107,7 @@
  "theodora": {
   "nom": "Theodora",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "thunder jackson": {
   "nom": "Thunder Jackson",
@@ -3147,12 +3167,12 @@
  "trk": {
   "nom": "TRK.",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "tvlm": {
   "nom": "TVLM",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "twinsick": {
   "nom": "TWINSICK",
@@ -3237,7 +3257,7 @@
  "wantche": {
   "nom": "Wantché",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "werenoi": {
   "nom": "Werenoi",
@@ -3277,7 +3297,7 @@
  "yaya d": {
   "nom": "Yaya D",
   "statut": null,
-  "verifie": "2026-10-30T18:04+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "yeat": {
   "nom": "Yeat",
@@ -3372,7 +3392,7 @@
  "zlatan": {
   "nom": "Zlatan",
   "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "verifie": "2026-12-23T10:20+00:00"
  },
  "zola": {
   "nom": "Zola",
