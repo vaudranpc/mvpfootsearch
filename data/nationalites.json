@@ -282,7 +282,7 @@
  "azazou satelite": {
   "nom": "AZAZOU SATELITE",
   "statut": null,
-  "verifie": "2026-12-16T17:23+00:00"
+  "verifie": "2026-12-24T10:35+00:00"
  },
  "azzi on the beat": {
   "nom": "Azzi on the beat",
@@ -447,7 +447,7 @@
  "bnxn": {
   "nom": "BNXN",
   "statut": null,
-  "verifie": "2026-12-16T17:23+00:00"
+  "verifie": "2026-12-24T10:35+00:00"
  },
  "bob marley": {
   "nom": "Bob Marley",
@@ -782,7 +782,7 @@
  "dj kerozen": {
   "nom": "DJ KEROZEN",
   "statut": null,
-  "verifie": "2026-12-14T14:27+00:00"
+  "verifie": "2026-12-24T10:35+00:00"
  },
  "dj ram s": {
   "nom": "Dj Ram's",
@@ -1294,6 +1294,11 @@
   "statut": null,
   "verifie": "2026-12-17T13:21+00:00"
  },
+ "innoss b": {
+  "nom": "Innoss'B",
+  "statut": "autre",
+  "verifie": "2026-12-24T10:35+00:00"
+ },
  "ino casablanca": {
   "nom": "Ino Casablanca",
   "statut": "autre",
@@ -1400,9 +1405,9 @@
   "verifie": "2026-11-05T20:02+00:00"
  },
  "joe dwet file": {
-  "nom": "Joé Dwèt Filé",
-  "statut": null,
-  "verifie": "2026-12-16T06:00+00:00"
+  "nom": "Joé Dwet Filé",
+  "statut": "autre",
+  "verifie": "2026-12-24T10:35+00:00"
  },
  "joe kirby": {
   "nom": "Joe Kirby",
@@ -2049,6 +2054,11 @@
   "statut": "autre",
   "verifie": "2026-11-19T11:50+00:00"
  },
+ "mariah carey": {
+  "nom": "Mariah Carey",
+  "statut": "autre",
+  "verifie": "2026-12-24T10:35+00:00"
+ },
  "mark morrison": {
   "nom": "Mark Morrison",
   "statut": "autre",
@@ -2504,6 +2514,11 @@
   "statut": "autre",
   "verifie": "2026-12-10T09:47+00:00"
  },
+ "pheelz": {
+  "nom": "Pheelz",
+  "statut": "autre",
+  "verifie": "2026-12-24T10:35+00:00"
+ },
  "phyno": {
   "nom": "Phyno",
   "statut": "autre",
@@ -2868,6 +2883,11 @@
   "nom": "SIENNA SPIRO",
   "statut": "autre",
   "verifie": "2026-11-19T11:50+00:00"
+ },
+ "silent chills": {
+  "nom": "Silent Chills",
+  "statut": null,
+  "verifie": "2026-12-24T10:35+00:00"
  },
  "simi": {
   "nom": "Simi",
