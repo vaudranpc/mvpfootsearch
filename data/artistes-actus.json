@@ -1,9 +1,15 @@
 {
- "genere": "2026-12-25T01:24+00:00",
+ "genere": "2026-12-25T10:44+00:00",
  "fenetre_heures": 72,
  "erreurs": [],
  "artistes": {
   "Himra": [
+   {
+    "titre": "Musique : Téné Birahima Ouattara prodigue des conseils à Himra avant son concert au stade d'Ebimpé",
+    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQUQtVjVXbU0tY2paalk2a2d4RXBwOUFNUUxqYmZRSHRqakRQMllubWpjWmotNWZHLUVpLWk5T19rV01tc1E1ZUpHLUZibWV0dG9OcTBSZll6TkhaTzJlcGZSSGt0eFNDNjlEbzhLRjhDQ0tpUGdhWHl3SXRJYjg2WDZrOEFqTzI2TjhEd1NWb05ZVWJLSnZhaHNRWk9XZlppLVBzQlQwV3paVFQzaDNnSEE5ME04OEdYUGRTTk95RnNPVFRBd3dPd0tUcHRjNDBvaGc?oc=5",
+    "source": "Abidjan.net News",
+    "date": "2026-12-25T08:54+00:00"
+   },
    {
     "titre": "À 48 h d’Ébimpé, Himra est reçu au sommet de l’État… et le message qu’on lui adresse ne parle pas que de musique",
     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQblFzT0dqRW43amcwSTdudE9aQU5JRFBYZnFBQTBWbm9JdlpOamN1TEFpbXJFd3pWTFpfU3VtaTdkcUZFZUhuZmdhVjI4QlVrX3gwaW5YMFBISnNvb3ktaEV4dmstSXZtMk41WmVpZjdaRU1PZV9meEdsbGJ6QVRCUmVacUU2U1puQzBSUGZGWHBEVmczb0tocmp3THRLejlkTzNMODJyaUtPTVF5M255eGZqcmpmMWNJNE5yMjJZRnN1ZDZKeEdRQnZSWVRWNjhuSjdEcXNB?oc=5",
@@ -68,9 +74,8 @@
    }
   ],
   "døpelym": [],
-  "Philipayne": [],
   "Sindika": [],
-  "Suspect 95": [],
+  "Philipayne": [],
   "Team Paiya": [
    {
     "titre": "Vendredi 8 janvier 2027 📍 Lyon [AMBIANCE] 🇨🇮Kommander Samo Samo (Team Paiya) en showcase au Wood Club",
@@ -79,25 +84,9 @@
     "date": "2026-12-24T17:39+00:00"
    }
   ],
-  "KS Bloom": [],
-  "Widgunz": [],
-  "Morijah": [],
-  "Jeune Lion": [
-   {
-    "titre": "« Et si ton camarade guidait les pas du jeune lion… »",
-    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT0liMU9jWjdkQ21NTEFXQnZwWGRneVJoWkRLNFhZMnpNX3llUjV0TDZMbmRuUXlNTm9BaWJxUUsxN3pvSDJvdjZucEduQkN5cHVPc3J0M3dUSzhqRHVQU0h1eG5vTWhWV3R2dDR3U1VIaXU2ZE80a3hfemhFODdjbzFlbmI5MHVTOEJQWkV0bUEwOU9CNjVPdg?oc=5",
-    "source": "Connectionivoirienne",
-    "date": "2026-12-24T12:23+00:00"
-   }
-  ],
+  "Suspect 95": [],
   "Jeune Morty": [],
   "Josey": [
-   {
-    "titre": "Josey Wales hors-la-loi : où a été tourné le western de Clint Eastwood ?",
-    "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iUEpOYTJicGc3ck1TS1h0VWRuMFFrOGFtc0RvaG9FdDJQRDdtQnFkN3BRdUNxMWR5VVdDbWpZd1ViNkxMeTdPMTlyU1pPRVFHWHFydDlOcGY1aE9RNjBBM1U2UGxnei02Q2dXQjFXVThkVnR2?oc=5",
-    "source": "Stéphane Larue News",
-    "date": "2026-12-24T02:01+00:00"
-   },
    {
     "titre": "▶️ Josey Wales hors-la-loi - The Outlaw Josey Wales: Trailer",
     "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TNFppaUR2VTlaU01hblU4TGhXc2JNQ09CU2NFX3FlSzNhV0UzMVJVMEc0dklwZjJlLTZNMEw2SVg5NVIzTTRaRERvS1Q2QmppWGZVS1N2UTVLNndxd2ZJMTVGXzV4SEdPQ1pLdzVn?oc=5",
@@ -141,8 +130,23 @@
     "date": "2026-12-23T10:11+00:00"
    }
   ],
-  "Tiken Jah Fakoly": [],
+  "Widgunz": [],
+  "KS Bloom": [],
+  "Jeune Lion": [
+   {
+    "titre": "« Et si ton camarade guidait les pas du jeune lion… »",
+    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT0liMU9jWjdkQ21NTEFXQnZwWGRneVJoWkRLNFhZMnpNX3llUjV0TDZMbmRuUXlNTm9BaWJxUUsxN3pvSDJvdjZucEduQkN5cHVPc3J0M3dUSzhqRHVQU0h1eG5vTWhWV3R2dDR3U1VIaXU2ZE80a3hfemhFODdjbzFlbmI5MHVTOEJQWkV0bUEwOU9CNjVPdg?oc=5",
+    "source": "Connectionivoirienne",
+    "date": "2026-12-24T12:23+00:00"
+   }
+  ],
   "Magic System": [
+   {
+    "titre": "A’Salfo de Magic System à Fally Ipupa : « Fally, tu mérites un passeport ivoirien »",
+    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaS1nYUtxVnAzbHVtRVZLZlBVNVFSbDZUcGpXRGl2U2dmV25sVzVka2k0c0U0R3FXc0J1VTRHZkEtdXdZaFJTWV9NWS1jZDRocC1tZUJLSVU0cXZQNU5oaE1IbHpiUnNHYW04VzlzZkpvaTFDZTNySWxOTmZOZndVZUMtbTdYX3NRaGJidk43VWZXTFBsSmg0dmxRaDc0UzVXREVXSFZzdUrSAbABQVVfeXFMUGxIeDNOc1RxQVNxY0dHYzhoNTRUc3cyRkRyclJ1cXEwMlBadVZCVVl4Rzg0UEc4RTA2b0syY2VBbTB3bW9TRk9BQmlwMHY4c3dkS1YxVnN5LUpha2ZaaWxzTmVkTE5fQ2ZsR2xGaXpUVHk2UXc3NmpLZGluX3oyczA4R21oVUY0TXRQcDZBV2RkRlJvUlB4SkJpNjVoWkZhM0hBVEFDZ2JYR0EtQ1dCLUY?oc=5",
+    "source": "Mbote - Buzz",
+    "date": "2026-12-25T06:38+00:00"
+   },
    {
     "titre": "Magic System : membres, origines, tubes et 30 ans de zouglou",
     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWZkdFQxZEJycXRIWERrdW9ra2o1VWwtTDZ4dS1lVXFra1QwSmNMTS1keUE3djhmdFlwaXpVb3ZzdEFVT0kweFBzOEQ4ekMzV2lTZ3hvTWN0QlJ4NzVqM3FybmNTTlh6MHRTRWRtc21DQXd0UFZNS2c1clpOQjluUWdzMnBoeDk3SWc?oc=5",
@@ -156,7 +160,23 @@
     "date": "2026-12-22T13:30+00:00"
    }
   ],
-  "DJ Arafat": [],
+  "Alpha Blondy": [
+   {
+    "titre": "Réseaux sociaux : Alpha Blondy révèle avoir bloqué 3 101 personnes sur Facebook en 2026",
+    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMFhGck9nTm50UzZPbG9zSzl3dEJXc1JoNmVNaXo1OElaUThqdTRrVV9rcHl2TzdkaUJReHBWNWdsa0hTQkc2V29MdEpVa1ViNVdMMF8wbEVSQ0x3RTZUN3U1TGNSSllJWWVXcXZfSlUyVFU5OThCQXE2U0Jyc0V0MHVFN3JzQkxmOXQxS1RVVHJNLVM0dElMZ0s4dTd1ZzI0V3R3NzZTTUxVdlFucWNHVHozN1NwYXBFd09YalRJZnZNa05DUFE?oc=5",
+    "source": "Linfodrome",
+    "date": "2026-12-24T16:00+00:00"
+   }
+  ],
+  "Tiken Jah Fakoly": [],
+  "DJ Arafat": [
+   {
+    "titre": "Fally Ipupa rend un vibrant hommage à DJ Arafat, le roi du coupé-décalé",
+    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQanN1ZEdKX3lTNUJDOEFpak1QMlAySzlRVjAxWHlkUHBoV2g2N0lpTTNlQjdUVUFxYjItVTVHX3FuVU1OaW9WWllSeEoyME9mTzNUQVhxMzA5RnAxUXJNTWF3SFFnMW5Udzk1WjJFX2VqMENUVVk1T2tPWGExcmkxM0ZybEJveVhkTW4tWXFyQ29zUm1DcDVBMEdpR0ZBZVJpTmfSAaoBQVVfeXFMUHF4YlBmMEx3LUpmcDRQY05TakMzWkJTLWc3eFBCV2ZLN3JkVS1NRWllMzd0R3BWRXJhTWo4bXZFRGo3WlJNYzE4eUgyTGpEVmxodXBvMmFqMEZoSm9pSWkzeTVLbDNBM003ZkktRWtNdFAxdDhEYXBzZlRXS3d5SEpGLWU3ZHlscnZLMklQZTNVT3BwSUE1azkzMm9TZU5xZFk5V1dhR3lIcGc?oc=5",
+    "source": "Mbote - Buzz",
+    "date": "2026-12-25T06:05+00:00"
+   }
+  ],
   "Serge Beynaud": [],
   "Kiff No Beat": [],
   "Bebi Philip": [],
@@ -247,10 +267,15 @@
   "Yabongo Lova": [],
   "Aïcha Koné": [],
   "Ariel Sheney": [],
-  "Fadal Dey": [],
   "Kajeem": [],
   "Nayanka Bell": [],
   "Nash": [
+   {
+    "titre": "Nash Creek : un camion lourd fait une mise en portefeuille sur la route 11",
+    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTUxnZFZBVVZia2xPeVJGWTdZS2ZfcHI1NUZJN210Z3VpSkw0NU1pUWFnUTdySnhxODlaSUcwTVVfYU5VY25PZS03cmJmYkctaGktTW50RmxiMGN2WDMta2dnSlpaUmVkWmFNUmV2OERRZ0pSMkVLc1dTaklzQVdPcENtWDZxbWpmcnQxVnRjT2FJY0hNbkJaSGlianNUWk1OVU1OUGpB?oc=5",
+    "source": "TVA - CIMT-CHAU",
+    "date": "2026-12-24T13:02+00:00"
+   },
    {
     "titre": "NASH, Le Ponant, Pacé – 16 octobre 2027",
     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ESm5TSTNXQ2dyYVZ0ck1taG5JVEZEMTJyd00xVVlkVTJHcEpnYWtPOHVNNUYtdTJmVUc1bjhuc0xzSFJ2RmE0d1VuUlhTZkVZNFBhV1NlZ1BkX3BnTHB1eC00TTA0NDZENGdMYmJrWXZTd1RKVUhNXw?oc=5",
@@ -261,15 +286,8 @@
   "Petit Yodé & L'Enfant Siro": [],
   "Bamba Ami Sarah": [],
   "Zoh Cataleya": [],
-  "Alpha Blondy": [
-   {
-    "titre": "Réseaux sociaux : Alpha Blondy révèle avoir bloqué 3 101 personnes sur Facebook en 2026",
-    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMFhGck9nTm50UzZPbG9zSzl3dEJXc1JoNmVNaXo1OElaUThqdTRrVV9rcHl2TzdkaUJReHBWNWdsa0hTQkc2V29MdEpVa1ViNVdMMF8wbEVSQ0x3RTZUN3U1TGNSSllJWWVXcXZfSlUyVFU5OThCQXE2U0Jyc0V0MHVFN3JzQkxmOXQxS1RVVHJNLVM0dElMZ0s4dTd1ZzI0V3R3NzZTTUxVdlFucWNHVHozN1NwYXBFd09YalRJZnZNa05DUFE?oc=5",
-    "source": "Linfodrome",
-    "date": "2026-12-24T16:00+00:00"
-   }
-  ],
   "Kerozen DJ": [],
-  "Black K": []
+  "Black K": [],
+  "Fadal Dey": []
  }
 }

@@ -72,7 +72,7 @@
  "6uff": {
   "nom": "6uff",
   "statut": null,
-  "verifie": "2026-12-18T09:47+00:00"
+  "verifie": "2026-12-25T10:44+00:00"
  },
  "777mob": {
   "nom": "777MOB",
@@ -112,7 +112,7 @@
  "agato": {
   "nom": "Agato",
   "statut": null,
-  "verifie": "2026-11-03T10:59+00:00"
+  "verifie": "2026-12-25T10:44+00:00"
  },
  "akon": {
   "nom": "Akon",
@@ -739,6 +739,11 @@
   "statut": "autre",
   "verifie": "2026-12-12T14:53+00:00"
  },
+ "denden": {
+  "nom": "Denden",
+  "statut": "autre",
+  "verifie": "2026-12-25T10:44+00:00"
+ },
  "depeche mode": {
   "nom": "Depeche Mode",
   "statut": "autre",
@@ -1154,6 +1159,11 @@
   "statut": "autre",
   "verifie": "2026-10-19T02:50+00:00"
  },
+ "godofwar": {
+  "nom": "GodofWar",
+  "statut": null,
+  "verifie": "2026-12-25T10:44+00:00"
+ },
  "goh dedi": {
   "nom": "Goh Dedi",
   "statut": null,
@@ -1313,6 +1323,11 @@
   "nom": "Ivorian Doll",
   "statut": "autre",
   "verifie": "2026-10-26T13:14+00:00"
+ },
+ "jackson 5": {
+  "nom": "Jackson 5",
+  "statut": null,
+  "verifie": "2026-12-25T10:44+00:00"
  },
  "jacky coulet": {
   "nom": "Jacky Coulet",
@@ -1782,7 +1797,7 @@
  "lagui": {
   "nom": "Lagui",
   "statut": null,
-  "verifie": "2026-11-27T12:40+00:00"
+  "verifie": "2026-12-25T10:44+00:00"
  },
  "lalie": {
   "nom": "LALIE",
@@ -1792,7 +1807,7 @@
  "lamine lssa": {
   "nom": "Lamine løssa",
   "statut": null,
-  "verifie": "2026-12-18T09:47+00:00"
+  "verifie": "2026-12-25T10:44+00:00"
  },
  "lamoula$": {
   "nom": "Lamoula$",
@@ -2113,6 +2128,11 @@
   "nom": "MC YOSHI",
   "statut": null,
   "verifie": "2026-12-21T00:27+00:00"
+ },
+ "medine": {
+  "nom": "Médine",
+  "statut": "autre",
+  "verifie": "2026-12-25T10:44+00:00"
  },
  "mehro": {
   "nom": "mehro",
@@ -2834,6 +2854,11 @@
   "statut": "autre",
   "verifie": "2026-10-19T02:50+00:00"
  },
+ "shakin stevens": {
+  "nom": "Shakin' Stevens",
+  "statut": "autre",
+  "verifie": "2026-12-25T10:44+00:00"
+ },
  "shakira": {
   "nom": "Shakira",
   "statut": "autre",
@@ -3072,7 +3097,7 @@
  "tems": {
   "nom": "Tems",
   "statut": null,
-  "verifie": "2026-12-17T13:21+00:00"
+  "verifie": "2026-12-25T10:44+00:00"
  },
  "thahomey": {
   "nom": "ThaHomey",
