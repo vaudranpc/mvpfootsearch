@@ -429,6 +429,11 @@
   "statut": "autre",
   "verifie": "2026-11-10T07:26+00:00"
  },
+ "black snock": {
+  "nom": "BLACK SNOCK",
+  "statut": null,
+  "verifie": "2026-12-26T10:13+00:00"
+ },
  "blanche bailly": {
   "nom": "Blanche Bailly",
   "statut": "autre",
@@ -1037,7 +1042,7 @@
  "flocky45": {
   "nom": "FLOCKY45",
   "statut": null,
-  "verifie": "2026-12-19T05:24+00:00"
+  "verifie": "2026-12-26T10:13+00:00"
  },
  "focalistic": {
   "nom": "Focalistic",
@@ -1607,7 +1612,7 @@
  "kedjevara": {
   "nom": "Kedjevara",
   "statut": null,
-  "verifie": "2026-12-13T21:52+00:00"
+  "verifie": "2026-12-26T10:13+00:00"
  },
  "kehlani": {
   "nom": "Kehlani",
@@ -1868,6 +1873,11 @@
   "nom": "Le Marco",
   "statut": null,
   "verifie": "2026-11-11T06:39+00:00"
+ },
+ "le sange": {
+  "nom": "LE SANGE",
+  "statut": null,
+  "verifie": "2026-12-26T10:13+00:00"
  },
  "lebombardier": {
   "nom": "LEBOMBARDIER",
@@ -2237,7 +2247,7 @@
  "mous k": {
   "nom": "Mous-K",
   "statut": null,
-  "verifie": "2026-12-19T05:24+00:00"
+  "verifie": "2026-12-26T10:13+00:00"
  },
  "mr champ": {
   "nom": "Mr. Champ",
@@ -2327,7 +2337,7 @@
  "ni cko": {
   "nom": "NI cko",
   "statut": null,
-  "verifie": "2026-12-15T12:04+00:00"
+  "verifie": "2026-12-26T10:13+00:00"
  },
  "niall horan": {
   "nom": "Niall Horan",
@@ -2434,6 +2444,11 @@
   "statut": null,
   "verifie": "2026-12-09T21:15+00:00"
  },
+ "okala 225": {
+  "nom": "OKALA 225",
+  "statut": null,
+  "verifie": "2026-12-26T10:13+00:00"
+ },
  "olamide": {
   "nom": "Olamide",
   "statut": "autre",
@@ -2448,6 +2463,16 @@
   "nom": "Oliver Anders",
   "statut": null,
   "verifie": "2026-10-27T15:25+00:00"
+ },
+ "olivia dean": {
+  "nom": "Olivia Dean",
+  "statut": "autre",
+  "verifie": "2026-12-26T10:13+00:00"
+ },
+ "olivia rodrigo": {
+  "nom": "Olivia Rodrigo",
+  "statut": "autre",
+  "verifie": "2026-12-26T10:13+00:00"
  },
  "omah lay": {
   "nom": "OMAH LAY",
@@ -2513,6 +2538,11 @@
   "nom": "Pascal Letoublon",
   "statut": "autre",
   "verifie": "2026-10-27T15:25+00:00"
+ },
+ "paul mccartney": {
+  "nom": "Paul McCartney",
+  "statut": "autre",
+  "verifie": "2026-12-26T10:13+00:00"
  },
  "paulo chakal": {
   "nom": "Paulo Chakal",
@@ -3289,6 +3319,11 @@
   "statut": null,
   "verifie": "2026-12-06T17:57+00:00"
  },
+ "vuong ngoc manh": {
+  "nom": "Vuong Ngoc Manh",
+  "statut": null,
+  "verifie": "2026-12-26T10:13+00:00"
+ },
  "w sound": {
   "nom": "W Sound",
   "statut": null,
@@ -3357,7 +3392,7 @@
  "yjick": {
   "nom": "YJICK",
   "statut": null,
-  "verifie": "2026-12-13T05:59+00:00"
+  "verifie": "2026-12-26T10:13+00:00"
  },
  "yk": {
   "nom": "YK",
