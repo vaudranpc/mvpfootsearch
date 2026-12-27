@@ -1,9 +1,81 @@
 {
- "genere": "2026-12-27T13:31+00:00",
+ "genere": "2026-12-27T19:51+00:00",
  "fenetre_heures": 72,
  "erreurs": [],
  "artistes": {
   "Himra": [
+   {
+    "titre": "Concerts de fin d’année : après Himra, la pelouse du stade d’Ebimpé prise en charge",
+    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaEkwVkdIckpab1dmb09yZXFFc1ZvRXBzMFhsR1E4V0F6ZHZqb0Y4bVJta19fV1ZLWHJPelRONHdMaXdFR1hQQXdKQThTOERUSE94VHUyaDdFNWw5RzcwOFBDdnFPaGZyV053MFRISi1NTHpCQUNJbkxGV0RTRGduRWxOdHlUOWFoVU1NdE10Z2NwWDVtLWlBQkNOTVgtLTJMWkhSZ0xZSFhZS3k0OGRBdzRvOU8yMGZ2?oc=5",
+    "source": "Pressecotedivoire",
+    "date": "2026-12-27T18:57+00:00"
+   },
+   {
+    "titre": "Musique : Himra fait le plein du stade d’Ebimpé.",
+    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmxjTWozUlBLcVdGdmJkWk5tZzRUSy1DR2pBN1NSVWFHY1lRNlBlYm8td2ZiOVB1b1hPdW1ud05wR1J0c0x4bGV4Sl9PNjBUaTBMUWpQaVZncXV5d2duMEhXTVFQREdHVXI4YUNBNWQ2WkVGTENUeUsxY3ZKSVhVdmtrTWQxS2pmVVE?oc=5",
+    "source": "Abidjan.net News",
+    "date": "2026-12-27T17:11+00:00"
+   },
+   {
+    "titre": "Concert de Himra : pourquoi Yan Diomandé a été évacué en urgence ?",
+    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWRiQjNCRGJPeU8yc2FZYlRLeF9hR3FSU05xanBFZGxDZjhiU05NeWpHOWNZR3VRRi14cWpOVFNBbXFpc3lpZ1VGVnYxWHlHNmhUal9jdkZ4NVlYRUE5c0oyUHJUSmJqbUxtR21BZml6UmVWdkpvQTJvUWdMZkx4ckZxVjBmMlBTYXhZNA?oc=5",
+    "source": "Afrik",
+    "date": "2026-12-27T16:45+00:00"
+   },
+   {
+    "titre": "Yan Diomande exfiltré du concert de Himra pour sa sécurité",
+    "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42S3pOQTRFR3NCV0ZmOWt2bXJFcUsyQ1FvYjR5ZXVQZUI2R0V2MWVyZmlFb3Jqb3kwcC1YdVl2ajRJaVVlNWVzZ0w4eFBvdDFQUVRXQ0RTN28xUVZOUGZPanJ6QzFTV1BhQ0JBajNBb2Q4NWFT?oc=5",
+    "source": "Pan Africa Football",
+    "date": "2026-12-27T16:35+00:00"
+   },
+   {
+    "titre": "Côte d’Ivoire : Yan Diomandé évacué après un mouvement de foule au concert de Himra",
+    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMlY1NGp6cFpHcWwwenNDWDAwMlVhMmM0aDNPRHV3TW1HTWdGT1lVei1wNE9DcWhYUlNsMmt6eWlqQXI2NGdySDgtMEZITE5mQ0ppckRLNGplMk9TRS16ZlVMdUNURTBhYldmV0k1dk9KWnZ3ZDhCcy1kWFJDaXNzUExzVWZsOVZxRDJOTWMzYWY5Nno3NW5KU1ZR?oc=5",
+    "source": "24 Heure Info",
+    "date": "2026-12-27T16:29+00:00"
+   },
+   {
+    "titre": "Côte d’Ivoire : Himra fait le plein du stade d’Ébimpé",
+    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnd1RGszYmRSOHNYTkkyb1NoYTlSYW5lX250VVBHem9SV1N4Z0hkbVJxckhIQzRGbHFBWk9HbDlHeVItZk5jTUZGZXFxSlVndTRsRld3VXA5WlNFZG1ZMUhqUWM4WWJ6aEk4eEZZdWotXzBpSWlIYzEtcVc1eXZCSHFYSTBMWFpVT3diMldR?oc=5",
+    "source": "24 Heure Info",
+    "date": "2026-12-27T16:03+00:00"
+   },
+   {
+    "titre": "Côte d’Ivoire : Yan Diomandé victime d’un mouvement de foule au concert de Himra",
+    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRE9mMWVsdHVHcEVoTU9JSmlSd21qRkhEUXM4NU1kUEp0NjREbG03enZoSlZhYWYtRmVzNHR3NXBKY2FWN0pIT1ZGWmRHWTN4Q21HWlJienNuU2FJZmtOQVdHcUxWa3VsSW9pZU95bWpxdTJkdGVJZmJXVkFwX29kSDdNeUlWazNJMVlIQ0pSMWRDRHZBVzVLSElmM0hiZ2p6TWQ3MmUzLU9vOF9aWVV1TEpQRV9tSm5KeU16YWdZbw?oc=5",
+    "source": "Africa Top Sports",
+    "date": "2026-12-27T15:25+00:00"
+   },
+   {
+    "titre": "Le footballeur Yan Diomandé (Real Madrid) évacué en urgence après un mouvement de foule au concert du rappeur Himra",
+    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44NV9kTk16bDhSNlRzTHB6NVJwVXk1YWlUTEF4WlJrakZFV0RWZURyWTdQRlJTbTFienZHZ2hRV2FCTnAwVC0zN2R4SEZadDRQbEZPVi1KQkJUbmFoMTh2bQ?oc=5",
+    "source": "Actu.fr",
+    "date": "2026-12-27T14:56+00:00"
+   },
+   {
+    "titre": "Yan Diomandé a été sorti en urgence du concert de Himra en Côte d’Ivoire",
+    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdTItNVZXeXUxQTZDdGdlQTliUTdYM180Ukl3d1BaWDdST1FNVXpUNmNVOVNhYm42SEhmZTI0MXNUQzdyckdUai1wRmplMWFXeEVWVnJ3ZmprR091WDl2YkpKbFN2ZjVuQVI4RHdkaG8zS2lKNGlrSXowTnlrbXh0anBOQlBoNEZwRjRiOFVWWnd5ZGZXNHpyTzBPV3dXclJF?oc=5",
+    "source": "Stéphane Larue News",
+    "date": "2026-12-27T14:23+00:00"
+   },
+   {
+    "titre": "Musique : Himra fait le plein du stade d’Ebimpé et confirme sa « suprématie » sur le rap ivoire",
+    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdUxUenNhR0JhMDBuMEwyZDduamF2OUI4WGRxTDgtZTd4Unh5SHpqdGtJUWdVUHhqQ01TTEhKZlN2dmVZdHdaOWx0VkNSN29GZVJHUTlhNGxQRDBRcG1IczJmMnJzSTBfR2V4ZWgzOFZzZnFqOWVJdGF1aGZoNTc5VmlBNVc5QXNKa1FhT2hGZkVHTGdSbXVMOXhvOFhLY0kwMWphR3d0WGhSQzZCd3Bnajc4ck5nZ1o4Tmt1TGRLeEpJdFA1RkE?oc=5",
+    "source": "Abidjan.net News",
+    "date": "2026-12-27T14:05+00:00"
+   },
+   {
+    "titre": "Yan Diomandé, footballeur du Real Madrid, évacué en urgence d'un concert du rappeur Himra en Côte d'Ivoire",
+    "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOGNXaUMxSEtqdmlqd1RRem9NcUMyZG5MRTFhZHVxQjJTa2hoOTBCaTUzNVdUalhtbXV2Xy1mbGtHOXBYSkdPWXRHRGhvOV9vcXZWUDk4d0VmbkJpUW12azRndjdnNmlIWkRSYlY3dVVWdDNYZ0tMY2M5ZnNfaE80WXZUS1I0NmVudXNsdUNWTTRPUUFUTFEzRGp4c1NpZEh1a2hyX0tKRGo0SWhoNS1HVTJsbTN4YzdqZWl5WjZabVpyaWdUQVpQbVpwY0JRVG5pQWxIclRLeU1ZV1R3QzQwYk96TEFtZUJLYWZNb1c0dV8?oc=5",
+    "source": "Actu.fr",
+    "date": "2026-12-27T13:57+00:00"
+   },
+   {
+    "titre": "Yan Diomandé évacué après un mouvement de foule au concert de Himra",
+    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRno4SnZ0dXlDUFQtdmN0cUhLTklZNWNWaDdYRGcwNjRad2QzNTQ5bEhXQV9pV1VndmVnSUFaV2Y3SXgyUFZhZnUtRFhhSnY1NXpzU1ZhcXpJc0NHR2VGWEZuaXF0Y3pUZzNpV1pmelRmY3R2cjhFRXZ6ci1GQTN3TW5GcU5vRnNO?oc=5",
+    "source": "BENIN WEB TV",
+    "date": "2026-12-27T13:56+00:00"
+   },
    {
     "titre": "Côte d’Ivoire : Yan Diomandé exfiltré de la foule au concert de Himra",
     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzc4ZzZvU2tRSmE1SzBNaHQ1bGhhTmJxc3NEVGJhS21MbEZMOXktNU1aUW9Fc3dXYXl1UXFtS2hZWUpJZHRGWHB3WmhsQ012d1kycmhZb1FIeHFHVUZnRW00RTlQMEtxbVRQTndJS3Jjdkh1TDJPampOeG91eC10SHVpcHRpM0sxQS1uMUZYYTJZcFhiMS1HSjB5U3QxVllST0RPUGVrR1FOQQ?oc=5",
@@ -11,88 +83,16 @@
     "date": "2026-12-27T13:10+00:00"
    },
    {
+    "titre": "Himra met le feu à Ebimpé ! Le « Chetté » fait entrer le rap ivoirien dans une nouvelle ère",
+    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU3RlV2lvYUJIRTRJNXdya1BoblZPN2lUenZBVGVtYm5FY3hqamlZdVdYQ09kU3BSaENwTnVFLXNvR3lTMnc5NkJ0aUdMbE1QSGp0NWtnaEptRFVJRjVMVWtCY3I3UDVFVTIxcXBrWGtPR3NmblpnSG1VQzZib0UyMnlFcGRBa092cjZyTm9HNWIwbzNGVExJSkFCVlNVNUdIVHdSSjU4YjUwa2dUSWpvUEEtazk5YXZ0eEpuUWlFOTVXN0dHNWEtdGtYY2p5UjA?oc=5",
+    "source": "FratMat",
+    "date": "2026-12-27T12:58+00:00"
+   },
+   {
     "titre": "Yan Diomandé exfiltré du concert de Himra : frayeur à Ebimpé",
     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sREN2V05GMU10U1phVGdQc212aGF0aVV1MlBoZHRWUXFkS01ReXpqajdHZHRETjFZOWZTbW9NWWQ4VkRYOEgyUnMzbjQtc001bk5VbWJLWUxLbHFfdG5lMExEUnk4U0JKZkNNMDBSaTNVTnIzZG80?oc=5",
     "source": "Afrique sur 7",
     "date": "2026-12-27T12:13+00:00"
-   },
-   {
-    "titre": "L’ailier du Real Madrid Yan Diomandé piégé dans un mouvement de foule lors d’un concert du rappeur ivoirien Himra",
-    "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOMExXMHYweWI3dUp3UWdvLVgtSGpIZ2swdUlIWTByVlZjOXdxZjVDWkthc00wcC1WWGI0MTVjNjdza0UyclIwZENOU1M2ZGlQb20tS0I1TzdtUzlCb0xvcy1PY0Q3ZngxSnExV19wNlFjWS1RY29kaEZ2VjR4ck00akRORWVadWpKWndueFh0ellwbnQ3TF9nRUtkMjY3a1V4dmpsdk5ETHlPQTRfaFJHazNETXotYWd3MWhYMDd6RVdjelI1S3p5aVJTLTBOQm1IU2VIaXJLMFVtLTV5YVZqVFlrNDNWelNkSmZMWUx5ci12N0k5aXZ0VWdrb24yYkZPVEltb1BTNFV4ejRNbmN2ZW44UXJlMko1cGdhbW8xMUY?oc=5",
-    "source": "Le Parisien",
-    "date": "2026-12-27T12:11+00:00"
-   },
-   {
-    "titre": "Côte d’Ivoire – Himra fait vibrer Ébimpé devant plus de 150 000 personnes -",
-    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWGZqdkZORW1OR1lJVC1ETTF2NFBIa1NWdnZoTUNTa2JhQzVvLTRoN0hJb0N6M0MwaXZPWUNEbFZ2UllmcV9SX2U4MGhmamphVFQ4S2VHejQ2YnN4M0JmZWNyNnhIeTVzQ2hGb0YtLXlkaW9FbFNvdEVQTW9fZ3F6MnpZR1pNYW5WcnNjY20yYi1FUFc0eGlZUlJ2WmtBZDlMS2dYOU9mOVB0eVRlZ1dZQWhPUWVPeUNRRFlxb19EY214cEpvX0d1X2J5V3FWNnZFY2ZsYkowQnpwUkJpMmxib1V1SQ?oc=5",
-    "source": "Connectionivoirienne",
-    "date": "2026-12-27T11:41+00:00"
-   },
-   {
-    "titre": "Côte d'Ivoire : Himra remplit le stade d'Ebimpé, de nombreux fans restent dehors",
-    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa1hoZFpYZ01keGZibnlYOVY0cnNqUVMyOUMzWDBGQ3JEMzJidnpsOFJteHBnMFpDYkFqakk3bU9MQzhqR3FNLVdrcDAxM29xY2MzX25zZ1NYTDd1dTJvWFljQ1NHaHdxQWtxNXJka25oTWI3cUpqbnhNa29ycFJvUmRBUzZRN3BiOTVMZThvV3RXbV9ZQmRzZTU2blg4LVlHb0U5X1J5WTFycUxzYWVKSnRldUpKbUkyaTRSdVY3VnBzeF9scmQ5VTV1ZnlCdUxuR0d4UTIzQWdMaW96QVRDT1lhcw?oc=5",
-    "source": "Koaci",
-    "date": "2026-12-27T11:05+00:00"
-   },
-   {
-    "titre": "« Himra est plus fort que Didi B » : Quand Apoutchou National met fin à la rivalité entre Himra et Didi B",
-    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa3ZTNG9jbm10QlI2cTJaTXg4UzVwaWtpSjBEU3NXMmZEU243S016aGw2RjgwVld2aTdkMnV0LUI1elRpcS1YVzRCZE5sT25lT1JlUlpwcXY5aTFLSUVtMjlGSGRhNFlBeWJJcnZzTTVqWWJVSlg4RE1McFA1MUEwN0Fld2NTZ21zbVV4SWlaQ3hnVDU3WjlXWVU0U3VuMHRmaXhtRm1BSHNCaEtoWjVBMkc5OWRRQlM1Q202NENmSzg5ZDZUbFhWYUliTmJsRlVQ?oc=5",
-    "source": "Lavenir.ci",
-    "date": "2026-12-27T10:45+00:00"
-   },
-   {
-    "titre": "Droits d’auteur et droits voisins en Côte d’Ivoire- Des millions par concert de Fally Ipupa et pour Himra : enfin la réaction du Burida qui ne compte pas renoncer",
-    "lien": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNYldjeUIxVHMxVkI0cG5Rczhyd0FVTnlOZ1IwN3ZxS044aUdLZ1JzQXA4b1Q3MF9DZlFqemhrMUlocUdPYkREUzFGTXUxVWp6ZHpKQ2UybmUzSDROaFBtbDJLQXZXLWtwSXFORGctMHR6cGxqc1dXdW9SYWE3QVJuWEpUbE9kN1p2UHRObnFwc0ZiRnYtV2hFSjVpSWNPaWQtVXhSNGdNcUNrcE5WREc0b3BtY2hyaU9RNVNOMzQtTkxlSTRwak1EVjY3NUo5bkowcWt1OHJqU0NGN1dFOS1yV0ZubFBhc080RGswY1BfTWh4WGF4SUVkZ0pEVmNjVG51SERzNURTUmJ0STNBcGJfcUp0bzZQTWVSeDVlXzJQa09XajFZalA2Wg?oc=5",
-    "source": "L'Intelligent d'Abidjan",
-    "date": "2026-12-27T10:34+00:00"
-   },
-   {
-    "titre": "Côte d’Ivoire : Yan Diomandé évacué en urgence d’un concert de Himra",
-    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOU9fSjFIVElCUkZwVW90NktiNXVfLTFmaHBHbjFVb01qVWdRV1VPRWVrR21RQzhWTmU2OEkxZGVrLUVsQTItYWRNeVd5V3N1V2o3UVdUazZuVms2a3VzWkxrTHlvWUJrMV8zYi0xQ2JyUFFRbXRiTHpFaWFZWjduM1JwUFR1Z043ZF8tQW5FRDFialpnTFZqTjgwZVBJNXViYXJicjExX0cxcjZoTDBZM2RhWEMtOVRLWEJZNQ?oc=5",
-    "source": "Seneweb",
-    "date": "2026-12-27T10:04+00:00"
-   },
-   {
-    "titre": "Ahoua Don Mello salue la performance de Himra après son exploit historique au Stade d'Ebimpé",
-    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNXzZzcHItWjJfUDRFSFUzT2ROS0tzUE5oT0Q0VzJFZnQ3LUtOQU5ub2RwRE95M2oxeC1yWTctcXpldnpJeUtYdG45d0c0S2RrVW1Sa3RkS0Z2ei1MMmNRZ2x3SzI5VXVWekhTTS1PZFZyN0JBWjBhd0ZfTXFYOVgySER6MHVBcHdKaXdjRV9OWi1pb3ZMMW5hUUNnMGc4bTVZdE5NR3U1QnpMeUlvem55ZlRQSGNYZFgwZWw5dTJOYjZ6emNxTW9WZ2ZR?oc=5",
-    "source": "Lavenir.ci",
-    "date": "2026-12-27T09:52+00:00"
-   },
-   {
-    "titre": "Musique : Himra fait le plein du stade d’Ebimpé et confirme sa « suprématie » sur le rap ivoire",
-    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNblE5cGZreGYtQVE1NlVja2JHZHF2QjNaQnozN0pETU4wU014azQ3ZF9aWW5VZHJJOHJzQ1ZnN2I3UlZJWE9KNEE5amhKSDBwRFNCdHotVDZBa1V3aW01NzdtUEpQTGJlcjhORnM4YVFKRVExN3N5MC1mQndNUWRYWFlsYWhNSzd5X0kwcFBVZGFBVkJhQ0tzekdZc2JFUzAzZXdQYmNyRHY5OVRKeS1GTTlaek53U2lYUURURXl5MWM5ekh2WklxTQ?oc=5",
-    "source": "Abidjan.net News",
-    "date": "2026-12-27T09:41+00:00"
-   },
-   {
-    "titre": "Concert de Himra à Ebimpé : « Ta musique a été pour moi une véritable thérapie », témoigne Lazare Amani",
-    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQjlmQVUxbTNUMDU1VWFzeGtxVEQ2MUpKWEoxbGdmNk9KWEkyM01mOTlHd09kZmFQVGtCSnBLTUtvUi14SDRra2IwS1JJaXZWamcweUJXT3hYMEhyZTFMOXRLakE0TVJWWFdic0FNdlFWOTducEx4OTZGYWQ4WDh5YnZ4N2ZUQ1JUV0Y5dUFaX1FpX1FaQl9HV1hxa0dZWWFNOHRVZmJGUlRYa1NfaDVuWHRUUWJ5Wk1MODEyeDlHUDVUV0dPTXZQU0c1V043WGJUakZpZGZoLWRhRjVpQjhVQ1pGWVlFRHF3OWc?oc=5",
-    "source": "Ivoirematin",
-    "date": "2026-12-27T08:56+00:00"
-   },
-   {
-    "titre": "Côte d’Ivoire : Himra réalise une performance historique au stade d’Ebimpé devant plus de 60 000 spectateurs",
-    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYXI0aHhRM3A4dFNaQW5UUEVNamZtc25PQTYybTNqYnd6NExrTUlwM1ZnU1NGazJrQ2laRllza0pHNkpjbnVCdHMtaVNzdVc0ZGE5emkxN3hoUElDRkY0c19BOUt3Q1BlZGdnQmlmNGtrNEF1Ym1XSnlPWlJyS2VvMk5SU2kwSzY0aHMxU3VMNXl0anY3Q1lMMDk3ZmhucWVOT21nYnRwZE1XQ3lsU3pOVEpjNVg5bXBJWkViZXdDYXNrcVk?oc=5",
-    "source": "Aconews",
-    "date": "2026-12-27T08:47+00:00"
-   },
-   {
-    "titre": "Côte d’Ivoire : Yann Diomandé évacué en urgence en plein concert du rappeur Himra",
-    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcllTWnZFdDgyVWczbThlMkM1aEN0Mm1XREE3WDUwRlRPdktDTlhZcWRiTEc0anM0NUpqb1pIRnY0aHhnZW4yZkNsY01UdmxVU3RvdUk2SlJjUllyYWxxTzFrdm5BNkVkMG92QWdvNjZqTWRka0J6V2ZndXVsZHZPTENQMFNIS3BPXzYyWDkybl9UQ25CSTVpN1IzbzhTbm01Yy1vc2Q4eG41bUVqRXA1aXhZNzjSAbwBQVVfeXFMTWNrVEMwblg3Y2xzTHUzYVU1UWJwZ3hIclFJNFY3bUFZOWFRVVVtR1lNb1lYNmNXRnZ6SnlTZlNZT1lfdGFyU01qQ2pzM2xXMmtyOXdnWU5OZGJZMUlmbUdOTk5peEtFa2RHalVvZWFzTTFSZ3dOelNBQnpUemlfOFJURnpqakJrLUlBT0h0M2cxRDlaQkx5a19rRzBra25KcUpoWmxvZE1UTTRMd1FZNHl1aFZxTDF0a2Rkd3A?oc=5",
-    "source": "Mbote - Buzz",
-    "date": "2026-12-27T08:03+00:00"
-   },
-   {
-    "titre": "Himra remplit le stade d'Ébimpé à Abidjan et fait monter Gazo sur scène",
-    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGg1cm5XdjJFZkVoNU5pLWRwazhZMENxdmp1bVFwemlKMXB3cEE1RG5rU25fSlc1NDZNQmNPamx1REtTbWZIS2hnNng2ZTg2QWxJLXFOQnJEU2hVQ1gxZThCZDBGN2xER0EwNTJ2TXEzR2oxR3dXWWJ6eUZ4NWFjblZiU1dGYXN5Q0wzRTN4SEhJSkpLNzBfcTBGZjIwRzJa?oc=5",
-    "source": "Generations - Hip Hop Soul Radio",
-    "date": "2026-12-27T08:00+00:00"
-   },
-   {
-    "titre": "Himra à Ebimpé : stade bouclé dès 17 h 30, foule aux portes",
-    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFSG5PM1U5dTFhTjY1dndGWkJDZTFsSjM1V3VGZWdGRWk2Y0ZGV1o5aUZHV1gteXhmXzFaSUtSTERBQlpwZ2FmbmM4VFA1Tk84OEoyZ0dCWEdUMmoyd2g5cXdHV3B2cm9uakI2SlZzMA?oc=5",
-    "source": "Afrique sur 7",
-    "date": "2026-12-27T07:19+00:00"
    }
   ],
   "Didi B": [
@@ -120,16 +120,9 @@
    }
   ],
   "Suspect 95": [],
-  "Team Paiya": [
-   {
-    "titre": "Vendredi 8 janvier 2027 📍 Lyon [AMBIANCE] 🇨🇮Kommander Samo Samo (Team Paiya) en showcase au Wood Club",
-    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYmw3TEIzVjRET1JxN2lRU1RoZGlFeDE3djBoNUFIVnBvQVg1RGp0OGRCcDBDaFZ5RnhXZWVYaXhFc1FYbjFuaXhBcV9jeDZzS0xiZmdCVk1NQ21kN3dYODQ0OVBCak9QMno0eVRpR0lybkVmTW5iYWhPSmpOckI1WnVLSVJ6cDBYR2NvTlVLNE9fWHRoSDloYmpwWmQ1LTJQVTUzODJLWFE5LTNDb1Y4bjZ2bjJpbGNOYzFIcQ?oc=5",
-    "source": "Ekodafrik.net",
-    "date": "2026-12-24T17:39+00:00"
-   }
-  ],
-  "Widgunz": [],
+  "Team Paiya": [],
   "KS Bloom": [],
+  "Widgunz": [],
   "Josey": [
    {
     "titre": "The Outlaw Josey Wales réhabilité comme le meilleur western",
@@ -144,8 +137,8 @@
     "date": "2026-12-26T23:02+00:00"
    }
   ],
-  "Jeune Lion": [],
   "Jeune Morty": [],
+  "Jeune Lion": [],
   "Magic System": [
    {
     "titre": "À Abidjan, Fally Ipupa a invité Magic System et d'autres stars à Noël",
@@ -160,14 +153,7 @@
     "date": "2026-12-25T06:38+00:00"
    }
   ],
-  "Alpha Blondy": [
-   {
-    "titre": "Réseaux sociaux : Alpha Blondy révèle avoir bloqué 3 101 personnes sur Facebook en 2026",
-    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMFhGck9nTm50UzZPbG9zSzl3dEJXc1JoNmVNaXo1OElaUThqdTRrVV9rcHl2TzdkaUJReHBWNWdsa0hTQkc2V29MdEpVa1ViNVdMMF8wbEVSQ0x3RTZUN3U1TGNSSllJWWVXcXZfSlUyVFU5OThCQXE2U0Jyc0V0MHVFN3JzQkxmOXQxS1RVVHJNLVM0dElMZ0s4dTd1ZzI0V3R3NzZTTUxVdlFucWNHVHozN1NwYXBFd09YalRJZnZNa05DUFE?oc=5",
-    "source": "Linfodrome",
-    "date": "2026-12-24T16:00+00:00"
-   }
-  ],
+  "Alpha Blondy": [],
   "Tiken Jah Fakoly": [],
   "DJ Arafat": [
    {
