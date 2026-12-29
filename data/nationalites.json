@@ -22,7 +22,7 @@
  "1ultrax": {
   "nom": "1ULTRAX",
   "statut": null,
-  "verifie": "2026-12-22T02:42+00:00"
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "2 chainz": {
   "nom": "2 Chainz",
@@ -132,7 +132,7 @@
  "albinny": {
   "nom": "Albinny",
   "statut": null,
-  "verifie": "2026-10-23T11:47+00:00"
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "alejandro sanz": {
   "nom": "Alejandro Sanz",
@@ -349,6 +349,11 @@
   "statut": null,
   "verifie": "2026-12-04T22:33+00:00"
  },
+ "beabadoobee": {
+  "nom": "beabadoobee",
+  "statut": "autre",
+  "verifie": "2026-12-29T17:22+00:00"
+ },
  "bedry": {
   "nom": "Bedry",
   "statut": null,
@@ -362,7 +367,7 @@
  "beeztrap kotm": {
   "nom": "Beeztrap KOTM",
   "statut": null,
-  "verifie": "2026-12-21T10:47+00:00"
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "bekar": {
   "nom": "Bekar",
@@ -653,6 +658,16 @@
   "nom": "crumley",
   "statut": null,
   "verifie": "2026-12-10T09:47+00:00"
+ },
+ "d gord": {
+  "nom": "D'Gord",
+  "statut": null,
+  "verifie": "2026-12-29T17:22+00:00"
+ },
+ "d2r": {
+  "nom": "D2R",
+  "statut": null,
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "da uzi": {
   "nom": "DA Uzi",
@@ -1312,7 +1327,7 @@
  "iconic": {
   "nom": "Iconic",
   "statut": null,
-  "verifie": "2026-12-17T13:21+00:00"
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "indila": {
   "nom": "Indila",
@@ -1709,6 +1724,11 @@
   "statut": null,
   "verifie": "2026-12-19T05:24+00:00"
  },
+ "kourish": {
+  "nom": "kourish",
+  "statut": null,
+  "verifie": "2026-12-29T17:22+00:00"
+ },
  "krm": {
   "nom": "KRM",
   "statut": null,
@@ -1737,7 +1757,7 @@
  "kwaku dmc": {
   "nom": "Kwaku DMC",
   "statut": null,
-  "verifie": "2026-12-21T10:47+00:00"
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "kylie cantrall": {
   "nom": "Kylie Cantrall",
@@ -1813,6 +1833,11 @@
   "nom": "Lacrim",
   "statut": "autre",
   "verifie": "2026-10-26T13:14+00:00"
+ },
+ "lady gaga": {
+  "nom": "Lady Gaga",
+  "statut": null,
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "lagui": {
   "nom": "Lagui",
@@ -1923,6 +1948,11 @@
   "nom": "Leto",
   "statut": "autre",
   "verifie": "2026-10-19T02:50+00:00"
+ },
+ "liim s": {
+  "nom": "Liim's",
+  "statut": null,
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "liims": {
   "nom": "Liim’s",
@@ -2432,7 +2462,7 @@
  "o kenneth": {
   "nom": "O'Kenneth",
   "statut": null,
-  "verifie": "2026-12-21T10:47+00:00"
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "oberz": {
   "nom": "Oberz",
@@ -2644,6 +2674,11 @@
   "statut": "autre",
   "verifie": "2026-11-02T06:19+00:00"
  },
+ "pop smoke": {
+  "nom": "Pop Smoke",
+  "statut": "autre",
+  "verifie": "2026-12-29T17:22+00:00"
+ },
  "praiz": {
   "nom": "Praiz",
   "statut": "autre",
@@ -2702,7 +2737,12 @@
  "r2": {
   "nom": "R2",
   "statut": null,
-  "verifie": "2026-12-19T12:26+00:00"
+  "verifie": "2026-12-29T17:22+00:00"
+ },
+ "rae sremmurd": {
+  "nom": "Rae Sremmurd",
+  "statut": "autre",
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "rauf": {
   "nom": "Rauf",
@@ -2732,7 +2772,7 @@
  "reggie": {
   "nom": "Reggie",
   "statut": null,
-  "verifie": "2026-12-21T10:47+00:00"
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "reli beats": {
   "nom": "Reli Beats",
@@ -2747,7 +2787,7 @@
  "renard barakissa": {
   "nom": "Renard Barakissa",
   "statut": null,
-  "verifie": "2026-12-22T02:42+00:00"
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "revolution": {
   "nom": "Revolution",
@@ -2988,6 +3028,11 @@
   "nom": "SK 07",
   "statut": null,
   "verifie": "2026-12-03T02:33+00:00"
+ },
+ "skarra gueye": {
+  "nom": "Skarra gueye",
+  "statut": null,
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "skima": {
   "nom": "Skima",
@@ -3359,6 +3404,11 @@
   "statut": null,
   "verifie": "2026-12-26T10:13+00:00"
  },
+ "vvs chatta": {
+  "nom": "VVS CHATTA",
+  "statut": null,
+  "verifie": "2026-12-29T17:22+00:00"
+ },
  "w sound": {
   "nom": "W Sound",
   "statut": null,
@@ -3483,6 +3533,11 @@
   "nom": "Zach Webb",
   "statut": null,
   "verifie": "2026-12-04T04:29+00:00"
+ },
+ "zaylevelten": {
+  "nom": "Zaylevelten",
+  "statut": "autre",
+  "verifie": "2026-12-29T17:22+00:00"
  },
  "zed": {
   "nom": "Zed",
