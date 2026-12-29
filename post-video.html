@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Post actu photo / vidéo — Pascou Foot</title>
+<script src="header.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@700;800;900&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #07120c; --panel: #0e1d15; --panel2: #13271c; --line: #1f3a2a;
+    --text: #e8f5ec; --muted: #8fb09b; --accent: #2ee07a;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: Montserrat, system-ui, sans-serif; }
+  .top { padding: 14px 20px; border-bottom: 1px solid var(--line); background: linear-gradient(90deg, #0b2416, #07120c); }
+  .top h1 { font-family: Anton, Impact, sans-serif; font-weight: 400; letter-spacing: 1px; font-size: 26px; margin: 0; }
+  .top h1 span { color: var(--accent); }
+  .top p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+  .wrap { display: grid; grid-template-columns: 400px minmax(0, 1fr); gap: 20px; padding: 20px; max-width: 1400px; margin: 0 auto; }
+  .wrap > * { min-width: 0; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+  .panel + .panel { margin-top: 14px; }
+  .panel h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--accent); margin: 0 0 6px; }
+  .panel h3 { font-size: 12px; margin: 14px 0 2px; color: var(--text); }
+  label { display: block; font-size: 12px; color: var(--muted); margin: 10px 0 4px; font-weight: 600; }
+  input[type="text"], input[type="number"], textarea, select {
+    width: 100%; background: var(--panel2); border: 1px solid var(--line); color: var(--text);
+    border-radius: 8px; padding: 8px 10px; font: inherit; font-size: 14px;
+  }
+  textarea { resize: vertical; min-height: 80px; }
+  input[type="range"] { width: 100%; accent-color: var(--accent); }
+  input[type="color"] { width: 40px; height: 32px; border: none; background: none; padding: 0; cursor: pointer; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .colors { display: flex; gap: 14px; flex-wrap: wrap; }
+  .colors label { display: flex; align-items: center; gap: 6px; margin: 6px 0 0; }
+  .btn {
+    background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 8px;
+    padding: 9px 14px; font: inherit; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn.main { background: var(--accent); color: #04140a; border-color: var(--accent); }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .inline { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .chip { padding: 6px 10px; font-size: 12px; }
+  .note { font-size: 12px; color: var(--muted); line-height: 1.45; margin: 8px 0 0; }
+  .status { font-size: 12px; color: var(--accent); margin: 8px 0 0; min-height: 1em; }
+  .stage { position: sticky; top: 12px; align-self: start; text-align: center; }
+  #cv { width: 100%; max-width: 480px; height: auto; border-radius: 6px; box-shadow: 0 10px 40px rgba(0,0,0,.5); background: #000; touch-action: none; }
+  #cv.over { outline: 4px dashed var(--accent); outline-offset: 4px; }
+  .hint { font-size: 12px; color: var(--muted); margin: 8px 0 0; }
+  .actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 12px; }
+  progress { width: 100%; max-width: 480px; height: 10px; accent-color: var(--accent); }
+  @media (max-width: 900px) {
+    .wrap { grid-template-columns: minmax(0, 1fr); padding: 12px; }
+    .stage { position: static; order: -1; }
+  }
+</style>
+</head>
+<body>
+<div id="header-container"></div>
+<div class="top">
+  <h1>POST ACTU <span>PHOTO / VIDÉO</span></h1>
+  <p>Photo → post Facebook 4:5 (1080 × 1350) · Vidéo → Short 1080 × 1920 (MP4)</p>
+</div>
+
+<div class="wrap">
+  <div class="controls">
+    <div class="panel">
+      <h2>1. Photos / vidéos</h2>
+      <h3>Photo / vidéo</h3>
+      <div class="inline">
+        <button class="btn" data-pick="0">📁 Photo ou vidéo</button>
+        <button class="btn" data-clear="0">Retirer</button>
+      </div>
+      <label>Zoom (<span id="zVal0"></span>)</label>
+      <input type="range" min="1" max="4" step="0.01" id="zoom0" />
+      <input type="file" id="mediaFile" accept="image/*,video/*" hidden />
+      <p class="note">Tu peux aussi glisser une photo ou une vidéo directement sur l'aperçu.<br />
+        Pour recadrer : fais glisser l'image dans l'aperçu ; molette = zoom.</p>
+    </div>
+
+    <div class="panel">
+      <h2>2. Personne devant (optionnel)</h2>
+      <div class="inline">
+        <button class="btn" id="btnPerson">🧍 Ajouter une photo</button>
+        <button class="btn" id="btnCut" disabled>✂️ Détourer (IA)</button>
+        <button class="btn" id="btnPersonClear" disabled>Retirer</button>
+      </div>
+      <input type="file" id="personFile" accept="image/*" hidden />
+      <p class="status" id="cutStatus"></p>
+      <label>Taille (<span id="psVal"></span>)</label>
+      <input type="range" min="0.2" max="1.2" step="0.01" id="pScale" disabled />
+      <p class="note">Si ta photo est déjà détourée (PNG sans fond), pas besoin de cliquer sur « Détourer ».
+        Fais glisser la personne dans l'aperçu pour la placer.</p>
+    </div>
+
+    <div class="panel">
+      <h2>3. Textes</h2>
+      <label>Nom en haut à droite</label>
+      <input type="text" data-k="brand" />
+      <div class="inline">
+        <button class="btn chip" data-brand="MVP INFO">MVP INFO</button>
+        <button class="btn chip" data-brand="mvpinfo.">mvpinfo.</button>
+        <button class="btn chip" data-brand="mvpfoot.">mvpfoot.</button>
+        <button class="btn chip" data-brand="pascoufoot.">pascoufoot.</button>
+      </div>
+      <label>Taille du nom (<span id="bsVal"></span>)</label>
+      <input type="range" min="0.5" max="1.5" step="0.05" data-k="brandScale" />
+      <label>Petite étiquette (laisser vide pour enlever)</label>
+      <input type="text" data-k="tag" />
+      <div class="inline">
+        <button class="btn chip" data-tag="Côte d’Ivoire 🇨🇮">Côte d’Ivoire 🇨🇮</button>
+        <button class="btn chip" data-tag="Football ⚽">Football ⚽</button>
+        <button class="btn chip" data-tag="Urgent 🚨">Urgent 🚨</button>
+        <button class="btn chip" data-tag="Officiel ✅">Officiel ✅</button>
+      </div>
+      <label>Titre</label>
+      <textarea data-k="title"></textarea>
+      <label>Taille du titre (<span id="tsVal"></span>)</label>
+      <input type="range" min="0.5" max="1.5" step="0.05" data-k="titleScale" />
+      <label>Hauteur du titre (<span id="tpVal"></span>)</label>
+      <input type="range" min="0.3" max="0.97" step="0.01" data-k="titlePos" />
+      <div class="colors">
+        <label><input type="color" data-k="boxColor" /> Bandeaux</label>
+        <label><input type="color" data-k="textColor" /> Texte du titre</label>
+        <label><input type="color" data-k="brandColor" /> Nom</label>
+      </div>
+    </div>
+
+    <div class="panel" id="videoPanel">
+      <h2>4. Vidéo</h2>
+      <div class="row">
+        <div><label>Début (secondes)</label><input type="number" min="0" step="0.1" id="tStart" value="0" /></div>
+        <div><label>Fin (0 = jusqu'au bout)</label><input type="number" min="0" step="0.1" id="tEnd" value="0" /></div>
+      </div>
+      <div class="colors"><label><input type="checkbox" id="withSound" checked /> Garder le son</label></div>
+      <p class="note" id="vidInfo">Ajoute une vidéo pour pouvoir exporter en MP4.</p>
+    </div>
+  </div>
+
+  <div class="stage">
+    <canvas id="cv" width="1080" height="1350"></canvas>
+    <p class="hint">Aperçu réduit. Le fichier fait <span id="sizeVal"></span>.</p>
+    <div class="actions">
+      <button class="btn main" id="btnMp4" disabled>🎬 Exporter la vidéo MP4</button>
+      <button class="btn" id="btnPng">⬇️ PNG</button>
+      <button class="btn" id="btnJpg">⬇️ JPG</button>
+    </div>
+    <div class="actions"><button class="btn chip" id="btnReset">↺ Remettre les paramètres par défaut</button></div>
+    <div id="recBox" hidden>
+      <p class="status" id="recStatus"></p>
+      <progress id="recProg" max="1" value="0"></progress>
+      <div class="actions"><button class="btn" id="btnStop">Arrêter</button></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const FORMATS = { fb: [1080, 1350], st: [1080, 1920] }; // photo = post Facebook 4:5, vidéo = Short 9:16
+const KEY = "postVideo.v2";
+const BGR_URL = "https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm";
+const DEFAULT = {
+  format: "sq", layout: "full", split: 0.5,
+  brand: "MVP INFO", brandScale: 0.55, brandColor: "#ffffff",
+  tag: "Côte d’Ivoire 🇨🇮", title: "Écris ici ton titre, il passe à la ligne tout seul.",
+  titleScale: 1, titlePos: 0.9, boxColor: "#ffffff", textColor: "#000000", lineColor: "#ffffff",
+};
+const $ = (id) => document.getElementById(id);
+const cv = $("cv"), ctx = cv.getContext("2d");
+let S = { ...DEFAULT };
+try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) S = Object.assign({ ...DEFAULT }, s); } catch (e) {}
+S.format = "sq"; S.layout = "full"; // un seul style : carré, une photo / vidéo plein écran
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+
+let W = 1080, H = 1350;
+// 2 emplacements (haut / bas) : média = <img> ou <video>, recadrage z / cx / cy
+const slots = [{ m: null, z: 1, cx: 0.5, cy: 0.5 }, { m: null, z: 1, cx: 0.5, cy: 0.5 }];
+const person = { img: null, blob: null, x: 0.5, y: 0.62, s: 1.2 }; // x, y = centre (0..1), s = hauteur / H
+let recording = null, bgr = null;
+
+const isVid = (m) => m instanceof HTMLVideoElement;
+const mw = (m) => (isVid(m) ? m.videoWidth : m.naturalWidth);
+const mh = (m) => (isVid(m) ? m.videoHeight : m.naturalHeight);
+const activeSlots = () => (S.layout === "split" ? [0, 1] : [0]);
+function slotBox(i) {
+  const sy = Math.round(H * S.split);
+  if (S.layout !== "split") return { x: 0, y: 0, w: W, h: H };
+  return i === 0 ? { x: 0, y: 0, w: W, h: sy } : { x: 0, y: sy, w: W, h: H - sy };
+}
+function placement(sl, b) {
+  const s = Math.max(b.w / mw(sl.m), b.h / mh(sl.m)) * sl.z;
+  const dw = mw(sl.m) * s, dh = mh(sl.m) * s;
+  const hx = b.w / (2 * dw), hy = b.h / (2 * dh);
+  sl.cx = Math.min(1 - hx, Math.max(hx, sl.cx)); sl.cy = Math.min(1 - hy, Math.max(hy, sl.cy));
+  return { x: b.x + b.w / 2 - sl.cx * dw, y: b.y + b.h / 2 - sl.cy * dh, w: dw, h: dh };
+}
+function personRect() {
+  const p = person, h = H * p.s, w = h * p.img.naturalWidth / p.img.naturalHeight;
+  return { x: p.x * W - w / 2, y: p.y * H - h / 2, w, h };
+}
+function wrap(c, text, maxW) {
+  const lines = [];
+  for (const para of String(text || "").split("\n")) {
+    let cur = "";
+    for (const w of para.split(/\s+/).filter(Boolean)) {
+      const t = cur ? cur + " " + w : w;
+      if (cur && c.measureText(t).width > maxW) { lines.push(cur); cur = w; } else cur = t;
+    }
+    if (cur) lines.push(cur);
+  }
+  return lines;
+}
+function setSpacing(c, px) { if ("letterSpacing" in c) c.letterSpacing = px + "px"; }
+
+function draw() {
+  [W, H] = slots[0].m && isVid(slots[0].m) ? FORMATS.st : FORMATS.fb;
+  if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
+  const c = ctx, k = W / 1080;
+  c.fillStyle = "#000"; c.fillRect(0, 0, W, H);
+
+  for (const i of activeSlots()) {
+    const sl = slots[i], b = slotBox(i);
+    c.save(); c.beginPath(); c.rect(b.x, b.y, b.w, b.h); c.clip();
+    if (sl.m && mw(sl.m)) { const p = placement(sl, b); c.drawImage(sl.m, p.x, p.y, p.w, p.h); }
+    else {
+      c.fillStyle = i ? "#1b1f24" : "#2a2f36"; c.fillRect(b.x, b.y, b.w, b.h);
+      c.fillStyle = "#8a9099"; c.font = `700 ${34 * k}px Montserrat`; c.textAlign = "center"; c.textBaseline = "middle";
+      c.fillText(S.layout === "split" ? (i ? "Glisse la photo / vidéo du BAS" : "Glisse la photo / vidéo du HAUT") : "Glisse une photo ou une vidéo",
+        W / 2, b.y + b.h / 2);
+      c.textAlign = "left"; c.textBaseline = "alphabetic";
+    }
+    c.restore();
+  }
+
+  if (person.img) { const r = personRect(); c.drawImage(person.img, r.x, r.y, r.w, r.h); }
+
+  // nom en haut à droite
+  const brand = String(S.brand || "").trim();
+  if (brand) {
+    const size = 96 * k * (S.brandScale || 1);
+    c.save(); c.font = `900 ${size}px Inter`; setSpacing(c, -size * 0.045);
+    c.textAlign = "right"; c.textBaseline = "alphabetic";
+    c.shadowColor = "rgba(0,0,0,.55)"; c.shadowBlur = 22 * k; c.shadowOffsetY = 3 * k;
+    c.fillStyle = S.brandColor; c.fillText(brand, W - 76 * k, 60 * k + size * 0.78);
+    c.restore();
+  }
+
+  // titre en bandeaux + étiquette
+  const size = 74 * k * (S.titleScale || 1), lh = size * 1.12, padX = size * 0.2;
+  c.save(); c.font = `800 ${size}px Inter`; setSpacing(c, -size * 0.03);
+  const lines = wrap(c, S.title, W - 140 * k - 2 * padX);
+  const bottomY = H * S.titlePos, topY = bottomY - lines.length * lh;
+  c.textAlign = "center"; c.textBaseline = "middle";
+  lines.forEach((l, i) => {
+    const w = c.measureText(l).width + 2 * padX, y = topY + i * lh;
+    c.fillStyle = S.boxColor; c.fillRect(W / 2 - w / 2, y, w, lh + 1);
+    c.fillStyle = S.textColor; c.fillText(l, W / 2, y + lh / 2 + size * 0.04);
+  });
+  const tag = String(S.tag || "").trim();
+  if (tag) {
+    const ts = size * 0.5; c.font = `700 ${ts}px Inter`; setSpacing(c, -ts * 0.02);
+    const tw = c.measureText(tag).width + ts * 0.5, th = ts * 1.35, ty = topY - th - 16 * k;
+    c.fillStyle = S.boxColor; c.fillRect(W / 2 - tw / 2, ty, tw, th);
+    c.fillStyle = S.textColor; c.fillText(tag, W / 2, ty + th / 2 + ts * 0.04);
+  }
+  c.restore();
+}
+
+/* ---------- boucle d'affichage (les vidéos bougent) ---------- */
+let dirty = true;
+(function loop() {
+  if (dirty || slots.some((s) => s.m && isVid(s.m))) { draw(); dirty = false; }
+  requestAnimationFrame(loop);
+})();
+const redraw = () => { dirty = true; };
+
+/* ---------- formulaire ---------- */
+const mainVideo = () => activeSlots().map((i) => slots[i].m).find((m) => m && isVid(m)) || null;
+function syncForm() {
+  document.querySelectorAll("[data-k]").forEach((el) => { el.value = S[el.dataset.k]; });
+  $("tsVal").textContent = Math.round(S.titleScale * 100) + " %";
+  $("bsVal").textContent = Math.round(S.brandScale * 100) + " %";
+  $("tpVal").textContent = Math.round(S.titlePos * 100) + " %";
+  for (const i of [0]) {
+    $("zoom" + i).value = slots[i].z; $("zVal" + i).textContent = Math.round(slots[i].z * 100) + " %";
+    $("zoom" + i).disabled = !slots[i].m;
+  }
+  $("pScale").value = person.s; $("psVal").textContent = Math.round(person.s * 100) + " %";
+  $("pScale").disabled = !person.img; $("btnPersonClear").disabled = !person.img; $("btnCut").disabled = !person.blob;
+  const v = mainVideo();
+  $("btnMp4").disabled = !v || !!recording;
+  $("vidInfo").textContent = v ? `Vidéo : ${v.duration.toFixed(1)} s. L'export se fait en temps réel (garde cet onglet ouvert au premier plan).`
+    : "Ajoute une vidéo pour pouvoir exporter en MP4.";
+  $("sizeVal").textContent = `${W} × ${H}`;
+}
+document.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => {
+  S[el.dataset.k] = el.type === "range" ? +el.value : el.value; save(); redraw(); draw(); syncForm();
+}));
+document.querySelectorAll("[data-brand]").forEach((b) => b.onclick = () => { S.brand = b.dataset.brand; save(); syncForm(); redraw(); });
+document.querySelectorAll("[data-tag]").forEach((b) => b.onclick = () => { S.tag = b.dataset.tag; save(); syncForm(); redraw(); });
+for (const i of [0]) $("zoom" + i).oninput = () => { slots[i].z = +$("zoom" + i).value; syncForm(); redraw(); };
+$("pScale").oninput = () => { person.s = +$("pScale").value; syncForm(); redraw(); };
+
+$("btnReset").onclick = () => {
+  S = { ...DEFAULT }; person.s = 1.2; person.x = 0.5; person.y = 0.62; save(); syncForm(); redraw();
+};
+
+/* ---------- médias ---------- */
+function setMedia(i, file) {
+  if (!file) return;
+  const url = URL.createObjectURL(file), sl = slots[i];
+  if (sl.m && isVid(sl.m)) sl.m.pause();
+  const done = (m) => { sl.m = m; sl.z = 1; sl.cx = 0.5; sl.cy = 0.5; syncForm(); redraw(); };
+  if (file.type.startsWith("video/")) {
+    const v = document.createElement("video");
+    v.muted = true; v.loop = true; v.playsInline = true; v.preload = "auto"; v.src = url;
+    v.onloadeddata = () => { done(v); v.play().catch(() => {}); };
+    v.onerror = () => alert("Cette vidéo ne peut pas être lue par le navigateur (essaie un MP4).");
+  } else if (file.type.startsWith("image/")) {
+    const im = new Image(); im.onload = () => done(im); im.src = url;
+  }
+}
+let pickSlot = 0;
+document.querySelectorAll("[data-pick]").forEach((b) => b.onclick = () => { pickSlot = +b.dataset.pick; $("mediaFile").click(); });
+document.querySelectorAll("[data-clear]").forEach((b) => b.onclick = () => {
+  const sl = slots[+b.dataset.clear]; if (sl.m && isVid(sl.m)) sl.m.pause(); sl.m = null; syncForm(); redraw();
+});
+$("mediaFile").onchange = (e) => { setMedia(pickSlot, e.target.files[0]); e.target.value = ""; };
+
+const toCanvas = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * W / r.width, (e.clientY - r.top) * H / r.height]; };
+const slotAt = (y) => (S.layout === "split" && y > H * S.split ? 1 : 0);
+const mediaFile = (dt) => [...(dt?.files || [])].find((f) => /^(image|video)\//.test(f.type));
+cv.addEventListener("dragover", (e) => { e.preventDefault(); cv.classList.add("over"); });
+cv.addEventListener("dragleave", () => cv.classList.remove("over"));
+cv.addEventListener("drop", (e) => {
+  e.preventDefault(); e.stopPropagation(); cv.classList.remove("over");
+  setMedia(slotAt(toCanvas(e)[1]), mediaFile(e.dataTransfer));
+});
+document.body.addEventListener("dragover", (e) => e.preventDefault());
+document.body.addEventListener("drop", (e) => {
+  e.preventDefault();
+  const f = mediaFile(e.dataTransfer); if (!f) return;
+  setMedia(0, f);
+});
+
+/* ---------- personne devant + détourage ---------- */
+function setPerson(blob) {
+  const im = new Image();
+  im.onload = () => { person.img = im; syncForm(); redraw(); };
+  im.src = URL.createObjectURL(blob);
+}
+$("btnPerson").onclick = () => $("personFile").click();
+$("personFile").onchange = (e) => {
+  const f = e.target.files[0]; e.target.value = ""; if (!f) return;
+  person.blob = f; $("cutStatus").textContent = ""; setPerson(f);
+};
+$("btnPersonClear").onclick = () => { person.img = null; person.blob = null; $("cutStatus").textContent = ""; syncForm(); redraw(); };
+$("btnCut").onclick = async () => {
+  const st = $("cutStatus"), btn = $("btnCut"); btn.disabled = true; st.textContent = "Chargement du détoureur…";
+  try {
+    bgr ||= await import(BGR_URL);
+    const removeBackground = bgr.removeBackground || bgr.default;
+    const out = await removeBackground(person.blob, {
+      output: { format: "image/png" },
+      progress: (key, cur, total) => { if (total) st.textContent = `Téléchargement du modèle IA… ${Math.round((cur / total) * 100)} % (une seule fois)`; },
+    });
+    setPerson(out); st.textContent = "✂️ Personne détourée.";
+  } catch (e) {
+    console.error(e);
+    st.textContent = "❌ Le détourage a échoué. Détoure la photo sur remove.bg et importe le PNG.";
+  }
+  btn.disabled = false;
+};
+
+/* ---------- glisser pour recadrer / déplacer la personne ---------- */
+let drag = null;
+function targetAt(x, y) {
+  if (person.img) { const r = personRect(); if (x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h) return "p"; }
+  const i = slotAt(y); return slots[i].m ? i : null;
+}
+cv.addEventListener("pointerdown", (e) => {
+  const [x, y] = toCanvas(e), t = targetAt(x, y);
+  if (t === null) return;
+  cv.setPointerCapture(e.pointerId);
+  drag = { t, x, y, a: t === "p" ? person.x : slots[t].cx, b: t === "p" ? person.y : slots[t].cy };
+});
+cv.addEventListener("pointermove", (e) => {
+  const [x, y] = toCanvas(e);
+  if (!drag) { const t = targetAt(x, y); cv.style.cursor = t === null ? "default" : "grab"; return; }
+  if (drag.t === "p") { person.x = drag.a + (x - drag.x) / W; person.y = drag.b + (y - drag.y) / H; }
+  else {
+    const sl = slots[drag.t], p = placement(sl, slotBox(drag.t));
+    sl.cx = drag.a - (x - drag.x) / p.w; sl.cy = drag.b - (y - drag.y) / p.h;
+  }
+  redraw();
+});
+const up = () => { drag = null; };
+cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", up);
+cv.addEventListener("wheel", (e) => {
+  const [x, y] = toCanvas(e), t = targetAt(x, y); if (t === null) return;
+  e.preventDefault(); const f = e.deltaY < 0 ? 1.05 : 0.95;
+  if (t === "p") person.s = Math.min(1.2, Math.max(0.2, person.s * f));
+  else slots[t].z = Math.min(4, Math.max(1, slots[t].z * f));
+  syncForm(); redraw();
+}, { passive: false });
+
+/* ---------- export image ---------- */
+const slug = () => String(S.title || "post").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+  .replace(/[^a-z0-9]+/g, "-").slice(0, 40).replace(/^-+|-+$/g, "") || "post";
+function download(blob, name) {
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+function exportImg(type, ext) { draw(); cv.toBlob((b) => download(b, `post-${slug()}-${W}x${H}.${ext}`), type, 0.93); }
+$("btnPng").onclick = () => exportImg("image/png", "png");
+$("btnJpg").onclick = () => exportImg("image/jpeg", "jpg");
+
+/* ---------- export vidéo MP4 (enregistrement de l'aperçu en temps réel) ---------- */
+function pickMime() {
+  if (!window.MediaRecorder) return null;
+  // avc1 obligatoire : QuickTime / iPhone ne lisent pas l'avc3
+  const list = ["video/mp4;codecs=avc1.640028,mp4a.40.2", "video/mp4;codecs=avc1.42E01E,mp4a.40.2", "video/mp4;codecs=avc1",
+    "video/mp4", "video/webm;codecs=vp9,opus", "video/webm"];
+  return list.find((t) => MediaRecorder.isTypeSupported(t)) || null;
+}
+const seek = (v, t) => new Promise((res) => {
+  if (Math.abs(v.currentTime - t) < 0.01) return res();
+  v.addEventListener("seeked", res, { once: true }); v.currentTime = t;
+});
+let audio = null; // { actx, dest, src, el }
+$("btnMp4").onclick = async () => {
+  const v = mainVideo(); if (!v) return;
+  const mime = pickMime();
+  if (!mime || !cv.captureStream) { alert("Ton navigateur ne sait pas enregistrer de vidéo. Utilise Chrome, Edge ou Safari à jour."); return; }
+  const start = Math.max(0, +$("tStart").value || 0);
+  const endIn = +$("tEnd").value || 0, end = endIn > start ? Math.min(endIn, v.duration) : v.duration;
+  if (!(end > start)) { alert("Le début doit être avant la fin de la vidéo."); return; }
+
+  const tracks = [...cv.captureStream(30).getVideoTracks()];
+  if ($("withSound").checked) {
+    try {
+      if (!audio || audio.el !== v) {
+        const actx = audio?.actx || new AudioContext();
+        const dest = audio?.dest || actx.createMediaStreamDestination();
+        if (!v._src) v._src = actx.createMediaElementSource(v);
+        v._src.connect(dest); audio = { actx, dest, el: v };
+      }
+      await audio.actx.resume();
+      tracks.push(...audio.dest.stream.getAudioTracks());
+    } catch (e) { console.warn("son indisponible", e); }
+  }
+
+  const vids = slots.map((s) => s.m).filter((m) => m && isVid(m));
+  vids.forEach((m) => m.pause());
+  v.loop = false; v.muted = !$("withSound").checked;
+  await seek(v, start);
+  for (const m of vids) if (m !== v) await seek(m, 0);
+
+  const chunks = [];
+  const rec = new MediaRecorder(new MediaStream(tracks), { mimeType: mime, videoBitsPerSecond: 10_000_000 });
+  rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+  recording = rec; syncForm();
+  $("recBox").hidden = false; $("recProg").value = 0;
+  const ext = mime.includes("mp4") ? "mp4" : "webm";
+  $("recStatus").textContent = "🔴 Enregistrement en cours… garde cet onglet ouvert.";
+  const finish = () => { if (rec.state === "recording") rec.stop(); };
+  rec.onstop = () => {
+    clearInterval(tick); v.loop = true; v.muted = true; vids.forEach((m) => m.play().catch(() => {}));
+    recording = null; syncForm();
+    const blob = new Blob(chunks, { type: mime.split(";")[0] });
+    download(blob, `post-${slug()}-${W}x${H}.${ext}`);
+    $("recStatus").textContent = ext === "mp4" ? "✅ Vidéo MP4 téléchargée."
+      : "✅ Vidéo téléchargée en WEBM (ton navigateur ne sait pas faire le MP4 : mets Chrome à jour ou utilise Safari).";
+    $("recProg").value = 1;
+  };
+  $("btnStop").onclick = finish;
+  v.onended = finish;
+  const tick = setInterval(() => {
+    $("recProg").value = Math.min(1, (v.currentTime - start) / (end - start));
+    if (v.currentTime >= end - 0.03) finish();
+  }, 50);
+  draw(); rec.start(250);
+  await Promise.all(vids.map((m) => m.play().catch(() => {})));
+};
+
+syncForm(); redraw();
+Promise.all(["900 60px Inter", "800 60px Inter", "700 30px Inter", "700 30px Montserrat"].map((f) => document.fonts.load(f)))
+  .catch(() => {}).then(redraw);
+</script>
+</body>
+</html>
