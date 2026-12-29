@@ -72,12 +72,16 @@
       <h3>Photo / vidéo</h3>
       <div class="inline">
         <button class="btn" data-pick="0">📁 Photo ou vidéo</button>
+        <button class="btn" id="btnPaste">📋 Coller</button>
         <button class="btn" data-clear="0">Retirer</button>
       </div>
       <label>Zoom (<span id="zVal0"></span>)</label>
       <input type="range" min="1" max="4" step="0.01" id="zoom0" />
+      <label>Assombrir l'image (<span id="dkVal"></span>)</label>
+      <input type="range" min="0" max="0.8" step="0.01" data-k="darken" />
       <input type="file" id="mediaFile" accept="image/*,video/*" hidden />
-      <p class="note">Tu peux aussi glisser une photo ou une vidéo directement sur l'aperçu.<br />
+      <p class="note">Tu peux aussi glisser une photo ou une vidéo directement sur l'aperçu,
+        ou coller une image copiée avec Cmd+V / Ctrl+V.<br />
         Pour recadrer : fais glisser l'image dans l'aperçu ; molette = zoom.</p>
     </div>
 
@@ -85,6 +89,7 @@
       <h2>2. Personne devant (optionnel)</h2>
       <div class="inline">
         <button class="btn" id="btnPerson">🧍 Ajouter une photo</button>
+        <button class="btn" id="btnPastePerson">📋 Coller</button>
         <button class="btn" id="btnCut" disabled>✂️ Détourer (IA)</button>
         <button class="btn" id="btnPersonClear" disabled>Retirer</button>
       </div>
@@ -122,6 +127,8 @@
       <input type="range" min="0.5" max="1.5" step="0.05" data-k="titleScale" />
       <label>Hauteur du titre (<span id="tpVal"></span>)</label>
       <input type="range" min="0.3" max="0.97" step="0.01" data-k="titlePos" />
+      <label>Ombre des bandeaux (<span id="shVal"></span>)</label>
+      <input type="range" min="0" max="1" step="0.05" data-k="boxShadow" />
       <div class="colors">
         <label><input type="color" data-k="boxColor" /> Bandeaux</label>
         <label><input type="color" data-k="textColor" /> Texte du titre</label>
@@ -165,7 +172,7 @@ const DEFAULT = {
   format: "sq", layout: "full", split: 0.5,
   brand: "MVP INFO", brandScale: 0.55, brandColor: "#ffffff",
   tag: "Côte d’Ivoire 🇨🇮", title: "Écris ici ton titre, il passe à la ligne tout seul.",
-  titleScale: 1, titlePos: 0.9, boxColor: "#ffffff", textColor: "#000000", lineColor: "#ffffff",
+  titleScale: 1, titlePos: 0.9, darken: 0, boxShadow: 0.5, boxColor: "#ffffff", textColor: "#000000", lineColor: "#ffffff",
 };
 const $ = (id) => document.getElementById(id);
 const cv = $("cv"), ctx = cv.getContext("2d");
@@ -234,6 +241,8 @@ function draw() {
     c.restore();
   }
 
+  if (S.darken > 0) { c.fillStyle = `rgba(0,0,0,${S.darken})`; c.fillRect(0, 0, W, H); }
+
   if (person.img) { const r = personRect(); c.drawImage(person.img, r.x, r.y, r.w, r.h); }
 
   // nom en haut à droite
@@ -253,18 +262,28 @@ function draw() {
   const lines = wrap(c, S.title, W - 140 * k - 2 * padX);
   const bottomY = H * S.titlePos, topY = bottomY - lines.length * lh;
   c.textAlign = "center"; c.textBaseline = "middle";
-  lines.forEach((l, i) => {
-    const w = c.measureText(l).width + 2 * padX, y = topY + i * lh;
-    c.fillStyle = S.boxColor; c.fillRect(W / 2 - w / 2, y, w, lh + 1);
-    c.fillStyle = S.textColor; c.fillText(l, W / 2, y + lh / 2 + size * 0.04);
+  // on mesure tout d'abord : bandeaux du titre + étiquette
+  const boxes = lines.map((l, i) => {
+    const w = c.measureText(l).width + 2 * padX;
+    return { x: W / 2 - w / 2, y: topY + i * lh, w, h: lh + 1, text: l, font: c.font, ty: topY + i * lh + lh / 2 + size * 0.04 };
   });
   const tag = String(S.tag || "").trim();
   if (tag) {
-    const ts = size * 0.5; c.font = `700 ${ts}px Inter`; setSpacing(c, -ts * 0.02);
+    const ts = size * 0.5; c.font = `700 ${ts}px Inter`;
     const tw = c.measureText(tag).width + ts * 0.5, th = ts * 1.35, ty = topY - th - 16 * k;
-    c.fillStyle = S.boxColor; c.fillRect(W / 2 - tw / 2, ty, tw, th);
-    c.fillStyle = S.textColor; c.fillText(tag, W / 2, ty + th / 2 + ts * 0.04);
+    boxes.push({ x: W / 2 - tw / 2, y: ty, w: tw, h: th, text: tag, font: c.font, ty: ty + th / 2 + ts * 0.04, sp: -ts * 0.02 });
   }
+  // 1) ombre sous les bandeaux, 2) bandeaux par-dessus (l'ombre ne déborde pas d'une ligne sur l'autre), 3) texte
+  if (S.boxShadow > 0) {
+    c.save(); c.fillStyle = S.boxColor;
+    c.shadowColor = `rgba(0,0,0,${Math.min(1, S.boxShadow * 0.9)})`;
+    c.shadowBlur = 40 * k * S.boxShadow; c.shadowOffsetY = 10 * k * S.boxShadow;
+    boxes.forEach((b) => c.fillRect(b.x, b.y, b.w, b.h));
+    c.restore();
+  }
+  c.fillStyle = S.boxColor; boxes.forEach((b) => c.fillRect(b.x, b.y, b.w, b.h));
+  c.fillStyle = S.textColor;
+  boxes.forEach((b) => { c.font = b.font; setSpacing(c, b.sp ?? -size * 0.03); c.fillText(b.text, W / 2, b.ty); });
   c.restore();
 }
 
@@ -282,6 +301,8 @@ function syncForm() {
   document.querySelectorAll("[data-k]").forEach((el) => { el.value = S[el.dataset.k]; });
   $("tsVal").textContent = Math.round(S.titleScale * 100) + " %";
   $("bsVal").textContent = Math.round(S.brandScale * 100) + " %";
+  $("shVal").textContent = Math.round((S.boxShadow || 0) * 100) + " %";
+  $("dkVal").textContent = Math.round((S.darken || 0) * 100) + " %";
   $("tpVal").textContent = Math.round(S.titlePos * 100) + " %";
   for (const i of [0]) {
     $("zoom" + i).value = slots[i].z; $("zVal" + i).textContent = Math.round(slots[i].z * 100) + " %";
@@ -345,6 +366,28 @@ document.body.addEventListener("drop", (e) => {
   setMedia(0, f);
 });
 
+/* ---------- coller une image copiée ---------- */
+// Cmd+V / Ctrl+V n'importe où (sauf dans un champ texte) → image de fond
+document.addEventListener("paste", (e) => {
+  if (/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName)) return;
+  const f = mediaFile(e.clipboardData); if (!f) return;
+  e.preventDefault(); setMedia(0, f);
+});
+// Boutons « Coller » : lisent le presse-papiers (le navigateur peut demander l'autorisation)
+async function clipImage() {
+  try {
+    for (const item of await navigator.clipboard.read()) {
+      const t = item.types.find((x) => x.startsWith("image/"));
+      if (t) { const b = await item.getType(t); return new File([b], "colle." + t.split("/")[1], { type: t }); }
+    }
+    alert("Aucune image dans le presse-papiers. Copie d'abord une image (clic droit → Copier l'image).");
+  } catch (e) {
+    alert("Le navigateur bloque l'accès au presse-papiers. Clique sur l'aperçu puis fais Cmd+V (ou Ctrl+V).");
+  }
+  return null;
+}
+$("btnPaste").onclick = async () => { const f = await clipImage(); if (f) setMedia(0, f); };
+
 /* ---------- personne devant + détourage ---------- */
 function setPerson(blob) {
   const im = new Image();
@@ -352,6 +395,10 @@ function setPerson(blob) {
   im.src = URL.createObjectURL(blob);
 }
 $("btnPerson").onclick = () => $("personFile").click();
+$("btnPastePerson").onclick = async () => {
+  const f = await clipImage(); if (!f) return;
+  person.blob = f; $("cutStatus").textContent = ""; setPerson(f);
+};
 $("personFile").onchange = (e) => {
   const f = e.target.files[0]; e.target.value = ""; if (!f) return;
   person.blob = f; $("cutStatus").textContent = ""; setPerson(f);
