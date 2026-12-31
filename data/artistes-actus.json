@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-30T23:43+00:00",
+ "genere": "2026-12-31T06:41+00:00",
  "fenetre_heures": 72,
  "erreurs": [],
  "artistes": {
@@ -42,7 +42,7 @@
    },
    {
     "titre": "Côte d'Ivoire : Prétendues poursuites judiciaires de l'ex Ministre Nabo Clément contre l'artiste HIMRA, mise au point",
-    "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdWdzNnEwNDRrUGxBQW14Ym1TelRxeGNFeW1SaGIyZFFRNms5dm5KVDlfZUZMeENFdjEzVnBPaE9wenZ6cDNobEw0RV9DVkdjYkhKdlBYdXVTbXBaamRfX09BNVVzaVFUXzFKanl0cl9CZlV3d3MwS0IweEZQTXRUNWFCb0R6TGVxYVc1RFk2TDROOF9kMW9tRU13d2F2TmFOUjItdmxkbzhGOXFWNFRUbEFsN3hhd3BBRWNhc3N4Q1VyVFduUGxWdlNYVC1Ea0ZsZ1hHdkRDN1BsMVRUS0xETkwxN2dNVzJkUHRRZDViNEVNWi10TDk2YlotbF9VYk55dFlEbnV5SDlQSWdRb3Y5Wk5hTkpTVXdjWE9ON19aNXE?oc=5",
+    "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQM1ctLWRab2FUUHFnZzNEeFd1ZXBtcUdHbGE0blJjV25BdHVoVDk5UEd1RXZHNmZPTmVuWWdVdkRhSUMtalA1aXNhSHV6b25vTF9FMTRJSktSbFpRSkpUeTBDZWNXSE9KT1ptdC1ObVhLeTdyWlVnUGtENkFkbUxrSU9HaktrNzJ1SDRCV2lXYndMSzBTeHp0cWNpaFJURjBXMkRxSkE4WmdnRkF5YXB1N3F0MlY0b2JxMHBrclFOa0pIX2p1LWZEOXhqWjQzSmE1dGI0QkdnRE1EZlpoZUw0MUY5ZGV4VGpGcXRDeEFwMEtTTl9maXVPZU9IVWZjMkJoOUhNaXRtdTBqXzUzVm41dXFENA?oc=5",
     "source": "Koaci",
     "date": "2026-12-30T15:05+00:00"
    },
@@ -123,10 +123,10 @@
   ],
   "døpelym": [],
   "Philipayne": [],
+  "Josey": [],
   "Suspect 95": [],
   "Sindika": [],
   "Team Paiya": [],
-  "Dydy Yeman": [],
   "KS Bloom": [
    {
     "titre": "KS Bloom repousse l’annonce de son premier concert au Cameroun",
@@ -142,6 +142,7 @@
    }
   ],
   "Widgunz": [],
+  "Dydy Yeman": [],
   "Jeune Morty": [],
   "Magic System": [
    {
@@ -176,12 +177,6 @@
   ],
   "Serge Beynaud": [
    {
-    "titre": "Serge Beynaud : vrai nom, débuts, tubes et prix du roi ivoirien",
-    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45a3JiXzgzQ29xeDJjZks1dmgtbmthemstZlQ1QnJ5ZWdCODhqUEFuQjBaU3pzZEdybVBJb08wcnFCTGtMVkNTOGhPbmRGQ2pDTnhBVDdqeGdYQWZkZURJSnRrNVp3VHc5d2xUWUtoWU0tZjlycm90VkNoQmIydw?oc=5",
-    "source": "Nil Mirum _ Buzz - Actualité - People",
-    "date": "2026-12-28T15:00+00:00"
-   },
-   {
     "titre": "Côte d’Ivoire-AIP/ Serge Beynaud fait vibrer les populations à un concert gratuit offert par le maire",
     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd0xPVTZPRVFYYUh4NkVKa2RvQS1TaWxZQWFpRWRSWkRsakRmT3FldVRaRW1yVmJaa3l1YXlwRmltUkRPWDhHUllLZ1FhY1p0eGJXc0dqcmtCOGpFZUtLeTZqMnVDM0VsWm1tc0Z2ZWJneTBvRTdPRXpFRnJ4U08xbkdnNmp0NlpYcndBT1RzT2dtNm1MU3Fqbkg4S2RJdmYzWExXRmg4SElFQjF6bDJHWU5RVGdCQnFDY1E0?oc=5",
     "source": "AIP - Agence Ivoirienne de Presse",
@@ -190,10 +185,15 @@
   ],
   "Kiff No Beat": [],
   "Bebi Philip": [],
-  "Josey": [],
   "Mix Premier": [],
   "Jeune Lion": [],
   "Meiway": [
+   {
+    "titre": "Bal des grands 2026 : Meiway, Saifond et Djelykaba Bintou réunis pour célébrer la Saint-Sylvestre",
+    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2pCRGJmZHAxOWlSaDIyUklCaS1EZDBRalRxRnhtSmRKemRSYnRTeEY5MzlpNk1SNUdjRFNjUUdOTllyZ1pKWm1fUWZqZHFqczR0cjVvbkx4ZUhCRmNhVGthZTBsZmUwbll1N2RQOHBnY2lpMmU2LUk2UFE0X1cxbzJNczlIVmJ6Q0VZQkxXX083NzRud2lSbmNaRnRWTUE1NHJ6RmNobGE5X2xkTm9BM2xTSDZRMHl0X1pheE9zNHl2c0JqTkZjVlRR?oc=5",
+    "source": "Guinee7.com",
+    "date": "2026-12-31T01:00+00:00"
+   },
    {
     "titre": "Saint-Sylvestre au Palm Camayenne : Meiway, Djelikaba Bintou et Saïfond à l’affiche du « Bal des Grands »",
     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcUZiVFVneFdzMUJTUmJSd1VFNUsxRjJNeVlTNllNUFhITkdON2dsalJQVld0TlBFTTR1ZTFZU2MzTlN2Zk40eUNDU3pMcjJSalgxMTBkcm1JOGhmZnE0TnY1ZHNYZTVYb0lmbWJQNjNrdjJKcW05RGRETDBZcmsxbGFRYWhMakczSzZsanlVc2hnMGVkdlFpY2UxbjNlV0EyUWNqUE4tRWhxYXhyajV6ZmpIQmJ0elhHTXZqWnFEOWVtcUFpWTRvdTF3?oc=5",
@@ -214,7 +214,7 @@
    },
    {
     "titre": "Bal des Grands, Acte 14 : Meiway, Djélikaba Bintou et Saïfond Baldé prêts à enflammer le Palm Camayenne pour un réveillon historique",
-    "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORnRQc1VyYkJLdXp0RmI5dmJLT0d3X3pXQTFLS05wSm5ELXI0d1VnWVFLYjNadEFPcHIwaGpDX0U2YXNSOU9hWGJQeG5sLTBualZkbUlJenlfZW1Nd0ltZ2hxZThFZHV6RElRRVVoVkN0TFBBdWdMand4SjFRUWs1enhua0F0VHBGOElacER5RHdKQV9TUVNkd2cteVNvbXlLdmdTeElWRmUwc1NvRU81OFRBeVdRcnF0aS1rMEY3V0l0Vmo4VWVyLW9Ya1JubVJWVjQ5TUNIXzJEOWI3NjgzTWJldVA5Qlo1enlYRl9YS3dGcjBoQXZkVjVPcG9QQdIB_gFBVV95cUxORnRQc1VyYkJLdXp0RmI5dmJLT0d3X3pXQTFLS05wSm5ELXI0d1VnWVFLYjNadEFPcHIwaGpDX0U2YXNSOU9hWGJQeG5sLTBualZkbUlJenlfZW1Nd0ltZ2hxZThFZHV6RElRRVVoVkN0TFBBdWdMand4SjFRUWs1enhua0F0VHBGOElacER5RHdKQV9TUVNkd2cteVNvbXlLdmdTeElWRmUwc1NvRU81OFRBeVdRcnF0aS1rMEY3V0l0Vmo4VWVyLW9Ya1JubVJWVjQ5TUNIXzJEOWI3NjgzTWJldVA5Qlo1enlYRl9YS3dGcjBoQXZkVjVPcG9QQQ?oc=5",
+    "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZklEaEVRZERBVm9TWnBOVTBKRFU0aUxFODVJRU5rSEVIMUR4Q3VlVUQxekVZX1k0emRsVWtQeGcxUURMWnBOUmNKNFZocXpMV0Z1a0I1M0hIMVRPQ2ZacU45a1JNaEVVRTg2TnJDazRCNmpqVU51Y2lCTVk4Z0dBb05iVEcxYktOSk5FZDM1NlE5ampWY3UzTXdBUnVrMXBrRkVNd3U2eW9Gb2Y5U0g0VkNEblhnM0tQX3ZBLW9rbkJ5MjFmcC1rZmNXMmI3bzl6VzNuc0o3S3BCY0pPSENJLUg2M1lkdDdYS0hUSGluczFlaTNCalHSAfYBQVVfeXFMUGZJRGhFUWREQVZvU1pwTlUwSkRVNGlMRTg1SUVOa0hFSDFEeEN1ZVVEMXpFWV9ZNHpkbFVrUHhnMVFETFpwTlJjSjRWaHF6TFdGdWtCNTNISDFUT0NmWnFOOWtSTWhFVUU4Nk5yQ2s0QjZqalVOdWNpQk1ZOGdHQW9OYlRHMWJLTkpORWQzNTZROWpqVmN1M013QVJ1azFwa0ZFTXd1NnlvRm9mOVNINFZDRG5YZzNLUF92QS1va25CeTIxZnAta2ZjVzJiN285elczbnNKN0twQmNKT0hDSS1INjNZZHQ3WEtIVEhpbnMxZWkzQmpR?oc=5",
     "source": "Guinéenews",
     "date": "2026-12-30T13:41+00:00"
    },
@@ -255,7 +255,14 @@
     "date": "2026-12-29T08:02+00:00"
    }
   ],
-  "Molare": [],
+  "Molare": [
+   {
+    "titre": "Affaire Sabine Dié : Molare, Adou Richard… Les raisons de son déferrement",
+    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOS1JRF9LWFVKVjBDdFFldUs0RXBsclVkUDlFS1VBM01mZzdRbDVaX0o1dGRkdno5VzlSV18tdUZIMmZwWjQxRHZHT092Z2JhUEExMDRZcnFZQXJ3SktlcHZUTVprZG9tUF9wM2UyNEQ5WEk1MnBmZXU2aGt6YUdiSFE0ZjVocnJZaXJQRGJlLWhkUlNfYUlB?oc=5",
+    "source": "afrik soir",
+    "date": "2026-12-28T12:38+00:00"
+   }
+  ],
   "Tam Sir": [
    {
     "titre": "Dot d’Indira Baboke : six motos, une centaine de poulets et une quinzaine de moutons, Tam Sir sort le grand jeu",
@@ -286,6 +293,12 @@
     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS21YWFNvRkRCUjE4YWk1cWlwdEprYlFEUEttckQ2YzluR1p3dDBZSXdKbm1zYXlXa2RtbGVzSmhFZ2wxZEpEenNDd01UOEE2aFNVUFlCVllXWkJjRTlZOFhfS2s0YU9KRnh3LVZYYnJ1c1FkRVpyaDJyelVHUm9RREpQbHZZV095andtOG1FWUU1VGdQUF9VYXBhSkFWWGtwRTVJTVJR?oc=5",
     "source": "Radio-Canada",
     "date": "2026-12-30T23:20+00:00"
+   },
+   {
+    "titre": "En Allemagne, un musée invite tout le monde à dessiner sur le sol : il s'agit d'une œuvre participative d'Ei Arakawa-Nash",
+    "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNN1JnRnhWZjFCVjBiWHlVa2xrMlhuS010a3c0b3ZKRFFNanl1d0ttb3VOWnVrN1ZfeVhuZ3p0N0dkTW1tV3U1eU16eFUybnlhNFVYYVV2VFgyZ3hmUW5fTTJVSmRua29YTzZLLURCbDlaR0dfRWpkSllqRVJjNTdsR3NoNnA5ZkZ2WmZOZFM5NFU3TGZBbkRjRXB0YUZYUW9TSm9ZaV9wa0dXMzNmZzlqOFQxT1VTR0ZENG1VZ21Vc2ZnLWhfT1VacUJNOXM5YTNCSHVwWFo3b3M2YjlRMEN6RzlXMFNUei1GVWlVclYzaHRJNEdldXc2TmtzU19rREVhb0JN?oc=5",
+    "source": "Finestre sull'Arte",
+    "date": "2026-12-30T19:32+00:00"
    },
    {
     "titre": "Match d’échelles à AEW Worlds End: Kevin Nash critique MJF",

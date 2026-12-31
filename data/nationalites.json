@@ -952,7 +952,7 @@
  "elyslime": {
   "nom": "elyslime!",
   "statut": null,
-  "verifie": "2026-12-22T02:42+00:00"
+  "verifie": "2026-12-31T06:41+00:00"
  },
  "eminem": {
   "nom": "Eminem",
@@ -1792,7 +1792,7 @@
  "kylliann tyga": {
   "nom": "KYLLIANN TYGA",
   "statut": null,
-  "verifie": "2026-12-16T17:23+00:00"
+  "verifie": "2026-12-31T06:41+00:00"
  },
  "l oiseau rare": {
   "nom": "L'Oiseau Rare",
@@ -2903,6 +2903,11 @@
   "nom": "S/o The L",
   "statut": null,
   "verifie": "2026-12-03T02:33+00:00"
+ },
+ "saamou": {
+  "nom": "Saamou",
+  "statut": "autre",
+  "verifie": "2026-12-31T06:41+00:00"
  },
  "sabai": {
   "nom": "Sabai",
