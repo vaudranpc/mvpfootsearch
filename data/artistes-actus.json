@@ -1,5 +1,5 @@
 {
- "genere": "2027-01-01T17:33+00:00",
+ "genere": "2027-01-01T23:49+00:00",
  "fenetre_heures": 72,
  "erreurs": [],
  "artistes": {
@@ -84,7 +84,7 @@
    },
    {
     "titre": "Côte d'Ivoire : Prétendues poursuites judiciaires de l'ex Ministre Nabo Clément contre l'artiste HIMRA, mise au point",
-    "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQM1ctLWRab2FUUHFnZzNEeFd1ZXBtcUdHbGE0blJjV25BdHVoVDk5UEd1RXZHNmZPTmVuWWdVdkRhSUMtalA1aXNhSHV6b25vTF9FMTRJSktSbFpRSkpUeTBDZWNXSE9KT1ptdC1ObVhLeTdyWlVnUGtENkFkbUxrSU9HaktrNzJ1SDRCV2lXYndMSzBTeHp0cWNpaFJURjBXMkRxSkE4WmdnRkF5YXB1N3F0MlY0b2JxMHBrclFOa0pIX2p1LWZEOXhqWjQzSmE1dGI0QkdnRE1EZlpoZUw0MUY5ZGV4VGpGcXRDeEFwMEtTTl9maXVPZU9IVWZjMkJoOUhNaXRtdTBqXzUzVm41dXFENA?oc=5",
+    "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdWdzNnEwNDRrUGxBQW14Ym1TelRxeGNFeW1SaGIyZFFRNms5dm5KVDlfZUZMeENFdjEzVnBPaE9wenZ6cDNobEw0RV9DVkdjYkhKdlBYdXVTbXBaamRfX09BNVVzaVFUXzFKanl0cl9CZlV3d3MwS0IweEZQTXRUNWFCb0R6TGVxYVc1RFk2TDROOF9kMW9tRU13d2F2TmFOUjItdmxkbzhGOXFWNFRUbEFsN3hhd3BBRWNhc3N4Q1VyVFduUGxWdlNYVC1Ea0ZsZ1hHdkRDN1BsMVRUS0xETkwxN2dNVzJkUHRRZDViNEVNWi10TDk2YlotbF9VYk55dFlEbnV5SDlQSWdRb3Y5Wk5hTkpTVXdjWE9ON19aNXE?oc=5",
     "source": "Koaci",
     "date": "2026-12-30T15:05+00:00"
    },
@@ -97,6 +97,12 @@
   ],
   "Didi B": [
    {
+    "titre": "Nomeledje Diby présente ses excuses à Didi B et Sindika",
+    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbDhyTExFYWNtWS1DYW1rM2Nia1k3QkZXQVRDaFZzYnRTMExvSkpldUNRVXluRlhrVDEwQU4zc3JoYXQzSThNNFo4RUE2RHIzZ3pXem1nXzRjXzRFUFRyN0VoTjFfZFY1MGVlX2JkU01XY1VtVGlub2VtTzZwVlhvVmNwRUt6VVN5YUZDNElBWVFKZXk3eFE?oc=5",
+    "source": "Lavenir.ci",
+    "date": "2027-01-01T19:34+00:00"
+   },
+   {
     "titre": "Nomeledje Diby après les critiques des fans de Didi B : « L’une de mes missions est d’apporter ma contribution à mon pays »",
     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdXZZc2lSRjVpRmZPR2p5Nl9sSFRNZWxmelhQRFdEc2p1bFkwR0lWYzVFM1VhUVhJSUdONUxTd3VKQkdNbXN2aEtoNmpFQWpuVWpjQWpQdjVlRmZURGFGN05UaTJtUVlIc3dMeFU4c0xXNW1GaWJoLUFIWndFSm85QU1PZ2thSUMtbkEtQ0lhYzAxRU5zMmlaZHRZN2NpS1V0TkpFNVZBd0NTcWVKVVd5ZU5jTWJYZWxsVTNzNmYyRXd4eWxvYVB0eFNYb244c1BkWkNQSTBLc0N6cGxqVTQ1WDQxNEtvdw?oc=5",
     "source": "Lavenir.ci",
@@ -106,7 +112,14 @@
   "døpelym": [],
   "Philipayne": [],
   "Suspect 95": [],
-  "Sindika": [],
+  "Sindika": [
+   {
+    "titre": "Nomeledje Diby présente ses excuses à Didi B et Sindika",
+    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbDhyTExFYWNtWS1DYW1rM2Nia1k3QkZXQVRDaFZzYnRTMExvSkpldUNRVXluRlhrVDEwQU4zc3JoYXQzSThNNFo4RUE2RHIzZ3pXem1nXzRjXzRFUFRyN0VoTjFfZFY1MGVlX2JkU01XY1VtVGlub2VtTzZwVlhvVmNwRUt6VVN5YUZDNElBWVFKZXk3eFE?oc=5",
+    "source": "Lavenir.ci",
+    "date": "2027-01-01T19:34+00:00"
+   }
+  ],
   "Team Paiya": [],
   "Josey": [],
   "KS Bloom": [
@@ -118,11 +131,11 @@
    }
   ],
   "Espoir 2000": [],
-  "Jeune Morty": [],
   "Widgunz": [],
+  "Jeune Morty": [],
   "Magic System": [
    {
-    "titre": "Céline Dion, Oasis, Bruno Mars, Magic System : les concerts pour lesquels il faut réserver son billet en 2027",
+    "titre": "Céline Dion, Oasis, Bruno Mars, Magic System… Les concerts pour lesquels il faut réserver son billet en 2027",
     "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcFpraVRlOWZpQTlHNmtIMnFPOVRDbURONGQzZ3ZHRXB6TmF4cUlIWVdMR1h1Q3FHc1RQUk5semthNHk5bzhiWXk1YjRSLXl6SGd2ZTItdlBqcEYzbDhaNzVEMFNsMGpLNlNsVjZGa1FGQXRIVko1dVZ5Mzh1MHNOTjlSa0pYZGlseUZEMTBuZzZmVDc5a2JubW9hMnlpY3VUZXlPRVVqTmVuVnJjazUwT3dQbUZGalNfYkhRN2lWN2pNeHl6WEtjY19mVzc3MERaRjRYZzJxV1hNb2xJSlE?oc=5",
     "source": "Le Figaro",
     "date": "2027-01-01T08:00+00:00"
@@ -152,14 +165,7 @@
     "date": "2026-12-30T14:29+00:00"
    }
   ],
-  "Alpha Blondy": [
-   {
-    "titre": "Alpha Blondy : vrai nom, âge, Cocody Rock et carrière du reggae",
-    "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TdllCYjdIUDFUdUFxWDFRbUlwLUkwVWlURUhNNGR5X3p4MlpFRGhMU0F2aFFVdXA0bkUwVGFhQ3ZINjUxeGFQZ0Vyb0Q1U2tPd0xJOXkxUHpwVkZkR2FBV3NXZ1hPNGVoWkgxTlJ3blVzTDEybmZiYkY0R0c?oc=5",
-    "source": "Nil Mirum _ Buzz - Actualité - People",
-    "date": "2026-12-29T21:24+00:00"
-   }
-  ],
+  "Alpha Blondy": [],
   "Tiken Jah Fakoly": [],
   "DJ Arafat": [],
   "Serge Beynaud": [],
@@ -237,12 +243,6 @@
     "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2JCT01yaFRmQVVlNHI2UkhzbXRxNWQzc093TkFjeWk0bDZzN2JwcDB6bzZyX29CcWRGaVI5d0pSeWRqX3ZZY2ZrekpLcFRIb19xV0E2Vl9jLW1iNmVsSTdZaWhmbXYtVUp4eXEzWHg3RGE0elhhZjlwcWxjQXFBb1VRR3FsZ3poMm9Lcy12d3VPQQ?oc=5",
     "source": "Lutte.Quebec",
     "date": "2026-12-30T14:35+00:00"
-   },
-   {
-    "titre": "Sabrina Apitz-Grossman et Kevin Nash veulent faire appel",
-    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSFYyMjEzcWpTbXMwR3JtTE9Nd21BYThtcmFkc3JVeVJVZkpvRWQzRWdZemVsaTZERlRMczNVeEQ1RTRFdUE1RmZOYXNsUkNNWUhCRlAtNGphVnk3VDV0M3NlWFB6QlRhRmt2eWV0STM2TmFJOVhieHotN3NJbUU1RXYtRzhSNGlOQXRERHpkVmhjci04d0wwQUVjdnp6RlNsSWJ3TnF3?oc=5",
-    "source": "Radio-Canada",
-    "date": "2026-12-29T23:26+00:00"
    }
   ],
   "Monique Séka": [],
