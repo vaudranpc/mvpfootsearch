@@ -1,9 +1,21 @@
 {
- "genere": "2027-01-01T07:08+00:00",
+ "genere": "2027-01-01T17:33+00:00",
  "fenetre_heures": 72,
  "erreurs": [],
  "artistes": {
   "Himra": [
+   {
+    "titre": "Concerts de Fally Ipupa et Himra : le Burida estime les recettes à 6 milliards FCFA",
+    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc2hqU3Jscy12QUFWRDN5VTZ2enlaSDQ2T3Jic3FxZS1KbTJ5VkotTmVHdlBSZURWUEtRYTB3WEFjcXpUS0tKc1daeFN4TUsyOV80QXg1bkJXUVFlRW0wdFBzOW8wTDRTdldZaDVIWGlfNFo5Tm1ySEVjenhXNXRkTTlfRWdfTllCZXk1dXpqbm4yLVRReEl1cFFuQmhZVlpUN0h5Z1NrdkNyOUZoaVpVNUloS09qWTVqay1wMWF3?oc=5",
+    "source": "La Nouvelle Tribune",
+    "date": "2027-01-01T16:27+00:00"
+   },
+   {
+    "titre": "🇨🇮 Fally Ipupa, Himra : pourquoi le BURIDA réclame-t-il autant d’argent ?",
+    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2RaV0ltbFZkWXZmNHRONzRFS0gyX3lGY1ZpNGRYUTh1WUVDRDRXVEVvbDB5RnJzcnhjaTEzNXRLdl9xblNNU1VrNmRkbEl6SHFPMTNWMzNMWldTUGlvQnZ0c0h4SFZYYmJBeWNXa19aTUFQTjRWLWpYNDRKeUhsd1BENTE4N0NlT2xhVW84U1UwX2NWQ1N5cmF4d19UUm9PVENpT1JjR2kzZkxUUE12RHBWRW9xQjNpTVB3?oc=5",
+    "source": "Brut",
+    "date": "2027-01-01T09:26+00:00"
+   },
    {
     "titre": "Himra : Nabo Clément dément toute intention de porter plainte",
     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqeGNBbGJUaTlLV2MyeWw4LUd2bUdabTBmSmxGdFFlRm5yWkpWZFd4aGc0UUlCMm1wWFc4WjlPY0RlRFhpMEdSVU9SUi0zb3V1dk9DY1ZvRmxCYWstNHhCU2FQcWhDNkhoRHZyRS1lb1RkZWdHdmc?oc=5",
@@ -81,18 +93,6 @@
     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVS1ZbFBzM3lyWUZBY2JxQmJmYjE1U25HendYdm5qVlI0UVRld1ZpSlNHQXlmZlJCTkdqNTJFdmk0QVlGWU5fMWgyRXl5UWNzRUw4SXVaSHRyeEhHMjVGcG9ma25XZkh0eHRvZ196d3prTXE3SDFaSTVmdlRqWThmWDRXNUhudS15amJaZFVLVkxIc1g2SVVfOTFfNzEybHBGaW9xay1Ta3c1OUxaOVFfLWtFSlFzQUpZS05uVEttWFk5V1FaTFNSbVRmMFVIQU0?oc=5",
     "source": "Connectionivoirienne",
     "date": "2026-12-30T14:04+00:00"
-   },
-   {
-    "titre": "Le sénateur Nabo Clément ferme : \"Je réaffirme sans aucune ambiguïté que je n'ai déposé aucune plainte contre l'artiste Himra\"",
-    "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQllPQUdJUHBJUWFLZGRfbnNXWW0wZzF5T1otRDZWZ3E5THc2ZVJOSFc5V3EwcGtDcWNNWVVLR1JHY2kySGx0dlhRQWEyeGFFSlRDeWgxN2JTLVR2ckpweDRmM3RsRTZlU1AzZXQ0OXNnbnBwMWVtX0psOE5OV09vVF85NUtVLTlucHU3NGx1c09hQUVXV1M3VkZLQUhlRU1oX2NLdjZZVm5peXp3azdnS18xWW81WEFBVUhKV2pXTUNTa1JnN24wbGpncmRmcThoRURMam5BSFRFSXZFMmotaDY2NHkxRXVrN0NkTA?oc=5",
-    "source": "Lavenir.ci",
-    "date": "2026-12-30T13:48+00:00"
-   },
-   {
-    "titre": "Concert de HIMRA à Ébimpé : Houssène Ben-Souda, l’expertise dans les coulisses d’un défi collectif",
-    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNXo3SVdJb0dCRy1ZN1dVUnlsSnVZVW9VM0hJTkd4dFJnM0lLVC1pZURkY2VVTGtlS053S1l0bHFlWnlEdDkwdk5UTWtaTjVZM09lUWdpeDlxdERJY0hZaG51Q3l5OEhZcWdRUnU1Z1NQR19sTkZ4Z2E5Skl1dzdEUlFDTDV2LTdkR1JTZmxBOC0zRDlPa2syclV5bHh4NVlXeVVEQXR5cGF2dnJjU2J0RUEwMXBFTDVESGpWbV9vYk53aEVrdDJ6RUU0bEJLMkE?oc=5",
-    "source": "Abidjan.net News",
-    "date": "2026-12-30T13:23+00:00"
    }
   ],
   "Didi B": [
@@ -108,20 +108,7 @@
   "Suspect 95": [],
   "Sindika": [],
   "Team Paiya": [],
-  "Josey": [
-   {
-    "titre": "Vidéo : Bande-annonce de Josey Wales hors-la-loi",
-    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVk1QNURnWmZvbk9VM2hfaWJqWVlzTVVybDFOTmRIdkZ4X3NMVHVKNW80b3VEZkRmYXRrVFF4amdua3hOMVpWaEYycDM4RXhSeTRNa1hnX2FxNVB6YnQwV1RSdDNPZWMxdzcwMHVnUjlqOUE0UlphLXZxUnB4emNLRkdkYmpCbGRyZHVUaQ?oc=5",
-    "source": "Purebreak",
-    "date": "2026-12-30T21:39+00:00"
-   },
-   {
-    "titre": "Josey Wales hors-la-loi (1976) de retour en édition simple 4K Ultra HD le 17 mars en France",
-    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGxQYmJhQkozQUFYNFZVODlCSEFnd1N1eXBUNkZnam9yY1NjZnFsZ1o3ZzAtc2V6UzF5WVNfU2ltR0U0MUJOQnJCNVJfRXo0MnQyRGFub3hwQk9tc1lEcGdHVWpncGtyVTVJdEFPNVVWcDZFS0FWaTBmSk9qSmN5UTNVd1JBcFcwc1Nr?oc=5",
-    "source": "HD-Numérique",
-    "date": "2026-12-29T12:20+00:00"
-   }
-  ],
+  "Josey": [],
   "KS Bloom": [
    {
     "titre": "KS Bloom repousse l’annonce de son premier concert au Cameroun",
@@ -130,10 +117,22 @@
     "date": "2026-12-30T07:04+00:00"
    }
   ],
+  "Espoir 2000": [],
   "Jeune Morty": [],
   "Widgunz": [],
-  "Espoir 2000": [],
   "Magic System": [
+   {
+    "titre": "Céline Dion, Oasis, Bruno Mars, Magic System : les concerts pour lesquels il faut réserver son billet en 2027",
+    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcFpraVRlOWZpQTlHNmtIMnFPOVRDbURONGQzZ3ZHRXB6TmF4cUlIWVdMR1h1Q3FHc1RQUk5semthNHk5bzhiWXk1YjRSLXl6SGd2ZTItdlBqcEYzbDhaNzVEMFNsMGpLNlNsVjZGa1FGQXRIVko1dVZ5Mzh1MHNOTjlSa0pYZGlseUZEMTBuZzZmVDc5a2JubW9hMnlpY3VUZXlPRVVqTmVuVnJjazUwT3dQbUZGalNfYkhRN2lWN2pNeHl6WEtjY19mVzc3MERaRjRYZzJxV1hNb2xJSlE?oc=5",
+    "source": "Le Figaro",
+    "date": "2027-01-01T08:00+00:00"
+   },
+   {
+    "titre": "Magic System en concert au Zénith de Nantes",
+    "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUDNPaEkwU0ZvTXRLRWdhd1FxSUpJanVLZmR4OTBXcTdzMVNHc2F6d1gwaUlqNTZYQzAwQklWblZLN01la2cyR1ljeW5UUXp2TkRtcHd6Z3R6c1BFVDRPTkx0OUtDM0o2Rkpwc2V4WVRoMmNXTndWRkZzckRKdHFlaFhR?oc=5",
+    "source": "Sorties à Nantes",
+    "date": "2026-12-31T23:53+00:00"
+   },
    {
     "titre": "Sean Paul, Magic System, NTM… De l’apéro à 5 h du matin, la recette de DJ Alla pour faire danser tout le monde avec sa playlist du réveillon",
     "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQS0pkWkhoQ1N6Yl9GSDZlX1NyRlJrc1FEVU9GUTFnM3hDZ3FQZFpxNHBTcGFzX1p5Q2F2UmE4S0N2U1NSSk9RTEZvZ3dLeGhONEREZDRUYlY1ekM3RzN6T2pVTW51WUJBOERBX3JDaF9feFhveGhMTTNmdmk3S3ltSksyeU5MQlBwclN1ajV0UThISFhJZ3g5QjNoVTZMMk1JeklkY1R1b004d25HSDhXT3ptTWs5MUZYbTl2YUotTmExdkYwOW1CTVBUTlcwam9WbHN2aDhrMzNwYzhzTWhlcWswM2FLWnlVODd0ZmxCWlk0MVNFMTBTXzloeU9SM3FNeEo1SVVuYkdPUG1NVWpZNWItOGtBWlR1elV6YWdERmJuMFZNSEl0c0owZ1hDLXhZM3F5aDE5OVhtbW9jcWc?oc=5",
@@ -162,14 +161,7 @@
    }
   ],
   "Tiken Jah Fakoly": [],
-  "DJ Arafat": [
-   {
-    "titre": "Maël Houon, le fils de DJ Arafat, rend visite à Fally Ipupa à Abidjan",
-    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVTZtUVZKSjl2U1dKalZ5cjFzYjAydVZXelVtNFBNVU9UV1V6MGJ3OF9aQkhIakJFQ1VDblFXWC1yMlExZC1oSTF2R2hOLWxhdlEtczN4eHgzQUpRQmRueklCTXZpQ2Z4SFpzS3ZPckJEUXp0OGs5azhmMGpqOGtaX3YycnJuSEJyNWVBOGhva2VMN0NlU3hlSFFFX1V5LVp5MUJz0gGrAUFVX3lxTE5nQmJBVG1OQkFfX0tzenB6S191WnJMd0JkWnJfdGRTUy1WbVowQmpYb2xES1JlNHIyWkNEQVVkNXkyN1hhQWFocG5LRDBUMWlCaEd2V3pNcEI0ZGdfQTlUVzVUbUhob1p6Z3lwMzFLMmEzd3dJaDluTnc4dV9VbmwxRkhYekU5M01zeXgzYThNY09PUGJRSm0xMHQtQkc5dDFkQjhEWWVBUkxPYw?oc=5",
-    "source": "Mbote - Buzz",
-    "date": "2026-12-29T11:42+00:00"
-   }
-  ],
+  "DJ Arafat": [],
   "Serge Beynaud": [],
   "Kiff No Beat": [],
   "Bebi Philip": [],
@@ -199,12 +191,6 @@
     "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZklEaEVRZERBVm9TWnBOVTBKRFU0aUxFODVJRU5rSEVIMUR4Q3VlVUQxekVZX1k0emRsVWtQeGcxUURMWnBOUmNKNFZocXpMV0Z1a0I1M0hIMVRPQ2ZacU45a1JNaEVVRTg2TnJDazRCNmpqVU51Y2lCTVk4Z0dBb05iVEcxYktOSk5FZDM1NlE5ampWY3UzTXdBUnVrMXBrRkVNd3U2eW9Gb2Y5U0g0VkNEblhnM0tQX3ZBLW9rbkJ5MjFmcC1rZmNXMmI3bzl6VzNuc0o3S3BCY0pPSENJLUg2M1lkdDdYS0hUSGluczFlaTNCalHSAfYBQVVfeXFMUGZJRGhFUWREQVZvU1pwTlUwSkRVNGlMRTg1SUVOa0hFSDFEeEN1ZVVEMXpFWV9ZNHpkbFVrUHhnMVFETFpwTlJjSjRWaHF6TFdGdWtCNTNISDFUT0NmWnFOOWtSTWhFVUU4Nk5yQ2s0QjZqalVOdWNpQk1ZOGdHQW9OYlRHMWJLTkpORWQzNTZROWpqVmN1M013QVJ1azFwa0ZFTXd1NnlvRm9mOVNINFZDRG5YZzNLUF92QS1va25CeTIxZnAta2ZjVzJiN285elczbnNKN0twQmNKT0hDSS1INjNZZHQ3WEtIVEhpbnMxZWkzQmpR?oc=5",
     "source": "Guinéenews",
     "date": "2026-12-30T13:41+00:00"
-   },
-   {
-    "titre": "‘’Le Bal impérial\" : Après Abidjan, Meiway met le cap sur le Zénith de Paris",
-    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQblpKRGFBY0s1RXppNDA4bG03d2RTM1h5Ym0talMyMHItcHdYY3RPQjVJQ2kzaUw4RURrWFRtMDQ1alJ6Z3I1SmxTdHh4anZzUXJSMU9qYy0tNkZKX1FEWlR0SC1FVTVqYlVwam92YTdoUVd1TmdRZzBMQTJPNUZtZy1OYmJ0ZlYzWEl1cVMwRmEwdnNudURBVEJsLUo5LUZXWTlGaUdyTUptMTRlS2Q5NVNR?oc=5",
-    "source": "Linfodrome",
-    "date": "2026-12-29T16:08+00:00"
    }
   ],
   "Soum Bill": [],
@@ -233,15 +219,6 @@
   "Safarel Obiang": [],
   "Roseline Layo": [],
   "DJ Kedjevara": [],
-  "Monique Séka": [],
-  "Gadji Céli": [],
-  "Lil Jay Bingerack": [],
-  "Yabongo Lova": [],
-  "Aïcha Koné": [],
-  "Ariel Sheney": [],
-  "Fadal Dey": [],
-  "Kajeem": [],
-  "Nayanka Bell": [],
   "Nash": [
    {
     "titre": "Mme Apitz-Grossman et M. Nash seront bien entendus en appel",
@@ -268,6 +245,15 @@
     "date": "2026-12-29T23:26+00:00"
    }
   ],
+  "Monique Séka": [],
+  "Gadji Céli": [],
+  "Lil Jay Bingerack": [],
+  "Yabongo Lova": [],
+  "Aïcha Koné": [],
+  "Ariel Sheney": [],
+  "Fadal Dey": [],
+  "Kajeem": [],
+  "Nayanka Bell": [],
   "Petit Yodé & L'Enfant Siro": [],
   "Bamba Ami Sarah": [],
   "Zoh Cataleya": [],
