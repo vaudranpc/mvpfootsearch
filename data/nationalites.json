@@ -919,6 +919,11 @@
   "statut": null,
   "verifie": "2026-12-03T02:33+00:00"
  },
+ "ebony": {
+  "nom": "Ebony",
+  "statut": null,
+  "verifie": "2027-01-01T07:08+00:00"
+ },
  "eden": {
   "nom": "EDEN",
   "statut": "autre",
@@ -1673,6 +1678,11 @@
   "nom": "Kehlani",
   "statut": "autre",
   "verifie": "2026-12-23T10:20+00:00"
+ },
+ "kenny g": {
+  "nom": "Kenny G",
+  "statut": "autre",
+  "verifie": "2027-01-01T07:08+00:00"
  },
  "keraconstantine": {
   "nom": "keraconstantine",
@@ -2809,6 +2819,11 @@
   "statut": null,
   "verifie": "2026-12-18T09:47+00:00"
  },
+ "redka": {
+  "nom": "REDKA",
+  "statut": null,
+  "verifie": "2027-01-01T07:08+00:00"
+ },
  "reggie": {
   "nom": "Reggie",
   "statut": null,
@@ -3124,6 +3139,11 @@
   "statut": "autre",
   "verifie": "2026-11-09T11:45+00:00"
  },
+ "sophie ellis bextor": {
+  "nom": "Sophie Ellis-Bextor",
+  "statut": "autre",
+  "verifie": "2027-01-01T07:08+00:00"
+ },
  "sound of salem": {
   "nom": "Sound Of Salem",
   "statut": null,
@@ -3168,6 +3188,11 @@
   "nom": "Still Fresh",
   "statut": "autre",
   "verifie": "2026-10-19T02:50+00:00"
+ },
+ "stonebwoy": {
+  "nom": "Stonebwoy",
+  "statut": "autre",
+  "verifie": "2027-01-01T07:08+00:00"
  },
  "stray kids": {
   "nom": "Stray Kids",
