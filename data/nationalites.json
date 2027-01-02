@@ -812,7 +812,7 @@
  "dj kerozen": {
   "nom": "DJ KEROZEN",
   "statut": null,
-  "verifie": "2026-12-24T10:35+00:00"
+  "verifie": "2027-01-02T06:39+00:00"
  },
  "dj ram s": {
   "nom": "Dj Ram's",
@@ -833,6 +833,11 @@
   "nom": "Djelykaba Bintou",
   "statut": "autre",
   "verifie": "2026-11-17T16:11+00:00"
+ },
+ "dmc south": {
+  "nom": "DMC SOUTH",
+  "statut": null,
+  "verifie": "2027-01-02T06:39+00:00"
  },
  "dmx": {
   "nom": "DMX",
@@ -1373,6 +1378,11 @@
   "nom": "Ivorian Doll",
   "statut": "autre",
   "verifie": "2026-10-26T13:14+00:00"
+ },
+ "ivorianhh dholl": {
+  "nom": "Ivorianhh dholl",
+  "statut": null,
+  "verifie": "2027-01-02T06:39+00:00"
  },
  "jackson 5": {
   "nom": "Jackson 5",
@@ -2048,6 +2058,11 @@
   "nom": "LL COOL J",
   "statut": "autre",
   "verifie": "2026-12-30T17:06+00:00"
+ },
+ "lm": {
+  "nom": "LM",
+  "statut": null,
+  "verifie": "2027-01-02T06:39+00:00"
  },
  "loe shimmy": {
   "nom": "Loe Shimmy",
@@ -3257,7 +3272,7 @@
  "tazeboy": {
   "nom": "Tazeboy",
   "statut": null,
-  "verifie": "2026-12-18T09:47+00:00"
+  "verifie": "2027-01-02T06:39+00:00"
  },
  "tc levrai": {
   "nom": "TC Levrai",
